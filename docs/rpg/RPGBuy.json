@@ -1,0 +1,74 @@
+{
+  "name": "RPGBuy",
+  "commands": [
+    "belirpg",
+    "rpgbuy",
+    "buyrpg",
+    "npcbeli"
+  ],
+  "aliases": [],
+  "display": [
+    "RPGBuy"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "belirpg",
+    "rpgbuy",
+    "buyrpg",
+    "npcbeli"
+  ],
+  "description": {
+    "id": "Beli item atau perlengkapan dari toko NPC RPG",
+    "en": "Buy consumables or gear from the RPG NPC shop"
+  },
+  "usage": "RPGBuy",
+  "examples": [
+    "belirpg potion_t1 5",
+    "rpgbuy potion_t1 5"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 306
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

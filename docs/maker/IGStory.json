@@ -1,0 +1,65 @@
+{
+  "name": "IGStory",
+  "commands": [
+    "igstory",
+    "fakestory",
+    "albumstory"
+  ],
+  "aliases": [],
+  "display": [
+    "IGStory"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "igstory",
+    "fakestory",
+    "albumstory"
+  ],
+  "description": {
+    "id": "Screenshot story IG dari 1 foto, atau layout dari 2–4 foto (album)",
+    "en": "IG story screenshot from 1 photo, or a layout from 2–4 photos (album)"
+  },
+  "usage": "IGStory",
+  "examples": [
+    "igstory lagi nunggu seseorang 🙂",
+    "igstory nayla.cantika | photo dump 📸 --verified",
+    "igstory waiting for someone 🙂"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 94
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

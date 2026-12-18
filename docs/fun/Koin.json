@@ -17,8 +17,8 @@
     "coin"
   ],
   "description": {
-    "en": "Flip a coin and guess the outcome",
-    "id": "Lempar koin, tebak hasilnya"
+    "id": "Lempar koin, tebak hasilnya",
+    "en": "Flip a coin and guess the outcome"
   },
   "usage": "Koin",
   "examples": [
@@ -35,7 +35,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 2,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -57,7 +56,7 @@
   },
   "source": {
     "file": "internal/plugins/fun",
-    "line": 136
+    "line": 129
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

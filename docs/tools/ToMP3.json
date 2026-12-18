@@ -19,8 +19,8 @@
     "tovn"
   ],
   "description": {
-    "id": "Convert video ke mp3 atau voice note.",
-    "en": "Convert video to mp3 or voice note."
+    "en": "Convert video to mp3 or voice note.",
+    "id": "Convert video ke mp3 atau voice note."
   },
   "usage": "ToMP3",
   "examples": [
@@ -37,7 +37,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -59,7 +58,7 @@
   },
   "source": {
     "file": "internal/plugins/tools",
-    "line": 99
+    "line": 103
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

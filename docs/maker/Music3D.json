@@ -1,0 +1,64 @@
+{
+  "name": "Music3D",
+  "commands": [
+    "music3d"
+  ],
+  "aliases": [],
+  "display": [
+    "Music3D"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "music3d"
+  ],
+  "description": {
+    "en": "Photo collage with 1–4 3D song cards (cover & info from YouTube Music)",
+    "id": "Kolase foto dengan 1–4 kartu lagu 3D (cover & info dari YouTube Music)"
+  },
+  "usage": "Music3D",
+  "examples": [
+    "music3d judul lagu",
+    "music3d lagu 1 | lagu 2 --top",
+    "music3d lagu 1 | lagu 2 | lagu 3 --fan --style=vinyl",
+    "music3d song title",
+    "music3d song 1 | song 2 --top",
+    "music3d song 1 | song 2 | song 3 --fan --style=vinyl"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 107
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

@@ -1,0 +1,70 @@
+{
+  "name": "RekomendasiAnime",
+  "commands": [
+    "rekomanime",
+    "rekanime",
+    "animerec",
+    "animecom",
+    "rekomendasianime"
+  ],
+  "aliases": [],
+  "display": [
+    "RekomendasiAnime"
+  ],
+  "category": "animanga",
+  "categories": [
+    "animanga"
+  ],
+  "tags": [
+    "rekomanime",
+    "rekanime",
+    "animerec",
+    "animecom",
+    "rekomendasianime"
+  ],
+  "description": {
+    "id": "Rekomendasi anime trending, mirip judul tertentu, atau berdasarkan genre via AniList",
+    "en": "Anime recommendations: trending, similar to a title, or by genre via AniList"
+  },
+  "usage": "RekomendasiAnime",
+  "examples": [
+    "rekomanime",
+    "rekomanime Frieren",
+    "rekomanime --genre=romance",
+    "rekomanime genre action"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/animanga",
+    "line": 288
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

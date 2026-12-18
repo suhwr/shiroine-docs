@@ -1,0 +1,66 @@
+{
+  "name": "TTP",
+  "commands": [
+    "ttp",
+    "ttp2"
+  ],
+  "aliases": [],
+  "display": [
+    "TTP"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "ttp",
+    "ttp2"
+  ],
+  "description": {
+    "id": "Stiker teks (ttp2 = pelangi, --color=#hex untuk warna lain)",
+    "en": "Text sticker (ttp2 = rainbow, --color=#hex for other colours)"
+  },
+  "usage": "TTP",
+  "examples": [
+    "ttp halo semua",
+    "ttp2 aku sayang kamu",
+    "ttp oke gas --color=#ff5fa2",
+    "ttp hello everyone",
+    "ttp2 love you",
+    "ttp let's go --color=#ff5fa2"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 36
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

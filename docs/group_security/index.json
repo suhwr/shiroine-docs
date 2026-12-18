@@ -229,8 +229,8 @@
       "aliases": [],
       "category": "group_security",
       "permissions": {
-        "moderator": true,
-        "admin": true
+        "admin": true,
+        "moderator": true
       },
       "premiumOnly": "",
       "limitCost": 0,

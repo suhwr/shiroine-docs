@@ -1,0 +1,61 @@
+{
+  "name": "Rotate",
+  "commands": [
+    "rotate"
+  ],
+  "aliases": [],
+  "display": [
+    "Rotate"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "rotate"
+  ],
+  "description": {
+    "id": "Putar gambar atau video sebesar sudut tertentu (bebas, misal 45, -30, 270)",
+    "en": "Rotate an image or video by any angle (e.g. 45, -30, 270)"
+  },
+  "usage": "Rotate",
+  "examples": [
+    "rotate 90",
+    "rotate 45",
+    "rotate -90"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 87
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

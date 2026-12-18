@@ -1,0 +1,63 @@
+{
+  "name": "Tumblr",
+  "commands": [
+    "tumblr",
+    "tumblrdl",
+    "tbdl"
+  ],
+  "aliases": [],
+  "display": [
+    "Tumblr"
+  ],
+  "category": "downloader",
+  "categories": [
+    "downloader"
+  ],
+  "tags": [
+    "tumblr",
+    "tumblrdl",
+    "tbdl"
+  ],
+  "description": {
+    "id": "Download foto/video dari Tumblr",
+    "en": "Download photo/video from Tumblr"
+  },
+  "usage": "Tumblr",
+  "examples": [
+    "tumblr https://user.tumblr.com/post/123456789"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 1,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": true,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/downloader",
+    "line": 37
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

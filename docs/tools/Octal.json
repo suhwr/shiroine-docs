@@ -1,0 +1,61 @@
+{
+  "name": "Octal",
+  "commands": [
+    "octal"
+  ],
+  "aliases": [],
+  "display": [
+    "Octal"
+  ],
+  "category": "tools",
+  "categories": [
+    "tools"
+  ],
+  "tags": [
+    "octal"
+  ],
+  "description": {
+    "en": "Encode/decode text using octal",
+    "id": "Encode/decode teks menggunakan octal"
+  },
+  "usage": "Octal",
+  "examples": [
+    "octal e Halo",
+    "octal d ...",
+    "octal e Hello"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

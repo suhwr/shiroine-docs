@@ -1,0 +1,61 @@
+{
+  "name": "Rot13",
+  "commands": [
+    "rot13"
+  ],
+  "aliases": [],
+  "display": [
+    "Rot13"
+  ],
+  "category": "tools",
+  "categories": [
+    "tools"
+  ],
+  "tags": [
+    "rot13"
+  ],
+  "description": {
+    "id": "Encode/decode teks menggunakan rot13",
+    "en": "Encode/decode text using rot13"
+  },
+  "usage": "Rot13",
+  "examples": [
+    "rot13 e Halo",
+    "rot13 d ...",
+    "rot13 e Hello"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

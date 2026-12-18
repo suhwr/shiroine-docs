@@ -16,12 +16,13 @@
     "play2"
   ],
   "description": {
-    "id": "Cari dan putar video dari YouTube",
-    "en": "Search and play videos from YouTube"
+    "id": "Cari dan putar video dari YouTube (mendukung link YouTube, Spotify, Tidal, Amazon Music, dan SoundCloud)",
+    "en": "Search and play videos from YouTube (supports YouTube, Spotify, Tidal, Amazon Music, and SoundCloud links)"
   },
   "usage": "Play2",
   "examples": [
-    "play2 Despacito"
+    "play2 Despacito",
+    "play2 https://open.spotify.com/track/..."
   ],
   "minArgs": 0,
   "args": {},
@@ -33,7 +34,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 1,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -55,7 +55,7 @@
   },
   "source": {
     "file": "internal/plugins/youtube",
-    "line": 607
+    "line": 682
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

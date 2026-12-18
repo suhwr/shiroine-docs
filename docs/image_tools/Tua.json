@@ -1,0 +1,70 @@
+{
+  "name": "Tua",
+  "commands": [
+    "tua",
+    "bocil",
+    "kakek",
+    "nenek"
+  ],
+  "aliases": [],
+  "display": [
+    "Tua"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "tua",
+    "bocil",
+    "kakek",
+    "nenek"
+  ],
+  "description": {
+    "id": "Ubah usia orang/karakter di foto menjadi tua (--kakek/--nenek) atau muda (--bocil/--bayi) menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+    "en": "Change the subject's age to elderly (--kakek/--nenek) or young child (--bocil/--bayi) using AI (Premium Only, 2–3 AI Limits)."
+  },
+  "usage": "Tua",
+  "examples": [
+    "tua (kirim/reply gambar)",
+    "bocil (kirim/reply gambar)",
+    "tua --bayi (kirim/reply gambar)",
+    "tua (send/reply image)",
+    "bocil (send/reply image)",
+    "tua --bayi (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "all",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

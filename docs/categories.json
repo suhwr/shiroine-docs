@@ -45,7 +45,7 @@
     {
       "id": "game",
       "name": "Interactive Games",
-      "description": "RPG and multi-player chat games.",
+      "description": "Quizzes and multi-player chat games.",
       "icon": "gamepad"
     },
     {
@@ -67,6 +67,18 @@
       "icon": "box"
     },
     {
+      "id": "image_tools",
+      "name": "Image_tools",
+      "description": "Image_tools commands.",
+      "icon": "box"
+    },
+    {
+      "id": "maker",
+      "name": "Maker",
+      "description": "Maker commands.",
+      "icon": "box"
+    },
+    {
       "id": "minigame",
       "name": "Minigames",
       "description": "Play interactive HTML5 minigames.",
@@ -83,6 +95,12 @@
       "name": "User Profiles",
       "description": "Track limits, level up, and check stats.",
       "icon": "user"
+    },
+    {
+      "id": "rpg",
+      "name": "RPG (Shattered Realm)",
+      "description": "Shared fantasy RPG commands: hunt, fish, mine, craft, trade, guilds, dungeons, and PvP.",
+      "icon": "sword"
     },
     {
       "id": "search",

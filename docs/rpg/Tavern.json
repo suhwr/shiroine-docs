@@ -1,0 +1,76 @@
+{
+  "name": "Tavern",
+  "commands": [
+    "tavern",
+    "global",
+    "globalchat",
+    "rpgchat"
+  ],
+  "aliases": [],
+  "display": [
+    "Tavern"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "tavern",
+    "global",
+    "globalchat",
+    "rpgchat"
+  ],
+  "description": {
+    "id": "Papan obrolan global RPG lintas grup (cari party, pasar, guild, santai)",
+    "en": "Cross-group RPG Global Tavern board (party, market, guild, chat)"
+  },
+  "usage": "Tavern",
+  "examples": [
+    "tavern",
+    "tavern party",
+    "tavern tulis party Cari healer T2",
+    "tavern post party LF healer T2"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "group": true,
+    "group_community": true,
+    "private": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 756
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

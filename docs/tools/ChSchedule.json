@@ -29,12 +29,16 @@
   "usage": "ChSchedule",
   "examples": [
     "chschedule add https://whatsapp.com/channel/0029VamMXWI47Xe4brJoiV0q 08:00 everyday halo semua!",
+    "chschedule in 0029VamMXWI47Xe4brJoiV0q 15m Pengumuman sebentar lagi!",
+    "chschedule every 0029VamMXWI47Xe4brJoiV0q 30m weekdays Update berkala!",
     "chschedule add 0029VamMXWI47Xe4brJoiV0q 08:00 once 2026-11-10 --bot=62812xxxx",
     "chschedule edit 1 09:00 everyday pesan baru",
     "chschedule list",
     "chschedule off 1",
     "chschedule del 1",
     "chschedule add https://whatsapp.com/channel/0029VamMXWI47Xe4brJoiV0q 08:00 everyday hello all!",
+    "chschedule in 0029VamMXWI47Xe4brJoiV0q 15m Announcement coming soon!",
+    "chschedule every 0029VamMXWI47Xe4brJoiV0q 30m weekdays Periodic update!",
     "chschedule edit 1 09:00 everyday new message"
   ],
   "minArgs": 0,
@@ -46,9 +50,9 @@
     "group_community"
   ],
   "chatTypes": {
-    "private": true,
     "group": true,
-    "group_community": true
+    "group_community": true,
+    "private": true
   },
   "permissions": {
     "hasbot": true
@@ -57,7 +61,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -79,7 +82,7 @@
   },
   "source": {
     "file": "internal/plugins/tools",
-    "line": 1149
+    "line": 1414
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

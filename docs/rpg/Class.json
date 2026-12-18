@@ -1,0 +1,74 @@
+{
+  "name": "Class",
+  "commands": [
+    "kelas",
+    "class",
+    "classes"
+  ],
+  "aliases": [],
+  "display": [
+    "Class"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "kelas",
+    "class",
+    "classes"
+  ],
+  "description": {
+    "id": "Lihat daftar class RPG, skill, combo, dan perannya di dungeon & ekspedisi",
+    "en": "List RPG classes with their skills, combos, and dungeon & expedition roles"
+  },
+  "usage": "Class",
+  "examples": [
+    "kelas",
+    "kelas rogue",
+    "class",
+    "class rogue"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "group_community": true,
+    "private": true,
+    "group": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 123
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

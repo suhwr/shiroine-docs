@@ -1,0 +1,63 @@
+{
+  "name": "ShipCard",
+  "commands": [
+    "shipcard",
+    "scard"
+  ],
+  "aliases": [],
+  "display": [
+    "ShipCard"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "shipcard",
+    "scard"
+  ],
+  "description": {
+    "id": "Kartu ship bergambar: dua foto, meter hati, dan persentase",
+    "en": "Ship card image: two photos, heart meter and percentage"
+  },
+  "usage": "ShipCard",
+  "examples": [
+    "shipcard",
+    "shipcard @user1 @user2",
+    "shipcard @user1"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/fun",
+    "line": 72
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

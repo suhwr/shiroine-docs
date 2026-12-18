@@ -1,0 +1,68 @@
+{
+  "name": "Kondangan",
+  "commands": [
+    "kondangan",
+    "nikah",
+    "pengantin"
+  ],
+  "aliases": [],
+  "display": [
+    "Kondangan"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "kondangan",
+    "nikah",
+    "pengantin"
+  ],
+  "description": {
+    "id": "Ubah outfit foto menjadi pakaian batik kondangan, santri (peci & sarung), atau busana pengantin adat/modern menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+    "en": "Transform the outfit into Indonesian batik, santri attire, or wedding attire (--batik, --santri, --jawa, --modern) using AI (Premium Only, 2–3 AI Limits)."
+  },
+  "usage": "Kondangan",
+  "examples": [
+    "kondangan (kirim/reply gambar)",
+    "kondangan --santri (kirim/reply gambar)",
+    "nikah --jawa (kirim/reply gambar)",
+    "kondangan (send/reply image)",
+    "kondangan --santri (send/reply image)",
+    "nikah --jawa (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "all",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

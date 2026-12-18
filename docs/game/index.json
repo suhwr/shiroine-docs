@@ -12,7 +12,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [
@@ -55,7 +55,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [
@@ -317,7 +317,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [
@@ -406,7 +406,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [
@@ -429,7 +429,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [
@@ -450,7 +450,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [
@@ -471,7 +471,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [
@@ -492,7 +492,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [
@@ -513,7 +513,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [
@@ -534,7 +534,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [
@@ -555,7 +555,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [
@@ -576,7 +576,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [
@@ -597,7 +597,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [
@@ -642,7 +642,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [

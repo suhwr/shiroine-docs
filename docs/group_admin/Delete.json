@@ -37,16 +37,15 @@
     "group_community"
   ],
   "chatTypes": {
-    "group_community": true,
     "private": true,
-    "group": true
+    "group": true,
+    "group_community": true
   },
   "permissions": {},
   "premiumOnly": "",
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": true,
   "disableProcessLimit": true,
   "sendsToPrivate": false,
@@ -70,5 +69,5 @@
     "file": "internal/plugins/group",
     "line": 332
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

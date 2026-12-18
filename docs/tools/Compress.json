@@ -15,8 +15,8 @@
     "compress"
   ],
   "description": {
-    "en": "Smart image compression with progressive scan, optimal quality & maximum size savings",
-    "id": "Kompresi gambar cerdas dengan kualitas optimal, progressive scan & hemat ukuran"
+    "id": "Kompresi gambar cerdas dengan kualitas optimal, progressive scan & hemat ukuran",
+    "en": "Smart image compression with progressive scan, optimal quality & maximum size savings"
   },
   "usage": "Compress",
   "examples": [
@@ -37,7 +37,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -61,5 +60,5 @@
     "file": "internal/plugins/tools",
     "line": 174
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

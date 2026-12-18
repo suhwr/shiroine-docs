@@ -1,0 +1,72 @@
+{
+  "name": "Photobooth",
+  "commands": [
+    "photobooth",
+    "photostrip",
+    "strip",
+    "4cut",
+    "filmstrip"
+  ],
+  "aliases": [],
+  "display": [
+    "Photobooth"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "photobooth",
+    "photostrip",
+    "strip",
+    "4cut",
+    "filmstrip"
+  ],
+  "description": {
+    "id": "Strip photobox Korea 4-Cut, roll film 35mm Kodak, grid 2×2 & tiket foto (1–4 foto / multi-mention)",
+    "en": "Korean 4-Cut photo strip, 35mm Kodak film roll, 2×2 photobooth grid & photo ticket (1–4 photos / mentions)"
+  },
+  "usage": "Photobooth",
+  "examples": [
+    "4cut bestie trip ♡ --color=pink",
+    "filmstrip kenangan jogja --warm",
+    "photobooth @a @b @c @d --grid --color=checker",
+    "4cut weekend vibes ♡ --color=cream",
+    "filmstrip summer roll --bw",
+    "photobooth @a @b --ticket"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 123
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

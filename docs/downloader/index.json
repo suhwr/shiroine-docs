@@ -1,6 +1,56 @@
 {
   "commands": [
     {
+      "name": "AlightMotion",
+      "description": "Download package dan semua asset project Alight Motion",
+      "descriptionId": "Download package dan semua asset project Alight Motion",
+      "descriptionEn": "Download Alight Motion project package and all its assets",
+      "aliases": [],
+      "category": "downloader",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "alightmotion",
+        "amdl",
+        "almdl",
+        "am",
+        "downloader",
+        "limit",
+        "limit harian"
+      ]
+    },
+    {
+      "name": "Bilibili",
+      "description": "Download video dari Bilibili (mendukung link bilibili.com, bilibili.tv, dan b23.tv)",
+      "descriptionId": "Download video dari Bilibili (mendukung link bilibili.com, bilibili.tv, dan b23.tv)",
+      "descriptionEn": "Download videos from Bilibili (supports bilibili.com, bilibili.tv, and b23.tv links)",
+      "aliases": [],
+      "category": "downloader",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "bilibili",
+        "bili",
+        "bilidl",
+        "bilibilidl",
+        "downloader",
+        "limit",
+        "limit harian"
+      ]
+    },
+    {
       "name": "CapCut",
       "description": "Download video template dari CapCut",
       "descriptionId": "Download video template dari CapCut",
@@ -310,6 +360,54 @@
       ]
     },
     {
+      "name": "Reddit",
+      "description": "Download foto/video/gallery dari Reddit",
+      "descriptionId": "Download foto/video/gallery dari Reddit",
+      "descriptionEn": "Download photo/video/gallery from Reddit",
+      "aliases": [],
+      "category": "downloader",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "reddit",
+        "redditdl",
+        "rdl",
+        "downloader",
+        "limit",
+        "limit harian"
+      ]
+    },
+    {
+      "name": "SoundCloud",
+      "description": "Download audio/lagu dari SoundCloud (mendukung link soundcloud.com, on.soundcloud.com, dan snd.sc)",
+      "descriptionId": "Download audio/lagu dari SoundCloud (mendukung link soundcloud.com, on.soundcloud.com, dan snd.sc)",
+      "descriptionEn": "Download audio tracks from SoundCloud (supports soundcloud.com, on.soundcloud.com, and snd.sc links)",
+      "aliases": [],
+      "category": "downloader",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "soundcloud",
+        "scdl",
+        "soundclouddl",
+        "downloader",
+        "limit",
+        "limit harian"
+      ]
+    },
+    {
       "name": "Threads",
       "description": "Download foto/video dari Threads",
       "descriptionId": "Download foto/video dari Threads",
@@ -353,6 +451,30 @@
         "ttdl",
         "tt",
         "douyin",
+        "downloader",
+        "limit",
+        "limit harian"
+      ]
+    },
+    {
+      "name": "Tumblr",
+      "description": "Download foto/video dari Tumblr",
+      "descriptionId": "Download foto/video dari Tumblr",
+      "descriptionEn": "Download photo/video from Tumblr",
+      "aliases": [],
+      "category": "downloader",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "tumblr",
+        "tumblrdl",
+        "tbdl",
         "downloader",
         "limit",
         "limit harian"

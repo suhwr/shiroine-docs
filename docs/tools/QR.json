@@ -15,8 +15,8 @@
     "qr"
   ],
   "description": {
-    "id": "Membuat gambar QR code dari teks/link atau membaca/scan isi QR code dari gambar/stiker yang direply",
-    "en": "Generate QR code from text/URL or scan/decode QR code from replied image/sticker"
+    "en": "Generate QR code from text/URL or scan/decode QR code from replied image/sticker",
+    "id": "Membuat gambar QR code dari teks/link atau membaca/scan isi QR code dari gambar/stiker yang direply"
   },
   "usage": "QR",
   "examples": [
@@ -34,7 +34,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -56,7 +55,7 @@
   },
   "source": {
     "file": "internal/plugins/tools",
-    "line": 77
+    "line": 78
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

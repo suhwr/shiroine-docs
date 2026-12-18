@@ -4,11 +4,22 @@
     "sticker",
     "stiker",
     "swm",
-    "s"
+    "wm",
+    "s",
+    "stickeraudio",
+    "saudio",
+    "sa",
+    "snobg",
+    "stikernobg",
+    "stickernobg",
+    "srmbg"
   ],
   "aliases": [],
   "display": [
-    "Sticker"
+    "Sticker",
+    "SWm",
+    "StickerAudio",
+    "SNoBG"
   ],
   "category": "sticker",
   "categories": [
@@ -18,22 +29,34 @@
     "sticker",
     "stiker",
     "swm",
-    "s"
+    "wm",
+    "s",
+    "stickeraudio",
+    "saudio",
+    "sa",
+    "snobg",
+    "stikernobg",
+    "stickernobg",
+    "srmbg"
   ],
   "description": {
-    "id": "Membuat sticker dari gambar, video, sticker, atau ZIP yang dikirim atau direply. Mendukung mode bentuk (--circle, --round), crop (--crop, --full, --smart), framerate (-fps=1-60, -fps auto), paksa rasio 1:1 langsung (--direct), dan metadata kustom (--null, --avatar, --ai, --premium).",
-    "en": "Create a sticker from an image, video, sticker, or ZIP file sent or replied to. Supports shape modes (--circle, --round), crop modes (--crop, --full, --smart), framerate (-fps=1-60, -fps auto), direct 1:1 forced ratio (--direct), and custom metadata (--null, --avatar, --ai, --premium)."
+    "id": "Membuat stiker WhatsApp dari gambar, video, stiker, atau ZIP (otomatis bersuara saat membalas/menyertakan audio/VN). Mendukung audio video sinkron 15 dtk (`--audio` / `.sa`, hingga 30 dtk dengan `--dur`/`--longvideo`), audio default 15 dtk, maksimal 30 dtk (batas WhatsApp), video default 15 dtk, maksimal 30 dtk dengan `--longvideo` (`--long` untuk keduanya), hapus audio (`--mute`), potong durasi (`--cut=0:05-0:20`, `--start=`, `--dur=`, `--end=`; dukung `1m30s`, `2:00`, `45`), FPS (`--fps=1-60`, `--fps=auto`), bentuk & crop (`--circle`, `--round`, `--full`, `--crop`, `--smart`, `--direct`), hapus background gambar statis (`--nobg` / `.snobg`, atau `--bria`/`--birefnet` untuk Premium), serta metadata kustom (`NamaPack|Author`, `--null`, `--avatar`, `--ai`, `--premium`).",
+    "en": "Create WhatsApp stickers from an image, video, sticker, or ZIP archive (automatically adds audio when replying to or attaching audio/VN). Supports synced video audio up to 15s (`--audio` / `.sa`, up to 30s with `--dur`/`--longvideo`), audio default 15s, capped at 30s max (WhatsApp limit), video default 15s, up to 30s max with `--longvideo` (`--long` enables both), audio stripping (`--mute`), trimming (`--cut=0:05-0:20`, `--start=`, `--dur=`, `--end=`; supports `1m30s`, `2:00`, `45`), frame rate (`--fps=1-60`, `--fps=auto`), shape & crop (`--circle`, `--round`, `--full`, `--crop`, `--smart`, `--direct`), static background removal (`--nobg` / `.snobg`, or `--bria`/`--birefnet` for Premium), and custom metadata (`Pack|Author`, `--null`, `--avatar`, `--ai`, `--premium`)."
   },
   "usage": "Sticker",
   "examples": [
-    "sticker",
-    "sticker --circle",
-    "sticker --round",
-    "sticker --full",
-    "sticker -fps 30",
-    "sticker -fps auto",
-    "sticker NamaPack|NamaAuthor",
-    "sticker PackName|AuthorName"
+    "s",
+    "snobg",
+    "s --nobg --full",
+    "s --circle",
+    "s --audio",
+    "s --longaudio",
+    "s --longvideo",
+    "s --long",
+    "s --audio --cut=0:05-0:20 --fps=30",
+    "s --mute",
+    "s NamaPack|Author",
+    "s Pack|Author"
   ],
   "minArgs": 0,
   "args": {},
@@ -45,7 +68,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -66,8 +88,8 @@
     "video": ""
   },
   "source": {
-    "file": "internal/plugins/tools",
-    "line": 501
+    "file": "internal/plugins/sticker",
+    "line": 1383
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

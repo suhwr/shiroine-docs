@@ -1,30 +1,10 @@
 {
   "commands": [
     {
-      "name": "AudioEffect",
-      "description": "Tampilkan daftar semua audio effect yang tersedia",
-      "descriptionId": "Tampilkan daftar semua audio effect yang tersedia",
-      "descriptionEn": "Show list of all available audio effects",
-      "aliases": [],
-      "category": "audiofx",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "audioeffect",
-        "audiofx"
-      ]
-    },
-    {
       "name": "Bass",
-      "description": "Tambahkan efek bass boost ke audio/video (opsional: tingkat bass 1-100, default 20)",
-      "descriptionId": "Tambahkan efek bass boost ke audio/video (opsional: tingkat bass 1-100, default 20)",
-      "descriptionEn": "Add bass boost effect to audio/video (optional: bass level 1-100, default 20)",
+      "description": "Tambahkan efek bass boost ke audio (opsional: tingkat bass 1-100, default 20)",
+      "descriptionId": "Tambahkan efek bass boost ke audio (opsional: tingkat bass 1-100, default 20)",
+      "descriptionEn": "Add bass boost effect to audio (optional: bass level 1-100, default 20)",
       "aliases": [],
       "category": "audiofx",
       "permissions": {},
@@ -357,6 +337,26 @@
       "requireMedia": [],
       "tags": [
         "slow",
+        "audiofx"
+      ]
+    },
+    {
+      "name": "Speed",
+      "description": "Percepat atau perlambat video/audio/VN dengan pitch mengikuti kecepatan (0.25x-4x, maks 2 menit).",
+      "descriptionId": "Percepat atau perlambat video/audio/VN dengan pitch mengikuti kecepatan (0.25x-4x, maks 2 menit).",
+      "descriptionEn": "Speed up or slow down video/audio/VN with pitch following the speed (0.25x-4x, max 2 minutes).",
+      "aliases": [],
+      "category": "audiofx",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "speed",
         "audiofx"
       ]
     },

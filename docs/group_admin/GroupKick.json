@@ -1,0 +1,80 @@
+{
+  "name": "GroupKick",
+  "commands": [
+    "remove",
+    "groupkick",
+    "gkick",
+    "dor",
+    "tendang",
+    "keluarkan"
+  ],
+  "aliases": [],
+  "display": [
+    "GroupKick"
+  ],
+  "category": "group_admin",
+  "categories": [
+    "group_admin"
+  ],
+  "tags": [
+    "remove",
+    "groupkick",
+    "gkick",
+    "dor",
+    "tendang",
+    "keluarkan"
+  ],
+  "description": {
+    "id": "Keluarkan anggota tertentu dari obrolan grup",
+    "en": "Remove a specific member from the group chat"
+  },
+  "usage": "GroupKick",
+  "examples": [
+    "remove @user",
+    "groupkick @user",
+    "tendang (reply pesan)",
+    "gkick (reply message)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {
+    "admin": true
+  },
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/group",
+    "line": 121
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

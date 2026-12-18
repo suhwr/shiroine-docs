@@ -48,9 +48,9 @@
     },
     {
       "name": "Tidal",
-      "description": "Cari atau download track, album, atau video dari Tidal (HiFi quality)",
-      "descriptionId": "Cari atau download track, album, atau video dari Tidal (HiFi quality)",
-      "descriptionEn": "Search or download track, album, or video from Tidal (HiFi quality)",
+      "description": "Cari atau download track (gratis), album, playlist, atau video (Premium) dari Tidal (HiFi quality)",
+      "descriptionId": "Cari atau download track (gratis), album, playlist, atau video (Premium) dari Tidal (HiFi quality)",
+      "descriptionEn": "Search or download tracks (free), albums, playlists, or videos (Premium) from Tidal (HiFi quality)",
       "aliases": [],
       "category": "music",
       "permissions": {},

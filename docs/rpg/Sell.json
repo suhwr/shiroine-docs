@@ -1,0 +1,74 @@
+{
+  "name": "Sell",
+  "commands": [
+    "jual",
+    "sell",
+    "rpgsell"
+  ],
+  "aliases": [],
+  "display": [
+    "Sell"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "jual",
+    "sell",
+    "rpgsell"
+  ],
+  "description": {
+    "id": "Jual bahan mentah atau gear cadangan dari tas ke NPC RPG",
+    "en": "Sell raw materials or spare gear from your bag to the RPG NPC"
+  },
+  "usage": "Sell",
+  "examples": [
+    "jual mining_t1 10",
+    "jual gear 2",
+    "sell mining_t1 10",
+    "sell gear 2"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "group_community": true,
+    "private": true,
+    "group": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 318
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

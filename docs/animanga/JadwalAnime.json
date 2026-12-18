@@ -21,8 +21,8 @@
     "jadwal"
   ],
   "description": {
-    "id": "Lihat jadwal rilis anime ongoing hari ini atau per hari",
-    "en": "View ongoing anime release schedule for today or specific day"
+    "en": "View ongoing anime release schedule for today or specific day",
+    "id": "Lihat jadwal rilis anime ongoing hari ini atau per hari"
   },
   "usage": "JadwalAnime",
   "examples": [
@@ -43,7 +43,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -64,8 +63,8 @@
     "video": ""
   },
   "source": {
-    "file": "internal/plugins/anime",
-    "line": 161
+    "file": "internal/plugins/animanga",
+    "line": 173
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

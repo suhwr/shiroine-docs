@@ -1,0 +1,66 @@
+{
+  "name": "Seragam",
+  "commands": [
+    "seragam",
+    "kerja"
+  ],
+  "aliases": [],
+  "display": [
+    "Seragam"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "seragam",
+    "kerja"
+  ],
+  "description": {
+    "id": "Ganti pakaian foto/karakter menjadi berbagai seragam profesi lokal (--ojol, --indomaret, --alfamart, --pns, --sma, --satpam, --suster, --polisi, --tni, --dokter, --koki) menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+    "en": "Change the subject's outfit into Indonesian/local job uniforms (--ojol, --indomaret, --alfamart, --pns, --sma, --satpam, --suster, --polisi, --tni, --dokter, --koki) using AI (Premium Only, 2–3 AI Limits)."
+  },
+  "usage": "Seragam",
+  "examples": [
+    "seragam --ojol (kirim/reply gambar)",
+    "seragam --indomaret (kirim/reply gambar)",
+    "kerja --pns (kirim/reply gambar)",
+    "seragam --ojol (send/reply image)",
+    "seragam --indomaret (send/reply image)",
+    "kerja --pns (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "all",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

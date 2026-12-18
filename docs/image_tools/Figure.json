@@ -1,0 +1,70 @@
+{
+  "name": "Figure",
+  "commands": [
+    "figure",
+    "actionfigure",
+    "jadifigure",
+    "nendoroid"
+  ],
+  "aliases": [],
+  "display": [
+    "Figure"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "figure",
+    "actionfigure",
+    "jadifigure",
+    "nendoroid"
+  ],
+  "description": {
+    "id": "Ubah foto/karakter menjadi koleksi PVC figure, action figure dalam kotak blister (--box), atau --nendoroid menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+    "en": "Turn a photo/character into a collectible PVC figure, boxed action figure (--box), or --nendoroid using AI (Premium Only, 2–3 AI Limits)."
+  },
+  "usage": "Figure",
+  "examples": [
+    "figure (kirim/reply gambar)",
+    "figure --box (kirim/reply gambar)",
+    "nendoroid (kirim/reply gambar)",
+    "figure (send/reply image)",
+    "figure --box (send/reply image)",
+    "nendoroid (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "all",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

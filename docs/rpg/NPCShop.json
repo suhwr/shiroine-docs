@@ -1,0 +1,75 @@
+{
+  "name": "NPCShop",
+  "commands": [
+    "toko",
+    "npcshop",
+    "rpgshop",
+    "shoprpg"
+  ],
+  "aliases": [],
+  "display": [
+    "NPCShop"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "toko",
+    "npcshop",
+    "rpgshop",
+    "shoprpg"
+  ],
+  "description": {
+    "id": "Lihat katalog perlengkapan dan suplai yang dijual toko NPC RPG",
+    "en": "Browse consumables and gear sold by the RPG NPC shop"
+  },
+  "usage": "NPCShop",
+  "examples": [
+    "toko",
+    "npcshop",
+    "rpgshop"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 294
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

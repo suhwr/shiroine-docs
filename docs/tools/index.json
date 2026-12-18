@@ -1,7 +1,7 @@
 {
   "commands": [
     {
-      "name": "ASCII85",
+      "name": "Ascii85",
       "description": "Encode/decode teks menggunakan ascii85",
       "descriptionId": "Encode/decode teks menggunakan ascii85",
       "descriptionEn": "Encode/decode text using ascii85",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "name": "ATBASH",
+      "name": "Atbash",
       "description": "Encode/decode teks menggunakan atbash",
       "descriptionId": "Encode/decode teks menggunakan atbash",
       "descriptionEn": "Encode/decode text using atbash",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "name": "BASE32",
+      "name": "Base32",
       "description": "Encode/decode teks menggunakan base32",
       "descriptionId": "Encode/decode teks menggunakan base32",
       "descriptionEn": "Encode/decode text using base32",
@@ -121,7 +121,7 @@
       ]
     },
     {
-      "name": "BASE64",
+      "name": "Base64",
       "description": "Encode/decode teks menggunakan base64",
       "descriptionId": "Encode/decode teks menggunakan base64",
       "descriptionEn": "Encode/decode text using base64",
@@ -141,7 +141,7 @@
       ]
     },
     {
-      "name": "BASE85",
+      "name": "Base85",
       "description": "Encode/decode teks menggunakan base85",
       "descriptionId": "Encode/decode teks menggunakan base85",
       "descriptionEn": "Encode/decode text using base85",
@@ -181,7 +181,7 @@
       ]
     },
     {
-      "name": "BIN",
+      "name": "Bin",
       "description": "Encode/decode teks menggunakan bin",
       "descriptionId": "Encode/decode teks menggunakan bin",
       "descriptionEn": "Encode/decode text using bin",
@@ -201,7 +201,7 @@
       ]
     },
     {
-      "name": "BINARY",
+      "name": "Binary",
       "description": "Encode/decode teks menggunakan binary",
       "descriptionId": "Encode/decode teks menggunakan binary",
       "descriptionEn": "Encode/decode text using binary",
@@ -217,26 +217,6 @@
       "requireMedia": [],
       "tags": [
         "binary",
-        "tools"
-      ]
-    },
-    {
-      "name": "Blur",
-      "description": "Berikan efek blur pada gambar (gaussian, box, motion, pixelate).",
-      "descriptionId": "Berikan efek blur pada gambar (gaussian, box, motion, pixelate).",
-      "descriptionEn": "Apply blur effect to an image (gaussian, box, motion, pixelate).",
-      "aliases": [],
-      "category": "tools",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "blur",
         "tools"
       ]
     },
@@ -260,6 +240,46 @@
         "calc",
         "kalkulator",
         "tools"
+      ]
+    },
+    {
+      "name": "CekWA",
+      "description": "Cek akun WhatsApp, jumlah perangkat tertaut, detail setiap device, dan kecocokan sesi bot Shiroine.",
+      "descriptionId": "Cek akun WhatsApp, jumlah perangkat tertaut, detail setiap device, dan kecocokan sesi bot Shiroine.",
+      "descriptionEn": "Check a WhatsApp account, linked device count, each device detail, and Shiroine bot session matches.",
+      "aliases": [
+        "cekakun",
+        "cekperangkat",
+        "perangkat",
+        "ceklinked",
+        "linkeddevices",
+        "deviceinfo"
+      ],
+      "category": "tools",
+      "permissions": {
+        "owner": true,
+        "subowner": true,
+        "moderator": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "cekwa",
+        "cekakun",
+        "cekperangkat",
+        "perangkat",
+        "ceklinked",
+        "linkeddevices",
+        "deviceinfo",
+        "tools",
+        "owner",
+        "developer",
+        "subowner"
       ]
     },
     {
@@ -289,49 +309,6 @@
       ]
     },
     {
-      "name": "CoAscii",
-      "description": "Konversi gambar menjadi dokumen teks ASCII art (.txt).",
-      "descriptionId": "Konversi gambar menjadi dokumen teks ASCII art (.txt).",
-      "descriptionEn": "Convert an image to ASCII art text document (.txt).",
-      "aliases": [],
-      "category": "tools",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "coascii",
-        "ascii",
-        "toascii",
-        "asciiart",
-        "tools"
-      ]
-    },
-    {
-      "name": "Color",
-      "description": "Sesuaikan warna gambar dengan flag atau preset. Gunakan 'color list' untuk melihat preset.",
-      "descriptionId": "Sesuaikan warna gambar dengan flag atau preset. Gunakan 'color list' untuk melihat preset.",
-      "descriptionEn": "Adjust image colors using flags or presets. Use 'color list' to see presets.",
-      "aliases": [],
-      "category": "tools",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "color",
-        "tools"
-      ]
-    },
-    {
       "name": "Compress",
       "description": "Kompresi gambar cerdas dengan kualitas optimal, progressive scan & hemat ukuran",
       "descriptionId": "Kompresi gambar cerdas dengan kualitas optimal, progressive scan & hemat ukuran",
@@ -348,26 +325,6 @@
       "requireMedia": [],
       "tags": [
         "compress",
-        "tools"
-      ]
-    },
-    {
-      "name": "Crop",
-      "description": "Crop gambar: rasio (4:3), center, free, atau koordinat x/y",
-      "descriptionId": "Crop gambar: rasio (4:3), center, free, atau koordinat x/y",
-      "descriptionEn": "Crop image: ratio (4:3), center, free, or x/y coordinates",
-      "aliases": [],
-      "category": "tools",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "crop",
         "tools"
       ]
     },
@@ -451,26 +408,6 @@
         "fakethumbnail",
         "fakethumb",
         "spoofmedia",
-        "tools"
-      ]
-    },
-    {
-      "name": "Flip",
-      "description": "Balik gambar/video secara horizontal (h) atau vertikal (v)",
-      "descriptionId": "Balik gambar/video secara horizontal (h) atau vertikal (v)",
-      "descriptionEn": "Flip image/video horizontally (h) or vertically (v)",
-      "aliases": [],
-      "category": "tools",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "flip",
         "tools"
       ]
     },
@@ -580,7 +517,7 @@
       ]
     },
     {
-      "name": "HEX",
+      "name": "Hex",
       "description": "Encode/decode teks menggunakan hex",
       "descriptionId": "Encode/decode teks menggunakan hex",
       "descriptionEn": "Encode/decode text using hex",
@@ -639,48 +576,6 @@
         "tools",
         "limit",
         "limit harian"
-      ]
-    },
-    {
-      "name": "IQC",
-      "description": "Buat screenshot iPhone WhatsApp Chat (self-host)\nArgs opsional: --time=HH:MM --battery=0-100 --carrier=NAMA\nSupport embed gambar: kirim/reply gambar + teks",
-      "descriptionId": "Buat screenshot iPhone WhatsApp Chat (self-host)\nArgs opsional: --time=HH:MM --battery=0-100 --carrier=NAMA\nSupport embed gambar: kirim/reply gambar + teks",
-      "descriptionEn": "Create iPhone WhatsApp Chat screenshot (self-hosted)\nOptional args: --time=HH:MM --battery=0-100 --carrier=NAME\nEmbed image: send/reply image + text",
-      "aliases": [],
-      "category": "tools",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "iqc",
-        "tools"
-      ]
-    },
-    {
-      "name": "JadiBurik",
-      "description": "Turunkan kualitas media (image, audio, video) secara drastis.",
-      "descriptionId": "Turunkan kualitas media (image, audio, video) secara drastis.",
-      "descriptionEn": "Drastically lower the quality of media (image, audio, video).",
-      "aliases": [],
-      "category": "tools",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "jadiburik",
-        "burik",
-        "lowquality",
-        "tools"
       ]
     },
     {
@@ -787,9 +682,9 @@
     },
     {
       "name": "MediaQuality",
-      "description": "Menganalisis spesifikasi dan kualitas dari gambar, video, atau audio",
-      "descriptionId": "Menganalisis spesifikasi dan kualitas dari gambar, video, atau audio",
-      "descriptionEn": "Analyze specifications and quality of an image, video, or audio",
+      "description": "Analisis forensik kualitas gambar, video, audio, stiker, & dokumen (Spek spektrogram, EBU R128, BPP, blockiness, EXIF) — Gratis",
+      "descriptionId": "Analisis forensik kualitas gambar, video, audio, stiker, & dokumen (Spek spektrogram, EBU R128, BPP, blockiness, EXIF) — Gratis",
+      "descriptionEn": "Expert forensic quality analysis for images, videos, audio, stickers, & documents (Spek spectrogram, EBU R128, BPP, blockiness, EXIF) — Free",
       "aliases": [],
       "category": "tools",
       "permissions": {},
@@ -807,7 +702,7 @@
       ]
     },
     {
-      "name": "MORSE",
+      "name": "Morse",
       "description": "Encode/decode teks menggunakan morse",
       "descriptionId": "Encode/decode teks menggunakan morse",
       "descriptionEn": "Encode/decode text using morse",
@@ -849,7 +744,7 @@
       ]
     },
     {
-      "name": "OCT",
+      "name": "Oct",
       "description": "Encode/decode teks menggunakan oct",
       "descriptionId": "Encode/decode teks menggunakan oct",
       "descriptionEn": "Encode/decode text using oct",
@@ -869,7 +764,7 @@
       ]
     },
     {
-      "name": "OCTAL",
+      "name": "Octal",
       "description": "Encode/decode teks menggunakan octal",
       "descriptionId": "Encode/decode teks menggunakan octal",
       "descriptionEn": "Encode/decode text using octal",
@@ -929,27 +824,6 @@
         "fotolive",
         "motionphoto",
         "livephoto",
-        "tools"
-      ]
-    },
-    {
-      "name": "Pixelate",
-      "description": "Ubah gambar menjadi pixel art. Angka menunjukkan ukuran blok piksel (2-100), makin besar makin kotak-kotak.",
-      "descriptionId": "Ubah gambar menjadi pixel art. Angka menunjukkan ukuran blok piksel (2-100), makin besar makin kotak-kotak.",
-      "descriptionEn": "Convert image to pixel art. Number represents pixel block size (2-100), larger means more blocky.",
-      "aliases": [],
-      "category": "tools",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "pixelate",
-        "pixel",
         "tools"
       ]
     },
@@ -1036,50 +910,6 @@
       ]
     },
     {
-      "name": "RemoveBG",
-      "description": "Hapus background foto/stiker menggunakan AI (model: pixelcut, removebg, rembg, local)",
-      "descriptionId": "Hapus background foto/stiker menggunakan AI (model: pixelcut, removebg, rembg, local)",
-      "descriptionEn": "Remove photo/sticker background using AI (models: pixelcut, removebg, rembg, local)",
-      "aliases": [],
-      "category": "tools",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 1,
-      "limitType": "daily",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "removebg",
-        "rmbg",
-        "rbg",
-        "tools",
-        "limit",
-        "limit harian"
-      ]
-    },
-    {
-      "name": "Resize",
-      "description": "Ubah ukuran gambar. Gunakan nilai pixel absolut (contoh: 512 atau 512x512) atau persentase (contoh: 50%)",
-      "descriptionId": "Ubah ukuran gambar. Gunakan nilai pixel absolut (contoh: 512 atau 512x512) atau persentase (contoh: 50%)",
-      "descriptionEn": "Resize image. Use absolute pixel value (e.g. 512 or 512x512) or percentage (e.g. 50%)",
-      "aliases": [],
-      "category": "tools",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "resize",
-        "tools"
-      ]
-    },
-    {
       "name": "Reverse",
       "description": "Balik teks, audio (maks 10 menit) atau video (maks 1 menit, premium)",
       "descriptionId": "Balik teks, audio (maks 10 menit) atau video (maks 1 menit, premium)",
@@ -1122,7 +952,7 @@
       ]
     },
     {
-      "name": "ROT13",
+      "name": "Rot13",
       "description": "Encode/decode teks menggunakan rot13",
       "descriptionId": "Encode/decode teks menggunakan rot13",
       "descriptionEn": "Encode/decode text using rot13",
@@ -1142,30 +972,10 @@
       ]
     },
     {
-      "name": "Rotate",
-      "description": "Putar gambar atau video sebesar sudut tertentu (bebas, misal 45, -30, 270)",
-      "descriptionId": "Putar gambar atau video sebesar sudut tertentu (bebas, misal 45, -30, 270)",
-      "descriptionEn": "Rotate an image or video by any angle (e.g. 45, -30, 270)",
-      "aliases": [],
-      "category": "tools",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "rotate",
-        "tools"
-      ]
-    },
-    {
       "name": "Separate",
-      "description": "Pisahkan vokal, instrumen, drum, atau bass dari lagu/audio (👑 Premium).",
-      "descriptionId": "Pisahkan vokal, instrumen, drum, atau bass dari lagu/audio (👑 Premium).",
-      "descriptionEn": "Separate vocals, instruments, drums, or bass from audio/song (👑 Premium).",
+      "description": "Pisahkan vokal, instrumen, drum, atau bass dari lagu/audio (Premium).",
+      "descriptionId": "Pisahkan vokal, instrumen, drum, atau bass dari lagu/audio (Premium).",
+      "descriptionEn": "Separate vocals, instruments, drums, or bass from audio/song (Premium).",
       "aliases": [],
       "category": "tools",
       "permissions": {},
@@ -1204,26 +1014,6 @@
       "requireMedia": [],
       "tags": [
         "setqris",
-        "tools"
-      ]
-    },
-    {
-      "name": "Smooth",
-      "description": "Haluskan video menggunakan interpolasi frame 120fps (Premium, maks. 1:30 menit)",
-      "descriptionId": "Haluskan video menggunakan interpolasi frame 120fps (Premium, maks. 1:30 menit)",
-      "descriptionEn": "Smooth video with 120fps frame interpolation (Premium, max. 1:30 min)",
-      "aliases": [],
-      "category": "tools",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "smooth",
         "tools"
       ]
     },
@@ -1271,29 +1061,6 @@
         "tools",
         "premium",
         "vip"
-      ]
-    },
-    {
-      "name": "Stitch",
-      "description": "Gabungkan 2 hingga 15 gambar atau album foto secara horizontal atau vertikal",
-      "descriptionId": "Gabungkan 2 hingga 15 gambar atau album foto secara horizontal atau vertikal",
-      "descriptionEn": "Stitch 2 up to 15 images or photo albums horizontally or vertically",
-      "aliases": [],
-      "category": "tools",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "stitch",
-        "collage",
-        "gabung",
-        "gabungfoto",
-        "tools"
       ]
     },
     {
@@ -1563,31 +1330,6 @@
       ]
     },
     {
-      "name": "Upscaler",
-      "description": "Tingkatkan kualitas gambar menggunakan AI",
-      "descriptionId": "Tingkatkan kualitas gambar menggunakan AI",
-      "descriptionEn": "Enhance image quality using AI",
-      "aliases": [],
-      "category": "tools",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 1,
-      "limitType": "daily",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "upscaler",
-        "upscale",
-        "remini",
-        "hd",
-        "tools",
-        "limit",
-        "limit harian"
-      ]
-    },
-    {
       "name": "URL",
       "description": "Encode/decode teks menggunakan url",
       "descriptionId": "Encode/decode teks menggunakan url",
@@ -1632,17 +1374,22 @@
     },
     {
       "name": "WhatsAppStatus",
-      "description": "Ambil atau lihat pembaruan status WhatsApp yang diterima oleh bot",
-      "descriptionId": "Ambil atau lihat pembaruan status WhatsApp yang diterima oleh bot",
-      "descriptionEn": "Fetch or view WhatsApp status updates collected by the bot",
+      "description": "Ambil, cari, filter, dan pantau pembaruan status WhatsApp (khusus pemilik/owner bot)",
+      "descriptionId": "Ambil, cari, filter, dan pantau pembaruan status WhatsApp (khusus pemilik/owner bot)",
+      "descriptionEn": "Fetch, search, filter, and inspect WhatsApp status updates (bot owner only)",
       "aliases": [
         "sw",
         "statuswa",
         "swlist",
-        "listsw"
+        "listsw",
+        "whatsappstatus"
       ],
       "category": "tools",
-      "permissions": {},
+      "permissions": {
+        "bot": true,
+        "hasbot": true,
+        "owner": true
+      },
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
@@ -1657,7 +1404,9 @@
         "swlist",
         "listsw",
         "getsw",
-        "tools"
+        "tools",
+        "owner",
+        "developer"
       ]
     }
   ]

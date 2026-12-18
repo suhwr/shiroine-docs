@@ -19,8 +19,8 @@
     "malmanga"
   ],
   "description": {
-    "id": "Cari informasi dan skor anime/manga di MyAnimeList",
-    "en": "Search anime/manga info and scores on MyAnimeList"
+    "en": "Search anime/manga info and scores on MyAnimeList",
+    "id": "Cari informasi dan skor anime/manga di MyAnimeList"
   },
   "usage": "MyAnimeList",
   "examples": [
@@ -38,7 +38,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -59,8 +58,8 @@
     "video": ""
   },
   "source": {
-    "file": "internal/plugins/anime",
-    "line": 296
+    "file": "internal/plugins/animanga",
+    "line": 294
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

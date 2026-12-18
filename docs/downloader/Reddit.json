@@ -1,0 +1,63 @@
+{
+  "name": "Reddit",
+  "commands": [
+    "reddit",
+    "redditdl",
+    "rdl"
+  ],
+  "aliases": [],
+  "display": [
+    "Reddit"
+  ],
+  "category": "downloader",
+  "categories": [
+    "downloader"
+  ],
+  "tags": [
+    "reddit",
+    "redditdl",
+    "rdl"
+  ],
+  "description": {
+    "id": "Download foto/video/gallery dari Reddit",
+    "en": "Download photo/video/gallery from Reddit"
+  },
+  "usage": "Reddit",
+  "examples": [
+    "reddit https://www.reddit.com/r/.../comments/..."
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 1,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": true,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/downloader",
+    "line": 37
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

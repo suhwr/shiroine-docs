@@ -15,8 +15,8 @@
     "credeem"
   ],
   "description": {
-    "id": "Buat kode redeem limit tanpa kuota (owner only)",
-    "en": "Create limit redeem code without quota (owner only)"
+    "en": "Create limit redeem code without quota (owner only)",
+    "id": "Buat kode redeem limit tanpa kuota (owner only)"
   },
   "usage": "CRedeem <teks>",
   "examples": [
@@ -44,7 +44,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -68,5 +67,5 @@
     "file": "internal/plugins/developer",
     "line": 61
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

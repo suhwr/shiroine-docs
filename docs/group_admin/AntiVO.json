@@ -17,8 +17,8 @@
     "antiviewonce"
   ],
   "description": {
-    "en": "Configure anti view-once message protection in group",
-    "id": "Atur proteksi anti pesan sekali lihat (viewonce) di grup"
+    "id": "Atur proteksi anti pesan sekali lihat (viewonce) di grup",
+    "en": "Configure anti view-once message protection in group"
   },
   "usage": "AntiVO",
   "examples": [
@@ -40,14 +40,13 @@
     "group_community": true
   },
   "permissions": {
-    "subowner": true,
-    "admin": true
+    "admin": true,
+    "subowner": true
   },
   "premiumOnly": "",
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -69,7 +68,7 @@
   },
   "source": {
     "file": "internal/plugins/group",
-    "line": 603
+    "line": 591
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

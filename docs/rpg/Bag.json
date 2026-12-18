@@ -1,0 +1,78 @@
+{
+  "name": "Bag",
+  "commands": [
+    "tas",
+    "bag",
+    "inv",
+    "inventory",
+    "rpgbag"
+  ],
+  "aliases": [],
+  "display": [
+    "Bag"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "tas",
+    "bag",
+    "inv",
+    "inventory",
+    "rpgbag"
+  ],
+  "description": {
+    "id": "Lihat isi tas, bahan, barang, dan daftar gear RPG",
+    "en": "View your RPG inventory, materials, goods, and gear"
+  },
+  "usage": "Bag",
+  "examples": [
+    "tas",
+    "inv",
+    "bag",
+    "inventory"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 282
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

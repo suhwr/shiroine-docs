@@ -17,8 +17,8 @@
     "params"
   ],
   "description": {
-    "en": "Inspect incoming WhatsApp message parameters as JSON",
-    "id": "Melihat parameter pesan WhatsApp yang diterima bot (JSON)"
+    "id": "Melihat parameter pesan WhatsApp yang diterima bot (JSON)",
+    "en": "Inspect incoming WhatsApp message parameters as JSON"
   },
   "usage": "Param",
   "examples": [
@@ -48,7 +48,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -69,8 +68,8 @@
     "video": ""
   },
   "source": {
-    "file": "internal/plugins/developer",
-    "line": 185
+    "file": "internal/plugins/tools",
+    "line": 186
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

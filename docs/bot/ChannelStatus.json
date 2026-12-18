@@ -1,0 +1,80 @@
+{
+  "name": "ChannelStatus",
+  "commands": [
+    "channelstatus"
+  ],
+  "aliases": [
+    "upswch",
+    "swch",
+    "statuschannel"
+  ],
+  "display": [
+    "ChannelStatus"
+  ],
+  "category": "bot",
+  "categories": [
+    "bot"
+  ],
+  "tags": [
+    "channelstatus",
+    "upswch",
+    "swch",
+    "statuschannel"
+  ],
+  "description": {
+    "id": "Terbitkan konten sebagai Status Saluran WhatsApp (24 jam) tanpa mengirim pesan ke saluran (teks/foto/video/GIF)",
+    "en": "Publish content as a 24-hour WhatsApp Channel Status without posting a message to the channel (text/photo/video/GIF)"
+  },
+  "usage": "ChannelStatus",
+  "examples": [
+    "upswch Status teks",
+    "upswch dengan media + caption",
+    "upswch --gif",
+    "upswch Text status",
+    "upswch with media + caption"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {
+    "hasbot": true
+  },
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/bot",
+    "line": 118
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

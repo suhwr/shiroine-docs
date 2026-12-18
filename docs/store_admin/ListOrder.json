@@ -19,8 +19,8 @@
     "orderan"
   ],
   "description": {
-    "id": "Lihat antrean pesanan aktif yang belum selesai (Staff / Owner Toko)",
-    "en": "View active pending and processing orders queue (Store Staff / Owner)"
+    "en": "View active pending and processing orders queue (Store Staff / Owner)",
+    "id": "Lihat antrean pesanan aktif yang belum selesai (Staff / Owner Toko)"
   },
   "usage": "ListOrder",
   "examples": [
@@ -37,7 +37,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -59,7 +58,7 @@
   },
   "source": {
     "file": "internal/plugins/store",
-    "line": 631
+    "line": 667
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

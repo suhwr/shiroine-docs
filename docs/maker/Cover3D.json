@@ -1,0 +1,73 @@
+{
+  "name": "Cover3D",
+  "commands": [
+    "cover",
+    "cover3d",
+    "magazine",
+    "majalah",
+    "poster",
+    "depthcover"
+  ],
+  "aliases": [],
+  "display": [
+    "Cover3D"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "cover",
+    "cover3d",
+    "magazine",
+    "majalah",
+    "poster",
+    "depthcover"
+  ],
+  "description": {
+    "id": "Cover majalah 3D depth, poster film, cover manga & wallpaper iOS lockscreen",
+    "en": "3D depth magazine cover, movie poster, manga volume & iOS lockscreen wallpaper"
+  },
+  "usage": "Cover3D",
+  "examples": [
+    "cover VOGUE | Nayla Cantika",
+    "poster SENJA DI KOTA | Official Film",
+    "cover --wallpaper --clock=09:41",
+    "cover SHIRO | VOL 01 --manga",
+    "poster MIDNIGHT ECHO | A Shiroine Film"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 104
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

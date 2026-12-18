@@ -149,7 +149,7 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
+      "delaySeconds": 0,
       "minArgs": 0,
       "requireMedia": [],
       "tags": [

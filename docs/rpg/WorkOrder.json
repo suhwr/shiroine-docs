@@ -1,0 +1,70 @@
+{
+  "name": "WorkOrder",
+  "commands": [
+    "workorder",
+    "wo"
+  ],
+  "aliases": [],
+  "display": [
+    "WorkOrder"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "workorder",
+    "wo"
+  ],
+  "description": {
+    "id": "Setor bahan ke NPC untuk menaikkan level profesi pengrajin",
+    "en": "Turn in materials to the NPC for crafting profession XP"
+  },
+  "usage": "WorkOrder",
+  "examples": [
+    "workorder",
+    "workorder 10"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 244
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

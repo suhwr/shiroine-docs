@@ -1,0 +1,63 @@
+{
+  "name": "JadiBurik",
+  "commands": [
+    "jadiburik",
+    "burik",
+    "lowquality"
+  ],
+  "aliases": [],
+  "display": [
+    "JadiBurik"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "jadiburik",
+    "burik",
+    "lowquality"
+  ],
+  "description": {
+    "en": "Drastically lower the quality of media (image, audio, video).",
+    "id": "Turunkan kualitas media (image, audio, video) secara drastis."
+  },
+  "usage": "JadiBurik",
+  "examples": [
+    "jadiburik (reply media)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 147
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

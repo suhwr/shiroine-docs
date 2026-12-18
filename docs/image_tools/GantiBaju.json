@@ -1,0 +1,66 @@
+{
+  "name": "GantiBaju",
+  "commands": [
+    "gantibaju",
+    "outfit",
+    "tukarbaju"
+  ],
+  "aliases": [],
+  "display": [
+    "GantiBaju"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "gantibaju",
+    "outfit",
+    "tukarbaju"
+  ],
+  "description": {
+    "id": "Ganti pakaian orang/karakter di foto sesuai teks prompt tanpa mengubah wajah dan latar menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+    "en": "Replace the subject's outfit according to your text prompt while preserving face and background using AI (Premium Only, 2–3 AI Limits)."
+  },
+  "usage": "GantiBaju",
+  "examples": [
+    "gantibaju jaket kulit hitam dan kaos putih (kirim/reply gambar)",
+    "outfit hoodie oversize abu-abu (kirim/reply gambar)",
+    "gantibaju black leather jacket and white tee (send/reply image)",
+    "outfit oversized grey hoodie (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "all",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

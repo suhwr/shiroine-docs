@@ -15,8 +15,8 @@
     "deepseek"
   ],
   "description": {
-    "en": "Chat with DeepSeek without persona (text only)",
-    "id": "Chat dengan DeepSeek tanpa persona (hanya teks)"
+    "id": "Chat dengan DeepSeek tanpa persona (hanya teks)",
+    "en": "Chat with DeepSeek without persona (text only)"
   },
   "usage": "DeepSeek",
   "examples": [
@@ -43,7 +43,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 2,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -65,7 +64,7 @@
   },
   "source": {
     "file": "internal/plugins/ai",
-    "line": 122
+    "line": 63
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

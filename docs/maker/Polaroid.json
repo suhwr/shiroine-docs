@@ -1,0 +1,62 @@
+{
+  "name": "Polaroid",
+  "commands": [
+    "polaroid",
+    "photodump"
+  ],
+  "aliases": [],
+  "display": [
+    "Polaroid"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "polaroid",
+    "photodump"
+  ],
+  "description": {
+    "id": "Foto jadi polaroid yang digantung (1–4 foto, caption tulisan tangan)",
+    "en": "Photos as hanging polaroids (1–4 photos, handwritten captions)"
+  },
+  "usage": "Polaroid",
+  "examples": [
+    "polaroid summer '26 ☀️",
+    "polaroid bestie | us 💕 | trip!"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 50
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

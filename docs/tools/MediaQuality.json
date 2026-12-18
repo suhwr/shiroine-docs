@@ -17,13 +17,14 @@
     "mq"
   ],
   "description": {
-    "id": "Menganalisis spesifikasi dan kualitas dari gambar, video, atau audio",
-    "en": "Analyze specifications and quality of an image, video, or audio"
+    "id": "Analisis forensik kualitas gambar, video, audio, stiker, & dokumen (Spek spektrogram, EBU R128, BPP, blockiness, EXIF) — Gratis",
+    "en": "Expert forensic quality analysis for images, videos, audio, stickers, & documents (Spek spectrogram, EBU R128, BPP, blockiness, EXIF) — Free"
   },
   "usage": "MediaQuality",
   "examples": [
-    "mediaquality (reply gambar/video/audio)",
-    "mediaquality (reply image/video/audio)"
+    "mq (reply media/dokumen)",
+    "mq --text (reply media)",
+    "mq (reply media/document)"
   ],
   "minArgs": 0,
   "args": {},
@@ -35,7 +36,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -57,7 +57,7 @@
   },
   "source": {
     "file": "internal/plugins/tools",
-    "line": 177
+    "line": 427
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

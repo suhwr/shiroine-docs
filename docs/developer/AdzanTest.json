@@ -1,0 +1,74 @@
+{
+  "name": "AdzanTest",
+  "commands": [
+    "adzantest",
+    "testadzan"
+  ],
+  "aliases": [],
+  "display": [
+    "AdzanTest"
+  ],
+  "category": "developer",
+  "categories": [
+    "developer"
+  ],
+  "tags": [
+    "adzantest",
+    "testadzan"
+  ],
+  "description": {
+    "id": "Kirim voice note adzan ke chat ini sekarang untuk mengetes pengiriman",
+    "en": "Send the adzan voice note to this chat now to test delivery"
+  },
+  "usage": "AdzanTest",
+  "examples": [
+    "adzantest",
+    "adzantest subuh",
+    "adzantest dzuhur raw",
+    "adzantest dzuhur nonptt"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {
+    "owner": true
+  },
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/developer",
+    "line": 104
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

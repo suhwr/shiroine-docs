@@ -1,0 +1,67 @@
+{
+  "name": "Arena",
+  "commands": [
+    "arena"
+  ],
+  "aliases": [],
+  "display": [
+    "Arena"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "arena"
+  ],
+  "description": {
+    "en": "View RPG arena ELO ladder and your open duel challenges",
+    "id": "Lihat peringkat ELO arena RPG dan daftar tantangan duel aktif"
+  },
+  "usage": "Arena",
+  "examples": [
+    "arena"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "group": true,
+    "group_community": true,
+    "private": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 708
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

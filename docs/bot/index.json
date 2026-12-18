@@ -126,15 +126,16 @@
     },
     {
       "name": "ChannelPost",
-      "description": "Upload konten (teks/media) ke saluran WhatsApp yang dikelola (dukung flag --gif, --nowaveform, dan --upsw)",
-      "descriptionId": "Upload konten (teks/media) ke saluran WhatsApp yang dikelola (dukung flag --gif, --nowaveform, dan --upsw)",
-      "descriptionEn": "Upload content (text/media) to managed WhatsApp channels (supports --gif, --nowaveform, and --upsw flags)",
+      "description": "Upload konten (teks/media/album/stiker audio) ke saluran WhatsApp yang dikelola (flag: --sa, --gif, --nowaveform, --upsw, --chsw)",
+      "descriptionId": "Upload konten (teks/media/album/stiker audio) ke saluran WhatsApp yang dikelola (flag: --sa, --gif, --nowaveform, --upsw, --chsw)",
+      "descriptionEn": "Upload content (text/media/album/audio sticker) to managed WhatsApp channels (flags: --sa, --gif, --nowaveform, --upsw, --chsw)",
       "aliases": [
         "upch",
         "postchannel",
         "kirimsaluran",
         "upsaluran",
-        "chpost"
+        "chpost",
+        "upsl"
       ],
       "category": "bot",
       "permissions": {
@@ -154,6 +155,36 @@
         "kirimsaluran",
         "upsaluran",
         "chpost",
+        "upsl",
+        "bot"
+      ]
+    },
+    {
+      "name": "ChannelStatus",
+      "description": "Terbitkan konten sebagai Status Saluran WhatsApp (24 jam) tanpa mengirim pesan ke saluran (teks/foto/video/GIF)",
+      "descriptionId": "Terbitkan konten sebagai Status Saluran WhatsApp (24 jam) tanpa mengirim pesan ke saluran (teks/foto/video/GIF)",
+      "descriptionEn": "Publish content as a 24-hour WhatsApp Channel Status without posting a message to the channel (text/photo/video/GIF)",
+      "aliases": [
+        "upswch",
+        "swch",
+        "statuschannel"
+      ],
+      "category": "bot",
+      "permissions": {
+        "hasbot": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "channelstatus",
+        "upswch",
+        "swch",
+        "statuschannel",
         "bot"
       ]
     },

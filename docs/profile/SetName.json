@@ -17,8 +17,8 @@
     "setname"
   ],
   "description": {
-    "en": "Set profile name",
-    "id": "Mengatur nama profil"
+    "id": "Mengatur nama profil",
+    "en": "Set profile name"
   },
   "usage": "SetName",
   "examples": [
@@ -36,7 +36,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -58,7 +57,7 @@
   },
   "source": {
     "file": "internal/plugins/profile",
-    "line": 69
+    "line": 61
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

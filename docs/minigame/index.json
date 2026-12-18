@@ -45,6 +45,28 @@
       ]
     },
     {
+      "name": "Chess",
+      "description": "Mainkan game catur papan melawan AI Chess via webview WhatsApp",
+      "descriptionId": "Mainkan game catur papan melawan AI Chess via webview WhatsApp",
+      "descriptionEn": "Play Chess",
+      "aliases": [],
+      "category": "minigame",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "game",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "chess",
+        "minigame",
+        "game",
+        "limit-game"
+      ]
+    },
+    {
       "name": "DinoRun",
       "description": "Mainkan game lari T-Rex melompati rintangan Dino Run via webview WhatsApp",
       "descriptionId": "Mainkan game lari T-Rex melompati rintangan Dino Run via webview WhatsApp",

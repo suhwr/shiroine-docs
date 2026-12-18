@@ -17,8 +17,8 @@
     "antitakeover"
   ],
   "description": {
-    "id": "Lindungi grup dari kudeta/takeover admin tak tepercaya dan akun bot manual",
-    "en": "Protect group from unauthorized admin or manual bot account takeover"
+    "en": "Protect group from unauthorized admin or manual bot account takeover",
+    "id": "Lindungi grup dari kudeta/takeover admin tak tepercaya dan akun bot manual"
   },
   "usage": "AntiKudeta",
   "examples": [
@@ -49,7 +49,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -71,7 +70,7 @@
   },
   "source": {
     "file": "internal/plugins/group",
-    "line": 463
+    "line": 597
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

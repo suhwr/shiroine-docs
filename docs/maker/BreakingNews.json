@@ -1,0 +1,70 @@
+{
+  "name": "BreakingNews",
+  "commands": [
+    "breaking",
+    "breakingnews",
+    "fakenews",
+    "koran",
+    "newspaper"
+  ],
+  "aliases": [],
+  "display": [
+    "BreakingNews"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "breaking",
+    "breakingnews",
+    "fakenews",
+    "koran",
+    "newspaper"
+  ],
+  "description": {
+    "en": "TV Breaking News broadcast, Cable Alert, Vintage Newspaper & Tabloid cover from photo/avatar",
+    "id": "Berita TV Breaking News, Cable Alert, Koran Jadul & Cover Tabloid dari foto/PP"
+  },
+  "usage": "BreakingNews",
+  "examples": [
+    "breaking WARGA HEBOH ADMIN KETIDURAN | Grup sepi sejak subuh",
+    "koran KISAH LEGENDA GRUP | Dilaporkan langsung dari lokasi",
+    "breaking LOCAL LEGEND SPOTTED AGAIN | Live eyewitness reports --cnn",
+    "koran HISTORIC DAY IN TOWN | Front page special edition"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 88
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

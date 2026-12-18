@@ -145,6 +145,30 @@
       ]
     },
     {
+      "name": "RekomendasiAnime",
+      "description": "Rekomendasi anime trending, mirip judul tertentu, atau berdasarkan genre via AniList",
+      "descriptionId": "Rekomendasi anime trending, mirip judul tertentu, atau berdasarkan genre via AniList",
+      "descriptionEn": "Anime recommendations: trending, similar to a title, or by genre via AniList",
+      "aliases": [],
+      "category": "animanga",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "rekomendasianime",
+        "rekomanime",
+        "rekanime",
+        "animerec",
+        "animecom",
+        "animanga"
+      ]
+    },
+    {
       "name": "SauceNAO",
       "description": "Cari sumber gambar anime/ilustrasi menggunakan SauceNAO (kirim/reply gambar)",
       "descriptionId": "Cari sumber gambar anime/ilustrasi menggunakan SauceNAO (kirim/reply gambar)",

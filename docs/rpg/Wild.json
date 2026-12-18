@@ -1,0 +1,74 @@
+{
+  "name": "Wild",
+  "commands": [
+    "liar",
+    "wild"
+  ],
+  "aliases": [],
+  "display": [
+    "Wild"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "liar",
+    "wild"
+  ],
+  "description": {
+    "id": "Cek atau ubah status mode PvP liar dan pantau nilai Infamy",
+    "en": "Check or toggle wild PvP mode and view your Infamy"
+  },
+  "usage": "Wild",
+  "examples": [
+    "liar",
+    "liar on",
+    "liar off",
+    "wild",
+    "wild on",
+    "wild off"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 624
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

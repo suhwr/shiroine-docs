@@ -1,0 +1,78 @@
+{
+  "name": "GameStyle",
+  "commands": [
+    "ps2",
+    "gta",
+    "tominecraft",
+    "lego",
+    "pixar",
+    "gamestyle"
+  ],
+  "aliases": [],
+  "display": [
+    "GameStyle"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "ps2",
+    "gta",
+    "tominecraft",
+    "lego",
+    "pixar",
+    "gamestyle"
+  ],
+  "description": {
+    "id": "Ubah foto menjadi gaya grafik game/kartun ikonik (--ps2, --gta, --minecraft, --lego, --pixar) menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+    "en": "Transform a photo into iconic game/cartoon styles (--ps2, --gta, --minecraft, --lego, --pixar) using AI (Premium Only, 2–3 AI Limits)."
+  },
+  "usage": "GameStyle",
+  "examples": [
+    "ps2 (kirim/reply gambar)",
+    "gta (kirim/reply gambar)",
+    "tominecraft (kirim/reply gambar)",
+    "lego (kirim/reply gambar)",
+    "pixar (kirim/reply gambar)",
+    "ps2 (send/reply image)",
+    "gta (send/reply image)",
+    "tominecraft (send/reply image)",
+    "lego (send/reply image)",
+    "pixar (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "all",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

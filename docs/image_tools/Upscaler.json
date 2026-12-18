@@ -1,0 +1,69 @@
+{
+  "name": "Upscaler",
+  "commands": [
+    "upscaler",
+    "upscale",
+    "remini",
+    "hd"
+  ],
+  "aliases": [],
+  "display": [
+    "Upscaler"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "upscaler",
+    "upscale",
+    "remini",
+    "hd"
+  ],
+  "description": {
+    "id": "Tingkatkan kualitas & resolusi gambar menggunakan AI hingga 24 MP (SeedVR2, ESRGAN, Anime)",
+    "en": "Enhance image quality & resolution with AI up to 24 MP (SeedVR2, ESRGAN, Anime)"
+  },
+  "usage": "Upscaler",
+  "examples": [
+    "hd",
+    "hd list",
+    "hd seedvr2 x4",
+    "hd --anime x4",
+    "hd esrgan --face"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 1,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 453
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

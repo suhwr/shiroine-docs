@@ -42,6 +42,8 @@
   "examples": [
     "schedulegroup list",
     "schedulegroup tz Asia/Jakarta",
+    "schedulegroup in 15m Rapat dimulai!",
+    "schedulegroup every 30m weekdays Cek laporan!",
     "schedulegroup open 05:00 weekdays Obrolan dibuka!",
     "schedulegroup close 22:00 weekdays Obrolan ditutup.",
     "schedulegroup msg 08:30 weekdays Waktunya standup!",
@@ -50,6 +52,8 @@
     "schedulegroup on 1234",
     "schedulegroup del 1234",
     "schedulegroup edit 1234 06:00 weekdays Obrolan dibuka jam 6",
+    "schedulegroup in 15m Meeting starts now!",
+    "schedulegroup every 30m weekdays Check reports!",
     "schedulegroup open 05:00 weekdays Chat opened!",
     "schedulegroup close 22:00 weekdays Chat closed.",
     "schedulegroup msg 08:30 weekdays Standup time!",
@@ -76,7 +80,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -98,7 +101,7 @@
   },
   "source": {
     "file": "internal/plugins/group",
-    "line": 1182
+    "line": 1468
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

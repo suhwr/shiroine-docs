@@ -1,0 +1,75 @@
+{
+  "name": "AlightMotion",
+  "commands": [
+    "alightmotion",
+    "amdl",
+    "almdl",
+    "am"
+  ],
+  "aliases": [],
+  "display": [
+    "AlightMotion"
+  ],
+  "category": "downloader",
+  "categories": [
+    "downloader"
+  ],
+  "tags": [
+    "alightmotion",
+    "amdl",
+    "almdl",
+    "am"
+  ],
+  "description": {
+    "id": "Download package dan semua asset project Alight Motion",
+    "en": "Download Alight Motion project package and all its assets"
+  },
+  "usage": "AlightMotion",
+  "examples": [
+    "alightmotion https://alightcreative.com/am/share/u/.../p/..."
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community",
+    "newsletter"
+  ],
+  "chatTypes": {
+    "group_community": true,
+    "newsletter": true,
+    "private": true,
+    "group": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 1,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": true,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/downloader",
+    "line": 100
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

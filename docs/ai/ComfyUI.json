@@ -17,15 +17,16 @@
     "comfyui"
   ],
   "description": {
-    "id": "Generate gambar anime modern DiT via ComfyUI (Nova Anime, Anima Base, Silvermoon. Support presets, img2img, & turbo).",
-    "en": "Generate modern DiT anime images via ComfyUI (Nova Anime, Anima Base, Silvermoon. Supports presets, img2img, & turbo)."
+    "id": "Generate & edit gambar via ComfyUI (Hires Fix, preset artistik, edit otomatis saat reply gambar).",
+    "en": "Generate & edit images via ComfyUI (Hires Fix, artist presets, automatic editing on image reply)."
   },
   "usage": "ComfyUI",
   "examples": [
-    "cui 1girl, silver hair, school uniform --illustrator",
-    "cui 1girl, hatsune miku --landscape --turbo",
-    "cui 1girl, frieren --character --base",
-    "cui --presets"
+    "cui 1girl, silver hair, sunset rooftop",
+    "cui 1girl, frieren --illustrator --landscape",
+    "cui ubah jaketnya jadi hitam (reply gambar untuk edit)",
+    "cui --presets",
+    "cui change her jacket to black (reply to image for editing)"
   ],
   "minArgs": 0,
   "args": {},
@@ -37,7 +38,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -59,7 +59,7 @@
   },
   "source": {
     "file": "internal/plugins/ai",
-    "line": 571
+    "line": 605
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

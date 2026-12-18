@@ -15,8 +15,8 @@
     "ocr"
   ],
   "description": {
-    "id": "Ekstrak teks dari foto/stiker menggunakan OCR (model: lens, ai, local)",
-    "en": "Extract text from photo/sticker using OCR (models: lens, ai, local)"
+    "en": "Extract text from photo/sticker using OCR (models: lens, ai, local)",
+    "id": "Ekstrak teks dari foto/stiker menggunakan OCR (model: lens, ai, local)"
   },
   "usage": "OCR",
   "examples": [
@@ -39,7 +39,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 1,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -61,7 +60,7 @@
   },
   "source": {
     "file": "internal/plugins/tools",
-    "line": 91
+    "line": 92
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

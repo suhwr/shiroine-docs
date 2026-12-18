@@ -1,0 +1,70 @@
+{
+  "name": "Raid",
+  "commands": [
+    "rampok",
+    "raid"
+  ],
+  "aliases": [],
+  "display": [
+    "Raid"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "rampok",
+    "raid"
+  ],
+  "description": {
+    "id": "Rampok karavan di rute berbahaya yang ditemukan lewat patroli",
+    "en": "Raid a caravan on a dangerous route found via patrol"
+  },
+  "usage": "Raid",
+  "examples": [
+    "rampok 3",
+    "raid 3"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 648
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

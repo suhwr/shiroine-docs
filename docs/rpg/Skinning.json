@@ -1,0 +1,74 @@
+{
+  "name": "Skinning",
+  "commands": [
+    "kuliti",
+    "kulit",
+    "skinning"
+  ],
+  "aliases": [],
+  "display": [
+    "Skinning"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "kuliti",
+    "kulit",
+    "skinning"
+  ],
+  "description": {
+    "en": "Gather RPG hides via skinning directly (100% main profession yield, 30% Tier 1 off-profession)",
+    "id": "Menguliti bahan kulit RPG langsung (profesi utama 100%, luar profesi 30% Tier 1)"
+  },
+  "usage": "Skinning",
+  "examples": [
+    "kuliti",
+    "kuliti 3",
+    "skinning 5",
+    "skinning"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 220
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

@@ -73,6 +73,30 @@
       ]
     },
     {
+      "name": "AdzanTest",
+      "description": "Kirim voice note adzan ke chat ini sekarang untuk mengetes pengiriman",
+      "descriptionId": "Kirim voice note adzan ke chat ini sekarang untuk mengetes pengiriman",
+      "descriptionEn": "Send the adzan voice note to this chat now to test delivery",
+      "aliases": [],
+      "category": "developer",
+      "permissions": {
+        "owner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "adzantest",
+        "testadzan",
+        "developer",
+        "owner"
+      ]
+    },
+    {
       "name": "BanMedia",
       "description": "Tandai media sebagai NSFW — langsung diblokir di semua grup",
       "descriptionId": "Tandai media sebagai NSFW — langsung diblokir di semua grup",
@@ -376,9 +400,9 @@
       "aliases": [],
       "category": "developer",
       "permissions": {
-        "owner": true,
         "moderator": true,
-        "subowner": true
+        "subowner": true,
+        "owner": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -458,9 +482,9 @@
       "aliases": [],
       "category": "developer",
       "permissions": {
+        "moderator": true,
         "subowner": true,
-        "owner": true,
-        "moderator": true
+        "owner": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -632,9 +656,9 @@
     },
     {
       "name": "Restart",
-      "description": "Restart aplikasi via PM2",
-      "descriptionId": "Restart aplikasi via PM2",
-      "descriptionEn": "Restart application via PM2",
+      "description": "Restart aplikasi via systemd",
+      "descriptionId": "Restart aplikasi via systemd",
+      "descriptionEn": "Restart application via systemd",
       "aliases": [],
       "category": "developer",
       "permissions": {
@@ -649,6 +673,30 @@
       "requireMedia": [],
       "tags": [
         "restart",
+        "developer",
+        "owner"
+      ]
+    },
+    {
+      "name": "RPGStats",
+      "description": "Dashboard ekonomi RPG: gold masuk dan keluar per sumber, gold beredar, dan pemain aktif",
+      "descriptionId": "Dashboard ekonomi RPG: gold masuk dan keluar per sumber, gold beredar, dan pemain aktif",
+      "descriptionEn": "RPG economy dashboard: gold created and destroyed per source, gold supply, and active players",
+      "aliases": [],
+      "category": "developer",
+      "permissions": {
+        "owner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "rpgstats",
+        "rpgeconomy",
         "developer",
         "owner"
       ]
@@ -728,7 +776,7 @@
       ]
     },
     {
-      "name": "Sticker React",
+      "name": "StickerReact",
       "description": "React pesan WhatsApp dengan stiker dari gambar (bisa tumpuk banyak react)",
       "descriptionId": "React pesan WhatsApp dengan stiker dari gambar (bisa tumpuk banyak react)",
       "descriptionEn": "React to a WhatsApp message with a sticker from image (supports stacking multiple reacts)",
@@ -745,7 +793,7 @@
       "minArgs": 0,
       "requireMedia": [],
       "tags": [
-        "sticker react",
+        "stickerreact",
         "sreact",
         "developer",
         "owner"
@@ -876,9 +924,9 @@
     },
     {
       "name": "Update",
-      "description": "Update dan restart aplikasi via PM2",
-      "descriptionId": "Update dan restart aplikasi via PM2",
-      "descriptionEn": "Update and restart application via PM2",
+      "description": "Update dan restart aplikasi via systemd",
+      "descriptionId": "Update dan restart aplikasi via systemd",
+      "descriptionEn": "Update and restart application via systemd",
       "aliases": [],
       "category": "developer",
       "permissions": {

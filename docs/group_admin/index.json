@@ -59,8 +59,8 @@
       "aliases": [],
       "category": "group_admin",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -86,8 +86,8 @@
       "aliases": [],
       "category": "group_admin",
       "permissions": {
-        "subowner": true,
-        "admin": true
+        "admin": true,
+        "subowner": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -123,6 +123,56 @@
       "requireMedia": [],
       "tags": [
         "anticall",
+        "group_admin",
+        "admin",
+        "subowner"
+      ]
+    },
+    {
+      "name": "AntiDelete",
+      "description": "Kirim ulang pesan lama saat ada anggota grup yang menghapus pesannya",
+      "descriptionId": "Kirim ulang pesan lama saat ada anggota grup yang menghapus pesannya",
+      "descriptionEn": "Re-send the original message when a group member deletes their message",
+      "aliases": [],
+      "category": "group_admin",
+      "permissions": {
+        "admin": true,
+        "subowner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "antidelete",
+        "group_admin",
+        "admin",
+        "subowner"
+      ]
+    },
+    {
+      "name": "AntiEdit",
+      "description": "Kirim ulang isi pesan lama saat ada anggota grup yang mengedit pesannya",
+      "descriptionId": "Kirim ulang isi pesan lama saat ada anggota grup yang mengedit pesannya",
+      "descriptionEn": "Send the previous version when a group member edits their message",
+      "aliases": [],
+      "category": "group_admin",
+      "permissions": {
+        "admin": true,
+        "subowner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "antiedit",
         "group_admin",
         "admin",
         "subowner"
@@ -237,8 +287,8 @@
       "aliases": [],
       "category": "group_admin",
       "permissions": {
-        "subowner": true,
-        "admin": true
+        "admin": true,
+        "subowner": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -289,8 +339,8 @@
       "aliases": [],
       "category": "group_admin",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -362,8 +412,8 @@
       "aliases": [],
       "category": "group_admin",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -546,6 +596,34 @@
         "group",
         "ginfo",
         "group_admin"
+      ]
+    },
+    {
+      "name": "GroupKick",
+      "description": "Keluarkan anggota tertentu dari obrolan grup",
+      "descriptionId": "Keluarkan anggota tertentu dari obrolan grup",
+      "descriptionEn": "Remove a specific member from the group chat",
+      "aliases": [],
+      "category": "group_admin",
+      "permissions": {
+        "admin": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "groupkick",
+        "remove",
+        "gkick",
+        "dor",
+        "tendang",
+        "keluarkan",
+        "group_admin",
+        "admin"
       ]
     },
     {
@@ -887,8 +965,8 @@
       "aliases": [],
       "category": "group_admin",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -979,30 +1057,6 @@
       ]
     },
     {
-      "name": "Remove",
-      "description": "Keluarkan anggota tertentu dari obrolan grup",
-      "descriptionId": "Keluarkan anggota tertentu dari obrolan grup",
-      "descriptionEn": "Remove a specific member from the group chat",
-      "aliases": [],
-      "category": "group_admin",
-      "permissions": {
-        "admin": true
-      },
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "requireMedia": [],
-      "tags": [
-        "remove",
-        "dor",
-        "group_admin",
-        "admin"
-      ]
-    },
-    {
       "name": "Revoke",
       "description": "Reset tautan undangan grup dan buat tautan baru",
       "descriptionId": "Reset tautan undangan grup dan buat tautan baru",
@@ -1010,8 +1064,8 @@
       "aliases": [],
       "category": "group_admin",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -1196,6 +1250,32 @@
       ]
     },
     {
+      "name": "SetTheme",
+      "description": "Mengganti tema obrolan & wallpaper grup untuk seluruh anggota",
+      "descriptionId": "Mengganti tema obrolan & wallpaper grup untuk seluruh anggota",
+      "descriptionEn": "Change shared group chat theme & wallpaper for all members",
+      "aliases": [],
+      "category": "group_admin",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "minArgs": 0,
+      "requireMedia": [],
+      "tags": [
+        "settheme",
+        "theme",
+        "temagrup",
+        "settema",
+        "grouptheme",
+        "gctheme",
+        "resettheme",
+        "group_admin"
+      ]
+    },
+    {
       "name": "SetTimezone",
       "description": "Set zona waktu grup untuk keperluan jadwal dan aktivitas",
       "descriptionId": "Set zona waktu grup untuk keperluan jadwal dan aktivitas",
@@ -1281,8 +1361,8 @@
       "aliases": [],
       "category": "group_admin",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,

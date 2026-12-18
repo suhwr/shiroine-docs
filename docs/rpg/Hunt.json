@@ -1,0 +1,72 @@
+{
+  "name": "Hunt",
+  "commands": [
+    "berburu",
+    "hunt"
+  ],
+  "aliases": [],
+  "display": [
+    "Hunt"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "berburu",
+    "hunt"
+  ],
+  "description": {
+    "id": "Berburu monster zona kota (elite, peti, sergapan) memakai stamina untuk gold, XP, dan kulit",
+    "en": "Hunt the city's zone monsters (elites, chests, ambushes) using stamina for gold, XP, and hides"
+  },
+  "usage": "Hunt",
+  "examples": [
+    "berburu",
+    "berburu 5",
+    "hunt",
+    "hunt 5"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "group_community": true,
+    "private": true,
+    "group": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 136
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

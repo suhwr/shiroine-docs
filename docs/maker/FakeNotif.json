@@ -1,0 +1,66 @@
+{
+  "name": "FakeNotif",
+  "commands": [
+    "fakenotif",
+    "fakenotifwa",
+    "notifwa"
+  ],
+  "aliases": [],
+  "display": [
+    "FakeNotif"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "fakenotif",
+    "fakenotifwa",
+    "notifwa"
+  ],
+  "description": {
+    "en": "Phone lock screen with fake chat notifications and custom wallpaper",
+    "id": "Lockscreen HP dengan notifikasi chat palsu dan wallpaper kustom"
+  },
+  "usage": "FakeNotif",
+  "examples": [
+    "fakenotif Mantan | aku kangen kamu | 02:14 | Sabtu, 14 Februari",
+    "fakenotif --bg --dark Mantan | udah tidur? | 23:45",
+    "fakenotif Ex | i miss you | 02:14 | Saturday, 14 February",
+    "fakenotif --bg --dark Ex | are you awake? | 23:45"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 169
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Action",
+  "commands": [
+    "aksi",
+    "action"
+  ],
+  "aliases": [],
+  "display": [
+    "Action"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "aksi",
+    "action"
+  ],
+  "description": {
+    "id": "Kirim aksi tempur karaktermu di ronde dungeon party",
+    "en": "Submit your combat action for the current dungeon round"
+  },
+  "usage": "Action",
+  "examples": [
+    "aksi serang",
+    "aksi skill",
+    "aksi heal",
+    "action attack",
+    "action skill",
+    "action heal"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 575
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

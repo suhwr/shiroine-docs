@@ -1,0 +1,85 @@
+{
+  "name": "XPost",
+  "commands": [
+    "xpost",
+    "tweet",
+    "faketweet",
+    "twpost",
+    "snapx",
+    "xsnap",
+    "xcard",
+    "snaptweet",
+    "tweetcard",
+    "xcarousel",
+    "xthread"
+  ],
+  "aliases": [],
+  "display": [
+    "XPost"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "xpost",
+    "tweet",
+    "faketweet",
+    "twpost",
+    "snapx",
+    "xsnap",
+    "xcard",
+    "snaptweet",
+    "tweetcard",
+    "xcarousel",
+    "xthread"
+  ],
+  "description": {
+    "id": "Generator X/Twitter & SnapX dari link tweet asli atau teks custom (card, glass, thread, poll, community note & carousel multi-slide)",
+    "en": "X/Twitter & SnapX studio generator from live tweet URLs or custom text (card, glass, thread, poll, community note & multi-slide carousel)"
+  },
+  "usage": "XPost",
+  "examples": [
+    "snapx https://x.com/user/status/123 --bg=sunset",
+    "xcarousel https://x.com/user/status/123 --bg=aurora",
+    "xpost Pilih mana? --poll=Kopi:68|Teh:32 --card --bg=ocean",
+    "xthread Tweet pertama || Lanjutan kedua || Penutup --bg=midnight",
+    "snapx https://x.com/user/status/123 --glass --story",
+    "xcarousel Slide 1 hook || Slide 2 insight || Slide 3 wrap-up --bg=sunset",
+    "xpost Big claim here --note=Readers verified this is a joke --card"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 413
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

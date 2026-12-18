@@ -1,0 +1,70 @@
+{
+  "name": "AntiEdit",
+  "commands": [
+    "antiedit"
+  ],
+  "aliases": [],
+  "display": [
+    "AntiEdit"
+  ],
+  "category": "group_admin",
+  "categories": [
+    "group_admin"
+  ],
+  "tags": [
+    "antiedit"
+  ],
+  "description": {
+    "id": "Kirim ulang isi pesan lama saat ada anggota grup yang mengedit pesannya",
+    "en": "Send the previous version when a group member edits their message"
+  },
+  "usage": "AntiEdit",
+  "examples": [
+    "antiedit",
+    "antiedit on",
+    "antiedit off"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {
+    "admin": true,
+    "subowner": true
+  },
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/group_admin",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

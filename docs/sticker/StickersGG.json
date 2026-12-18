@@ -19,8 +19,8 @@
     "stickerspack"
   ],
   "description": {
-    "id": "Download stiker pack dari Stickers.gg menggunakan link atau kategori.",
-    "en": "Download sticker packs from Stickers.gg via link or category."
+    "en": "Download sticker packs from Stickers.gg via link or category.",
+    "id": "Download stiker pack dari Stickers.gg menggunakan link atau kategori."
   },
   "usage": "StickersGG",
   "examples": [
@@ -38,7 +38,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 1,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -59,8 +58,8 @@
     "video": ""
   },
   "source": {
-    "file": "internal/plugins/downloader",
-    "line": 185
+    "file": "internal/plugins/sticker",
+    "line": 186
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

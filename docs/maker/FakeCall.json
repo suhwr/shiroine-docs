@@ -1,0 +1,70 @@
+{
+  "name": "FakeCall",
+  "commands": [
+    "fakecall",
+    "fc",
+    "fcall",
+    "fakecallwa"
+  ],
+  "aliases": [],
+  "display": [
+    "FakeCall"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "fakecall",
+    "fc",
+    "fcall",
+    "fakecallwa"
+  ],
+  "description": {
+    "id": "Buat screenshot panggilan WhatsApp palsu multi-device (Samsung One UI, iPhone Dynamic Island/Notch, Google Pixel, Xiaomi HyperOS). Mendukung foto/PP, status Calling/Ringing/Incoming, dan timer (02:34 / 02.34 / 01:05:22).",
+    "en": "Create realistic multi-device fake WhatsApp call screenshots (Samsung One UI, iPhone Dynamic Island/Notch, Google Pixel, Xiaomi HyperOS). Supports photo/profile avatar, Calling/Ringing/Incoming states, and flexible timers (02:34 / 02.34 / 01:05:22)."
+  },
+  "usage": "FakeCall",
+  "examples": [
+    "fakecall Yukari",
+    "fakecall Yukari | 02:34 --iphone",
+    "fakecall @user | Berdering --samsung",
+    "fakecall Ayang | 01.05.22 --speaker",
+    "fakecall @user | Ringing --pixel",
+    "fakecall Bestie --incoming --iphone"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 222
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Fishing",
+  "commands": [
+    "mancing",
+    "fish",
+    "fishing",
+    "memancing"
+  ],
+  "aliases": [],
+  "display": [
+    "Fishing"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "mancing",
+    "fish",
+    "fishing",
+    "memancing"
+  ],
+  "description": {
+    "id": "Memancing ikan RPG langsung (profesi utama 100%, luar profesi 30% Tier 1)",
+    "en": "Go fishing in RPG directly (100% main profession yield, 30% Tier 1 off-profession)"
+  },
+  "usage": "Fishing",
+  "examples": [
+    "mancing",
+    "mancing 3",
+    "fish 5",
+    "fishing",
+    "fish 3",
+    "mancing 5"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 172
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

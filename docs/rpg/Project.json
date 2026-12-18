@@ -1,0 +1,74 @@
+{
+  "name": "Project",
+  "commands": [
+    "proyek",
+    "project",
+    "projects"
+  ],
+  "aliases": [],
+  "display": [
+    "Project"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "proyek",
+    "project",
+    "projects"
+  ],
+  "description": {
+    "id": "Lihat dan sumbang proyek kota server-wide untuk membuka kota baru",
+    "en": "View and donate to server-wide city projects to unlock new cities"
+  },
+  "usage": "Project",
+  "examples": [
+    "proyek",
+    "proyek sumbang frostpeak_pass gold 1000",
+    "project",
+    "project donate frostpeak_pass gold 1000"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 514
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

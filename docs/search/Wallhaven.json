@@ -17,8 +17,8 @@
     "wh"
   ],
   "description": {
-    "id": "Cari dan download wallpaper dari Wallhaven",
-    "en": "Search and download wallpapers from Wallhaven"
+    "en": "Search and download wallpapers from Wallhaven",
+    "id": "Cari dan download wallpaper dari Wallhaven"
   },
   "usage": "Wallhaven",
   "examples": [
@@ -36,7 +36,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 1,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -58,7 +57,7 @@
   },
   "source": {
     "file": "internal/plugins/search",
-    "line": 99
+    "line": 104
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

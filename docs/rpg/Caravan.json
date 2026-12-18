@@ -1,0 +1,72 @@
+{
+  "name": "Caravan",
+  "commands": [
+    "karavan",
+    "caravan"
+  ],
+  "aliases": [],
+  "display": [
+    "Caravan"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "karavan",
+    "caravan"
+  ],
+  "description": {
+    "id": "Kirim muatan dagang antar kota atau pantau karavan aktif",
+    "en": "Send trade cargo between cities or view active caravans"
+  },
+  "usage": "Caravan",
+  "examples": [
+    "karavan",
+    "karavan kirim ashenvale_keep mining_t2 200 bahaya penjaga",
+    "caravan",
+    "caravan send ashenvale_keep mining_t2 200 danger guard"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 600
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

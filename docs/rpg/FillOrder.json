@@ -1,0 +1,74 @@
+{
+  "name": "FillOrder",
+  "commands": [
+    "setor",
+    "fill",
+    "fillorder"
+  ],
+  "aliases": [],
+  "display": [
+    "FillOrder"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "setor",
+    "fill",
+    "fillorder"
+  ],
+  "description": {
+    "id": "Isi pesanan pemain lain di papan kota dengan barang dari tasmu",
+    "en": "Fill another player's city board order using items from your bag"
+  },
+  "usage": "FillOrder",
+  "examples": [
+    "setor 12",
+    "setor 12 25",
+    "fill 12",
+    "fillorder 12 25"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 441
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

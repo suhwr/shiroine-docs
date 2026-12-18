@@ -1,0 +1,70 @@
+{
+  "name": "WQ",
+  "commands": [
+    "wq",
+    "wq2",
+    "windowsquote",
+    "qwindows"
+  ],
+  "aliases": [],
+  "display": [
+    "WQ"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "wq",
+    "wq2",
+    "windowsquote",
+    "qwindows"
+  ],
+  "description": {
+    "id": "Meme quote Windows Media Player (banyak pose 3D, tema XP, atau foto)",
+    "en": "Windows Media Player quote meme (multiple 3D poses, XP themes, or photo)"
+  },
+  "usage": "WQ",
+  "examples": [
+    "wq just friend kok manggil sayang",
+    "wq2 aku mah apa atuh",
+    "wq santai aja --pose=cool --theme=dark",
+    "wq just friends but calls me babe",
+    "wq2 whatever happens",
+    "wq chill out --pose=cool --theme=dark"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 66
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

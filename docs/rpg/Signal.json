@@ -1,0 +1,74 @@
+{
+  "name": "Signal",
+  "commands": [
+    "sinyal",
+    "signal"
+  ],
+  "aliases": [],
+  "display": [
+    "Signal"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "sinyal",
+    "signal"
+  ],
+  "description": {
+    "id": "Kirim sinyal koordinasi cepat ke anggota party dungeon",
+    "en": "Send a quick coordination signal to your dungeon party"
+  },
+  "usage": "Signal",
+  "examples": [
+    "sinyal siap",
+    "sinyal heal",
+    "sinyal basah",
+    "signal ready",
+    "signal heal",
+    "signal soak"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "group_community": true,
+    "private": true,
+    "group": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 587
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

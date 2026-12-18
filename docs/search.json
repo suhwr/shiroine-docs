@@ -61,6 +61,24 @@
       ]
     },
     {
+      "name": "Action",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Action",
+      "description": "Kirim aksi tempur karaktermu di ronde dungeon party",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "action",
+        "aksi",
+        "rpg"
+      ]
+    },
+    {
       "name": "Add",
       "aliases": [],
       "category": "group_admin",
@@ -258,8 +276,8 @@
       "path": "/command/group_admin/Adzan",
       "description": "Pengaturan jadwal dan notifikasi adzan otomatis di grup",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -273,6 +291,27 @@
         "group_admin",
         "admin",
         "subowner"
+      ]
+    },
+    {
+      "name": "AdzanTest",
+      "aliases": [],
+      "category": "developer",
+      "path": "/command/developer/AdzanTest",
+      "description": "Kirim voice note adzan ke chat ini sekarang untuk mengetes pengiriman",
+      "permissions": {
+        "owner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "adzantest",
+        "testadzan",
+        "developer",
+        "owner"
       ]
     },
     {
@@ -382,6 +421,28 @@
       "tags": [
         "album",
         "youtube"
+      ]
+    },
+    {
+      "name": "AlightMotion",
+      "aliases": [],
+      "category": "downloader",
+      "path": "/command/downloader/AlightMotion",
+      "description": "Download package dan semua asset project Alight Motion",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "alightmotion",
+        "amdl",
+        "almdl",
+        "am",
+        "downloader",
+        "limit",
+        "limit harian"
       ]
     },
     {
@@ -551,8 +612,8 @@
       "path": "/command/group_admin/AntiBug",
       "description": "Atur proteksi anti bug, virtex, dan crash WhatsApp di grup",
       "permissions": {
-        "subowner": true,
-        "admin": true
+        "admin": true,
+        "subowner": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -583,6 +644,50 @@
       "delaySeconds": 0,
       "tags": [
         "anticall",
+        "group_admin",
+        "admin",
+        "subowner"
+      ]
+    },
+    {
+      "name": "AntiDelete",
+      "aliases": [],
+      "category": "group_admin",
+      "path": "/command/group_admin/AntiDelete",
+      "description": "Kirim ulang pesan lama saat ada anggota grup yang menghapus pesannya",
+      "permissions": {
+        "admin": true,
+        "subowner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "antidelete",
+        "group_admin",
+        "admin",
+        "subowner"
+      ]
+    },
+    {
+      "name": "AntiEdit",
+      "aliases": [],
+      "category": "group_admin",
+      "path": "/command/group_admin/AntiEdit",
+      "description": "Kirim ulang isi pesan lama saat ada anggota grup yang mengedit pesannya",
+      "permissions": {
+        "admin": true,
+        "subowner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "antiedit",
         "group_admin",
         "admin",
         "subowner"
@@ -772,8 +877,8 @@
       "path": "/command/group_admin/AntiVO",
       "description": "Atur proteksi anti pesan sekali lihat (viewonce) di grup",
       "permissions": {
-        "subowner": true,
-        "admin": true
+        "admin": true,
+        "subowner": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -789,6 +894,23 @@
       ]
     },
     {
+      "name": "Arena",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Arena",
+      "description": "Lihat peringkat ELO arena RPG dan daftar tantangan duel aktif",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "arena",
+        "rpg"
+      ]
+    },
+    {
       "name": "AsahOtak",
       "aliases": [],
       "category": "game",
@@ -799,7 +921,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "tags": [
         "asahotak",
         "game",
@@ -807,10 +929,10 @@
       ]
     },
     {
-      "name": "ASCII85",
+      "name": "Ascii85",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/ASCII85",
+      "path": "/command/tools/Ascii85",
       "description": "Encode/decode teks menggunakan ascii85",
       "permissions": {},
       "premiumOnly": "",
@@ -843,10 +965,10 @@
       ]
     },
     {
-      "name": "ATBASH",
+      "name": "Atbash",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/ATBASH",
+      "path": "/command/tools/Atbash",
       "description": "Encode/decode teks menggunakan atbash",
       "permissions": {},
       "premiumOnly": "",
@@ -883,11 +1005,11 @@
       ]
     },
     {
-      "name": "AudioEffect",
+      "name": "ATTP",
       "aliases": [],
-      "category": "audiofx",
-      "path": "/command/audiofx/AudioEffect",
-      "description": "Tampilkan daftar semua audio effect yang tersedia",
+      "category": "maker",
+      "path": "/command/maker/ATTP",
+      "description": "Stiker teks animasi (attp kedip warna, attp2 pelangi, attp3 bergelombang)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -895,8 +1017,10 @@
       "nsfwOnly": false,
       "delaySeconds": 0,
       "tags": [
-        "audioeffect",
-        "audiofx"
+        "attp",
+        "attp2",
+        "attp3",
+        "maker"
       ]
     },
     {
@@ -923,8 +1047,8 @@
       "path": "/command/group_admin/AutoRespon",
       "description": "Kelola sistem autorespon pesan otomatis grup",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -1011,6 +1135,27 @@
         "badword",
         "group_security",
         "admin"
+      ]
+    },
+    {
+      "name": "Bag",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Bag",
+      "description": "Lihat isi tas, bahan, barang, dan daftar gear RPG",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "bag",
+        "tas",
+        "inv",
+        "inventory",
+        "rpgbag",
+        "rpg"
       ]
     },
     {
@@ -1200,10 +1345,10 @@
       ]
     },
     {
-      "name": "BASE32",
+      "name": "Base32",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/BASE32",
+      "path": "/command/tools/Base32",
       "description": "Encode/decode teks menggunakan base32",
       "permissions": {},
       "premiumOnly": "",
@@ -1217,10 +1362,10 @@
       ]
     },
     {
-      "name": "BASE64",
+      "name": "Base64",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/BASE64",
+      "path": "/command/tools/Base64",
       "description": "Encode/decode teks menggunakan base64",
       "permissions": {},
       "premiumOnly": "",
@@ -1234,10 +1379,10 @@
       ]
     },
     {
-      "name": "BASE85",
+      "name": "Base85",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/BASE85",
+      "path": "/command/tools/Base85",
       "description": "Encode/decode teks menggunakan base85",
       "permissions": {},
       "premiumOnly": "",
@@ -1255,7 +1400,7 @@
       "aliases": [],
       "category": "audiofx",
       "path": "/command/audiofx/Bass",
-      "description": "Tambahkan efek bass boost ke audio/video (opsional: tingkat bass 1-100, default 20)",
+      "description": "Tambahkan efek bass boost ke audio (opsional: tingkat bass 1-100, default 20)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -1289,6 +1434,31 @@
       ]
     },
     {
+      "name": "Berotot",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Berotot",
+      "description": "Ubah postur tubuh foto/karakter menjadi kekar (--gymbro/--gigachad), --gendut, atau --kurus menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "berotot",
+        "gendut",
+        "kurus",
+        "gigachad",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
+      ]
+    },
+    {
       "name": "BestFrame",
       "aliases": [],
       "category": "tools",
@@ -1306,10 +1476,32 @@
       ]
     },
     {
-      "name": "BIN",
+      "name": "Bilibili",
+      "aliases": [],
+      "category": "downloader",
+      "path": "/command/downloader/Bilibili",
+      "description": "Download video dari Bilibili (mendukung link bilibili.com, bilibili.tv, dan b23.tv)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "bilibili",
+        "bili",
+        "bilidl",
+        "bilibilidl",
+        "downloader",
+        "limit",
+        "limit harian"
+      ]
+    },
+    {
+      "name": "Bin",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/BIN",
+      "path": "/command/tools/Bin",
       "description": "Encode/decode teks menggunakan bin",
       "permissions": {},
       "premiumOnly": "",
@@ -1323,10 +1515,10 @@
       ]
     },
     {
-      "name": "BINARY",
+      "name": "Binary",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/BINARY",
+      "path": "/command/tools/Binary",
       "description": "Encode/decode teks menggunakan binary",
       "permissions": {},
       "premiumOnly": "",
@@ -1354,6 +1546,25 @@
       "tags": [
         "bite",
         "fun"
+      ]
+    },
+    {
+      "name": "Blacksmith",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Blacksmith",
+      "description": "Lihat daftar pandai besi pemain yang tersedia di kotamu",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "blacksmith",
+        "pandai",
+        "smiths",
+        "rpg"
       ]
     },
     {
@@ -1393,8 +1604,8 @@
     {
       "name": "Blur",
       "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Blur",
+      "category": "image_tools",
+      "path": "/command/image_tools/Blur",
       "description": "Berikan efek blur pada gambar (gaussian, box, motion, pixelate).",
       "permissions": {},
       "premiumOnly": "",
@@ -1404,7 +1615,7 @@
       "delaySeconds": 0,
       "tags": [
         "blur",
-        "tools"
+        "image_tools"
       ]
     },
     {
@@ -1422,6 +1633,24 @@
       "tags": [
         "blush",
         "fun"
+      ]
+    },
+    {
+      "name": "Board",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Board",
+      "description": "Lihat papan pesanan pemain yang terbuka di kotamu",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "board",
+        "papan",
+        "rpg"
       ]
     },
     {
@@ -1455,6 +1684,30 @@
       "delaySeconds": 0,
       "tags": [
         "bot"
+      ]
+    },
+    {
+      "name": "Botak",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Botak",
+      "description": "Ubah rambut karakter/orang di foto menjadi botak plontos mengkilap menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "botak",
+        "gundul",
+        "plontos",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
       ]
     },
     {
@@ -1513,10 +1766,46 @@
       ]
     },
     {
+      "name": "Bounty",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Bounty",
+      "description": "Lihat papan bounty atau pasang hadiah buruan untuk pemain lain",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "bounty",
+        "rpg"
+      ]
+    },
+    {
+      "name": "BountyHunt",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/BountyHunt",
+      "description": "Buru target Outlaw atau pemain buronan bounty di kotamu",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "bountyhunt",
+        "buru",
+        "hunt-player",
+        "rpg"
+      ]
+    },
+    {
       "name": "Brat",
       "aliases": [],
-      "category": "sticker",
-      "path": "/command/sticker/Brat",
+      "category": "maker",
+      "path": "/command/maker/Brat",
       "description": "Buat stiker teks gaya BRAT (latar hijau/hitam, statis atau video animasi, versi blur atau HD)",
       "permissions": {},
       "premiumOnly": "",
@@ -1574,7 +1863,28 @@
         "brat4hdvid",
         "brat4hdvideo",
         "brat4vidhd",
-        "sticker"
+        "maker"
+      ]
+    },
+    {
+      "name": "BreakingNews",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/BreakingNews",
+      "description": "Berita TV Breaking News, Cable Alert, Koran Jadul & Cover Tabloid dari foto/PP",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "breakingnews",
+        "breaking",
+        "fakenews",
+        "koran",
+        "newspaper",
+        "maker"
       ]
     },
     {
@@ -1704,7 +2014,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "tags": [
         "caklontong",
         "game",
@@ -1728,6 +2038,24 @@
         "calc",
         "kalkulator",
         "tools"
+      ]
+    },
+    {
+      "name": "Calendar",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Calendar",
+      "description": "Lihat jadwal World Boss, reset harian WIB, dan progres proyek kota",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "calendar",
+        "kalender",
+        "rpg"
       ]
     },
     {
@@ -1798,6 +2126,24 @@
       ]
     },
     {
+      "name": "Caravan",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Caravan",
+      "description": "Kirim muatan dagang antar kota atau pantau karavan aktif",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "caravan",
+        "karavan",
+        "rpg"
+      ]
+    },
+    {
       "name": "Catalog",
       "aliases": [],
       "category": "store",
@@ -1847,7 +2193,7 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
+      "delaySeconds": 0,
       "tags": [
         "cek",
         "check",
@@ -1865,7 +2211,7 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
+      "delaySeconds": 0,
       "tags": [
         "cekbenefit",
         "general"
@@ -1930,6 +2276,43 @@
       ]
     },
     {
+      "name": "CekWA",
+      "aliases": [
+        "cekakun",
+        "cekperangkat",
+        "perangkat",
+        "ceklinked",
+        "linkeddevices",
+        "deviceinfo"
+      ],
+      "category": "tools",
+      "path": "/command/tools/CekWA",
+      "description": "Cek akun WhatsApp, jumlah perangkat tertaut, detail setiap device, dan kecocokan sesi bot Shiroine.",
+      "permissions": {
+        "owner": true,
+        "subowner": true,
+        "moderator": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "cekwa",
+        "cekakun",
+        "cekperangkat",
+        "perangkat",
+        "ceklinked",
+        "linkeddevices",
+        "deviceinfo",
+        "tools",
+        "owner",
+        "developer",
+        "subowner"
+      ]
+    },
+    {
       "name": "Celebrate",
       "aliases": [],
       "category": "fun",
@@ -1971,11 +2354,12 @@
         "postchannel",
         "kirimsaluran",
         "upsaluran",
-        "chpost"
+        "chpost",
+        "upsl"
       ],
       "category": "bot",
       "path": "/command/bot/ChannelPost",
-      "description": "Upload konten (teks/media) ke saluran WhatsApp yang dikelola (dukung flag --gif, --nowaveform, dan --upsw)",
+      "description": "Upload konten (teks/media/album/stiker audio) ke saluran WhatsApp yang dikelola (flag: --sa, --gif, --nowaveform, --upsw, --chsw)",
       "permissions": {
         "hasbot": true
       },
@@ -1991,6 +2375,33 @@
         "kirimsaluran",
         "upsaluran",
         "chpost",
+        "upsl",
+        "bot"
+      ]
+    },
+    {
+      "name": "ChannelStatus",
+      "aliases": [
+        "upswch",
+        "swch",
+        "statuschannel"
+      ],
+      "category": "bot",
+      "path": "/command/bot/ChannelStatus",
+      "description": "Terbitkan konten sebagai Status Saluran WhatsApp (24 jam) tanpa mengirim pesan ke saluran (teks/foto/video/GIF)",
+      "permissions": {
+        "hasbot": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "channelstatus",
+        "upswch",
+        "swch",
+        "statuschannel",
         "bot"
       ]
     },
@@ -2028,6 +2439,25 @@
       "tags": [
         "cheers",
         "fun"
+      ]
+    },
+    {
+      "name": "Chess",
+      "aliases": [],
+      "category": "minigame",
+      "path": "/command/minigame/Chess",
+      "description": "Mainkan game catur papan melawan AI Chess via webview WhatsApp",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "game",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "chess",
+        "minigame",
+        "game",
+        "limit-game"
       ]
     },
     {
@@ -2085,6 +2515,25 @@
       "tags": [
         "clap",
         "fun"
+      ]
+    },
+    {
+      "name": "Class",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Class",
+      "description": "Lihat daftar class RPG, skill, combo, dan perannya di dungeon & ekspedisi",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "class",
+        "kelas",
+        "classes",
+        "rpg"
       ]
     },
     {
@@ -2159,8 +2608,8 @@
       "path": "/command/group_admin/Close",
       "description": "Tutup grup (hanya admin yang dapat mengirim pesan)",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -2198,8 +2647,8 @@
     {
       "name": "CoAscii",
       "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/CoAscii",
+      "category": "image_tools",
+      "path": "/command/image_tools/CoAscii",
       "description": "Konversi gambar menjadi dokumen teks ASCII art (.txt).",
       "permissions": {},
       "premiumOnly": "",
@@ -2212,14 +2661,14 @@
         "ascii",
         "toascii",
         "asciiart",
-        "tools"
+        "image_tools"
       ]
     },
     {
       "name": "Color",
       "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Color",
+      "category": "image_tools",
+      "path": "/command/image_tools/Color",
       "description": "Sesuaikan warna gambar dengan flag atau preset. Gunakan 'color list' untuk melihat preset.",
       "permissions": {},
       "premiumOnly": "",
@@ -2229,7 +2678,7 @@
       "delaySeconds": 0,
       "tags": [
         "color",
-        "tools"
+        "image_tools"
       ]
     },
     {
@@ -2237,7 +2686,7 @@
       "aliases": [],
       "category": "ai",
       "path": "/command/ai/ComfyUI",
-      "description": "Generate gambar anime modern DiT via ComfyUI (Nova Anime, Anima Base, Silvermoon. Support presets, img2img, & turbo).",
+      "description": "Generate & edit gambar via ComfyUI (Hires Fix, preset artistik, edit otomatis saat reply gambar).",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -2304,6 +2753,69 @@
       ]
     },
     {
+      "name": "Cosplay",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Cosplay",
+      "description": "Ubah outfit foto menjadi cosplay karakter/tema tertentu (--maid, --samurai, --cyberpunk, --kimono, atau ketik tema bebas) menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "cosplay",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
+      ]
+    },
+    {
+      "name": "Cover3D",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Cover3D",
+      "description": "Cover majalah 3D depth, poster film, cover manga & wallpaper iOS lockscreen",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "cover3d",
+        "cover",
+        "magazine",
+        "majalah",
+        "poster",
+        "depthcover",
+        "maker"
+      ]
+    },
+    {
+      "name": "Craft",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Craft",
+      "description": "Lihat resep profesi pengrajin atau buat barang & gear RPG",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "craft",
+        "buat",
+        "rpgcraft",
+        "rpg"
+      ]
+    },
+    {
       "name": "CreateRedeem",
       "aliases": [],
       "category": "developer",
@@ -2347,8 +2859,8 @@
     {
       "name": "Crop",
       "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Crop",
+      "category": "image_tools",
+      "path": "/command/image_tools/Crop",
       "description": "Crop gambar: rasio (4:3), center, free, atau koordinat x/y",
       "permissions": {},
       "premiumOnly": "",
@@ -2358,7 +2870,7 @@
       "delaySeconds": 0,
       "tags": [
         "crop",
-        "tools"
+        "image_tools"
       ]
     },
     {
@@ -2424,7 +2936,7 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
+      "delaySeconds": 0,
       "tags": [
         "dadu",
         "dice",
@@ -2497,7 +3009,7 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
+      "delaySeconds": 0,
       "tags": [
         "debate",
         "debat",
@@ -2927,6 +3439,25 @@
       ]
     },
     {
+      "name": "Duel",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Duel",
+      "description": "Tantang pemain duel arena 1v1 atau tim 2v2/3v3 ber-ELO dan taruhan",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "duel",
+        "timduel",
+        "teamduel",
+        "rpg"
+      ]
+    },
+    {
       "name": "EarRape",
       "aliases": [],
       "category": "audiofx",
@@ -2944,10 +3475,31 @@
       ]
     },
     {
+      "name": "Eat",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Eat",
+      "description": "Makan makanan atau minum eliksir RPG untuk memulihkan stamina",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "eat",
+        "makan",
+        "rpgeat",
+        "minum",
+        "drink",
+        "rpg"
+      ]
+    },
+    {
       "name": "Emojimix",
       "aliases": [],
-      "category": "sticker",
-      "path": "/command/sticker/Emojimix",
+      "category": "maker",
+      "path": "/command/maker/Emojimix",
       "description": "Mencampur dua emoji menjadi satu (Emoji Kitchen)",
       "permissions": {},
       "premiumOnly": "",
@@ -2958,9 +3510,45 @@
       "tags": [
         "emojimix",
         "mixemoji",
-        "sticker",
+        "maker",
         "limit",
         "limit harian"
+      ]
+    },
+    {
+      "name": "Enchant",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Enchant",
+      "description": "Pasang/acak enchantment pada gear atau alat gathering (bisa dibantu Enchanter)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "enchant",
+        "sihir",
+        "rpg"
+      ]
+    },
+    {
+      "name": "Enchanters",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Enchanters",
+      "description": "Daftar pemain Enchanter di kotamu (+3%–8% peluang upgrade & reroll enchant tanpa duplikat)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "enchanters",
+        "enchanter",
+        "rpg"
       ]
     },
     {
@@ -3003,6 +3591,24 @@
       ]
     },
     {
+      "name": "Equip",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Equip",
+      "description": "Pasang gear dari daftar tas berdasarkan nomornya",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "equip",
+        "pakai",
+        "rpg"
+      ]
+    },
+    {
       "name": "Errors",
       "aliases": [],
       "category": "developer",
@@ -3024,6 +3630,24 @@
       ]
     },
     {
+      "name": "Escort",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Escort",
+      "description": "Cari pengawal karavan di kota ini atau daftar jadi pengawal bayaran",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "escort",
+        "pengawal",
+        "rpg"
+      ]
+    },
+    {
       "name": "EvilLaugh",
       "aliases": [],
       "category": "fun",
@@ -3038,6 +3662,24 @@
       "tags": [
         "evillaugh",
         "fun"
+      ]
+    },
+    {
+      "name": "Expedition",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Expedition",
+      "description": "Ekspedisi co-op di grup: cari porter penyabot lewat jaga, selidiki, petunjuk, dan voting",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "expedition",
+        "ekspedisi",
+        "rpg"
       ]
     },
     {
@@ -3096,6 +3738,67 @@
         "fun",
         "limit",
         "limit harian"
+      ]
+    },
+    {
+      "name": "FakeCall",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/FakeCall",
+      "description": "Buat screenshot panggilan WhatsApp palsu multi-device (Samsung One UI, iPhone Dynamic Island/Notch, Google Pixel, Xiaomi HyperOS). Mendukung foto/PP, status Calling/Ringing/Incoming, dan timer (02:34 / 02.34 / 01:05:22).",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "fakecall",
+        "fc",
+        "fcall",
+        "fakecallwa",
+        "maker"
+      ]
+    },
+    {
+      "name": "FakeChat",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/FakeChat",
+      "description": "Screenshot chat palsu gaya WhatsApp (fakewa), DM IG (fakeig), atau TikTok (fakett)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "fakechat",
+        "fakewa",
+        "fakeig",
+        "fakett",
+        "fakeigdm",
+        "faketiktok",
+        "maker"
+      ]
+    },
+    {
+      "name": "FakeNotif",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/FakeNotif",
+      "description": "Lockscreen HP dengan notifikasi chat palsu dan wallpaper kustom",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "fakenotif",
+        "fakenotifwa",
+        "notifwa",
+        "maker"
       ]
     },
     {
@@ -3169,6 +3872,70 @@
       ]
     },
     {
+      "name": "Figure",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Figure",
+      "description": "Ubah foto/karakter menjadi koleksi PVC figure, action figure dalam kotak blister (--box), atau --nendoroid menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "figure",
+        "actionfigure",
+        "jadifigure",
+        "nendoroid",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
+      ]
+    },
+    {
+      "name": "FillOrder",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/FillOrder",
+      "description": "Isi pesanan pemain lain di papan kota dengan barang dari tasmu",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "fillorder",
+        "setor",
+        "fill",
+        "rpg"
+      ]
+    },
+    {
+      "name": "Fishing",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Fishing",
+      "description": "Memancing ikan RPG langsung (profesi utama 100%, luar profesi 30% Tier 1)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "fishing",
+        "mancing",
+        "fish",
+        "memancing",
+        "rpg"
+      ]
+    },
+    {
       "name": "Flanger",
       "aliases": [],
       "category": "audiofx",
@@ -3207,8 +3974,8 @@
     {
       "name": "Flip",
       "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Flip",
+      "category": "image_tools",
+      "path": "/command/image_tools/Flip",
       "description": "Balik gambar/video secara horizontal (h) atau vertikal (v)",
       "permissions": {},
       "premiumOnly": "",
@@ -3218,7 +3985,7 @@
       "delaySeconds": 0,
       "tags": [
         "flip",
-        "tools"
+        "image_tools"
       ]
     },
     {
@@ -3341,6 +4108,99 @@
         "statsgame",
         "game",
         "limit-game"
+      ]
+    },
+    {
+      "name": "GameStyle",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/GameStyle",
+      "description": "Ubah foto menjadi gaya grafik game/kartun ikonik (--ps2, --gta, --minecraft, --lego, --pixar) menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "gamestyle",
+        "ps2",
+        "gta",
+        "tominecraft",
+        "lego",
+        "pixar",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
+      ]
+    },
+    {
+      "name": "GantiBaju",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/GantiBaju",
+      "description": "Ganti pakaian orang/karakter di foto sesuai teks prompt tanpa mengubah wajah dan latar menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "gantibaju",
+        "outfit",
+        "tukarbaju",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
+      ]
+    },
+    {
+      "name": "GantiBG",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/GantiBG",
+      "description": "Ganti latar belakang foto sesuai teks prompt dengan pencahayaan menyatu otomatis menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "gantibg",
+        "gantibackground",
+        "changebg",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
+      ]
+    },
+    {
+      "name": "Gather",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Gather",
+      "description": "Kumpulkan bahan sesuai profesi pengumpul utamamu (atau sebutkan profesi langsung)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "gather",
+        "kumpul",
+        "rpg"
       ]
     },
     {
@@ -3758,6 +4618,31 @@
       ]
     },
     {
+      "name": "GroupKick",
+      "aliases": [],
+      "category": "group_admin",
+      "path": "/command/group_admin/GroupKick",
+      "description": "Keluarkan anggota tertentu dari obrolan grup",
+      "permissions": {
+        "admin": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "groupkick",
+        "remove",
+        "gkick",
+        "dor",
+        "tendang",
+        "keluarkan",
+        "group_admin",
+        "admin"
+      ]
+    },
+    {
       "name": "GroupMode",
       "aliases": [],
       "category": "bot",
@@ -3902,6 +4787,24 @@
       ]
     },
     {
+      "name": "Guild",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Guild",
+      "description": "Kelola guild: info, buat, gabung, sumbang, bangun markas, dan papan pesan",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "guild",
+        "gilda",
+        "rpg"
+      ]
+    },
+    {
       "name": "HandHold",
       "aliases": [],
       "category": "fun",
@@ -3942,9 +4845,9 @@
       "path": "/command/developer/HardBan",
       "description": "Ban user secara global (permanen)",
       "permissions": {
-        "owner": true,
         "moderator": true,
-        "subowner": true
+        "subowner": true,
+        "owner": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -4015,9 +4918,9 @@
       "path": "/command/developer/HardUnban",
       "description": "Unban user dari daftar ban global",
       "permissions": {
+        "moderator": true,
         "subowner": true,
-        "owner": true,
-        "moderator": true
+        "owner": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -4092,10 +4995,31 @@
       ]
     },
     {
-      "name": "HEX",
+      "name": "Herbalism",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Herbalism",
+      "description": "Memetik tanaman herbal RPG langsung (profesi utama 100%, luar profesi 30% Tier 1)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "herbalism",
+        "herbal",
+        "herbs",
+        "meramu",
+        "ramuan",
+        "rpg"
+      ]
+    },
+    {
+      "name": "Hex",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/HEX",
+      "path": "/command/tools/Hex",
       "description": "Encode/decode teks menggunakan hex",
       "permissions": {},
       "premiumOnly": "",
@@ -4163,6 +5087,29 @@
       "tags": [
         "highpass",
         "audiofx"
+      ]
+    },
+    {
+      "name": "Hitamkan",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Hitamkan",
+      "description": "Edit warna kulit foto/karakter menjadi gelap atau hitam legam menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "hitamkan",
+        "hytamkan",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
       ]
     },
     {
@@ -4242,6 +5189,24 @@
       ]
     },
     {
+      "name": "Hunt",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Hunt",
+      "description": "Berburu monster zona kota (elite, peti, sergapan) memakai stamina untuk gold, XP, dan kulit",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "hunt",
+        "berburu",
+        "rpg"
+      ]
+    },
+    {
       "name": "Husbu",
       "aliases": [],
       "category": "waifu",
@@ -4262,11 +5227,88 @@
       ]
     },
     {
+      "name": "IDCard",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/IDCard",
+      "description": "Kartu ID lanyard PVC realistis (Corporate, Backstage VIP Pass, Kartu Pelajar, Secret Agent & Cyber ID)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "idcard",
+        "vippass",
+        "agentid",
+        "badgecard",
+        "maker"
+      ]
+    },
+    {
+      "name": "IGNote",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/IGNote",
+      "description": "Buat gambar Instagram Note (gelembung catatan + musik opsional)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "ignote",
+        "fakenote",
+        "notesig",
+        "maker"
+      ]
+    },
+    {
+      "name": "IGPost",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/IGPost",
+      "description": "Screenshot postingan feed Instagram dari 1–4 foto (carousel, caption #tag, mode gelap)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "igpost",
+        "fakepost",
+        "igfeed",
+        "maker"
+      ]
+    },
+    {
+      "name": "IGStory",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/IGStory",
+      "description": "Screenshot story IG dari 1 foto, atau layout dari 2–4 foto (album)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "igstory",
+        "fakestory",
+        "albumstory",
+        "maker"
+      ]
+    },
+    {
       "name": "Imagine",
       "aliases": [],
       "category": "ai",
       "path": "/command/ai/Imagine",
-      "description": "Hasilkan gambar AI via Flare 2.5, Grok, Nano Banana (Premium User: 3-5 Limit AI, Premium Grup: 5-8 Limit AI).",
+      "description": "Hasilkan atau edit gambar AI via GPT Image (Sunburst/Flare), Nano Banana (Gemini), dan Grok. Default: Sunburst 2.5 Ext di 1K, Nano Banana 2.1 di 2K/4K, Nano Banana 3 di 8K.",
       "permissions": {},
       "premiumOnly": "all",
       "limitCost": 0,
@@ -4285,6 +5327,24 @@
         "vip",
         "limit-ai",
         "limit ai"
+      ]
+    },
+    {
+      "name": "Inbox",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Inbox",
+      "description": "Baca kabar RPG terbaru (pesanan, karavan, undangan party, dan lainnya)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "inbox",
+        "rpginbox",
+        "rpg"
       ]
     },
     {
@@ -4333,9 +5393,9 @@
     {
       "name": "IQC",
       "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/IQC",
-      "description": "Buat screenshot iPhone WhatsApp Chat (self-host)\nArgs opsional: --time=HH:MM --battery=0-100 --carrier=NAMA\nSupport embed gambar: kirim/reply gambar + teks",
+      "category": "maker",
+      "path": "/command/maker/IQC",
+      "description": "Buat screenshot iPhone WhatsApp Chat (self-host)\nArgs opsional: --light --dark --time=HH:MM --battery=0-100 --carrier=NAMA --color=HEX\nSupport embed gambar: kirim/reply gambar + teks",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -4344,14 +5404,14 @@
       "delaySeconds": 0,
       "tags": [
         "iqc",
-        "tools"
+        "maker"
       ]
     },
     {
       "name": "JadiAnime",
       "aliases": [],
-      "category": "ai",
-      "path": "/command/ai/JadiAnime",
+      "category": "image_tools",
+      "path": "/command/image_tools/JadiAnime",
       "description": "Ubah foto menjadi gaya Japanese Anime, Studio Ghibli, dll menggunakan AI (Free: 4 AI limit, Grup Prem: 3, User Prem: 2)",
       "permissions": {},
       "premiumOnly": "",
@@ -4364,6 +5424,7 @@
         "toanime",
         "toghibli",
         "jadighibli",
+        "image_tools",
         "ai",
         "limit-ai",
         "limit ai"
@@ -4389,8 +5450,8 @@
     {
       "name": "JadiBurik",
       "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/JadiBurik",
+      "category": "image_tools",
+      "path": "/command/image_tools/JadiBurik",
       "description": "Turunkan kualitas media (image, audio, video) secara drastis.",
       "permissions": {},
       "premiumOnly": "",
@@ -4402,7 +5463,32 @@
         "jadiburik",
         "burik",
         "lowquality",
-        "tools"
+        "image_tools"
+      ]
+    },
+    {
+      "name": "JadiHantu",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/JadiHantu",
+      "description": "Ubah foto menjadi versi horor lokal (--pocong, --kuntilanak, --zombie, --vampir) menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "jadihantu",
+        "hantu",
+        "pocong",
+        "kuntilanak",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
       ]
     },
     {
@@ -4623,11 +5709,35 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
+      "delaySeconds": 0,
       "tags": [
         "koin",
         "coin",
         "fun"
+      ]
+    },
+    {
+      "name": "Kondangan",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Kondangan",
+      "description": "Ubah outfit foto menjadi pakaian batik kondangan, santri (peci & sarung), atau busana pengantin adat/modern menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "kondangan",
+        "nikah",
+        "pengantin",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
       ]
     },
     {
@@ -4775,6 +5885,23 @@
       ]
     },
     {
+      "name": "LFG",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/LFG",
+      "description": "Cari party dungeon yang sedang mencari anggota",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "lfg",
+        "rpg"
+      ]
+    },
+    {
       "name": "Lick",
       "aliases": [],
       "category": "fun",
@@ -4898,8 +6025,8 @@
       "path": "/command/group_security/ListBanMember",
       "description": "Tampilkan daftar anggota yang diblokir bot di grup ini",
       "permissions": {
-        "moderator": true,
-        "admin": true
+        "admin": true,
+        "moderator": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -5151,6 +6278,27 @@
       ]
     },
     {
+      "name": "Logging",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Logging",
+      "description": "Menebang kayu RPG langsung (profesi utama 100%, luar profesi 30% Tier 1)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "logging",
+        "tebang",
+        "nebang",
+        "chop",
+        "menebang",
+        "rpg"
+      ]
+    },
+    {
       "name": "Lorem",
       "aliases": [],
       "category": "tools",
@@ -5221,6 +6369,27 @@
       ]
     },
     {
+      "name": "LyricCard",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/LyricCard",
+      "description": "Kartu lirik estetik (Spotify, Apple Music Mesh, Piringan Vinyl & Kaset Retro) dengan cover YTMusic",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "lyriccard",
+        "lirikcard",
+        "vinyl",
+        "cassette",
+        "songquote",
+        "maker"
+      ]
+    },
+    {
       "name": "Mad",
       "aliases": [],
       "category": "fun",
@@ -5258,6 +6427,25 @@
       ]
     },
     {
+      "name": "Mail",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Mail",
+      "description": "Kirim pesan langsung ke kotak masuk RPG pemain lain lintas grup",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "mail",
+        "surat",
+        "rpgmail",
+        "rpg"
+      ]
+    },
+    {
       "name": "Manga",
       "aliases": [],
       "category": "animanga",
@@ -5282,6 +6470,25 @@
       ]
     },
     {
+      "name": "Map",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Map",
+      "description": "Gambar peta dunia: lokasimu, rute aman & bahaya, kota terkunci, dan zona berburu",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "map",
+        "peta",
+        "rpgmap",
+        "rpg"
+      ]
+    },
+    {
       "name": "Math",
       "aliases": [],
       "category": "game",
@@ -5292,7 +6499,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "tags": [
         "math",
         "game",
@@ -5324,7 +6531,7 @@
       "aliases": [],
       "category": "tools",
       "path": "/command/tools/MediaQuality",
-      "description": "Menganalisis spesifikasi dan kualitas dari gambar, video, atau audio",
+      "description": "Analisis forensik kualitas gambar, video, audio, stiker, & dokumen (Spek spektrogram, EBU R128, BPP, blockiness, EXIF) — Gratis",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -5434,10 +6641,30 @@
       ]
     },
     {
-      "name": "MORSE",
+      "name": "Mining",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Mining",
+      "description": "Menambang bijih mineral RPG langsung (profesi utama 100%, luar profesi 30% Tier 1)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "mining",
+        "nambang",
+        "mine",
+        "tambang",
+        "rpg"
+      ]
+    },
+    {
+      "name": "Morse",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/MORSE",
+      "path": "/command/tools/Morse",
       "description": "Encode/decode teks menggunakan morse",
       "permissions": {},
       "premiumOnly": "",
@@ -5461,7 +6688,7 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
+      "delaySeconds": 0,
       "tags": [
         "mostlikely",
         "siapapaling",
@@ -5484,6 +6711,47 @@
         "msgstats",
         "bot_msgstats",
         "bot"
+      ]
+    },
+    {
+      "name": "Mugshot",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Mugshot",
+      "description": "Ubah foto menjadi foto tahanan (mugshot) lengkap dengan baju oranye dan papan nomor polisi menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "mugshot",
+        "penjara",
+        "tahanan",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
+      ]
+    },
+    {
+      "name": "Music3D",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Music3D",
+      "description": "Kolase foto dengan 1–4 kartu lagu 3D (cover & info dari YouTube Music)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "music3d",
+        "maker"
       ]
     },
     {
@@ -5525,6 +6793,24 @@
         "mal",
         "malmanga",
         "animanga"
+      ]
+    },
+    {
+      "name": "MyOrders",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/MyOrders",
+      "description": "Lihat daftar pesananmu dan total gold yang tertahan di escrow",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "myorders",
+        "pesananku",
+        "rpg"
       ]
     },
     {
@@ -5633,6 +6919,26 @@
       ]
     },
     {
+      "name": "NPCShop",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/NPCShop",
+      "description": "Lihat katalog perlengkapan dan suplai yang dijual toko NPC RPG",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "npcshop",
+        "toko",
+        "rpgshop",
+        "shoprpg",
+        "rpg"
+      ]
+    },
+    {
       "name": "NSFW",
       "aliases": [],
       "category": "general",
@@ -5707,10 +7013,10 @@
       ]
     },
     {
-      "name": "OCT",
+      "name": "Oct",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/OCT",
+      "path": "/command/tools/Oct",
       "description": "Encode/decode teks menggunakan oct",
       "permissions": {},
       "premiumOnly": "",
@@ -5724,10 +7030,10 @@
       ]
     },
     {
-      "name": "OCTAL",
+      "name": "Octal",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/OCTAL",
+      "path": "/command/tools/Octal",
       "description": "Encode/decode teks menggunakan octal",
       "permissions": {},
       "premiumOnly": "",
@@ -5747,8 +7053,8 @@
       "path": "/command/group_admin/Open",
       "description": "Buka grup (semua anggota dapat mengirim pesan)",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -5878,6 +7184,49 @@
       ]
     },
     {
+      "name": "Party",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Party",
+      "description": "Buat, gabung, mulai, dan pantau papan dungeon party bersama",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "party",
+        "dungeon",
+        "rpgparty",
+        "rpg"
+      ]
+    },
+    {
+      "name": "PasFoto",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/PasFoto",
+      "description": "Ubah foto biasa menjadi pas foto formal (jas/kemeja rapi + background --merah, --biru, atau --putih) menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "pasfoto",
+        "fotoktp",
+        "fotoformal",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
+      ]
+    },
+    {
       "name": "Pastebin",
       "aliases": [],
       "category": "downloader",
@@ -5913,6 +7262,24 @@
       "tags": [
         "pat",
         "fun"
+      ]
+    },
+    {
+      "name": "Patrol",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Patrol",
+      "description": "Patroli rute berbahaya untuk mengintai karavan pemain lain",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "patrol",
+        "patroli",
+        "rpg"
       ]
     },
     {
@@ -5984,6 +7351,46 @@
         "pesan",
         "msg",
         "tools"
+      ]
+    },
+    {
+      "name": "Pet",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Pet",
+      "description": "Adopsi, beri makan, dan aktifkan pet pendamping dengan buff utilitas",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "pet",
+        "pets",
+        "hewan",
+        "rpg"
+      ]
+    },
+    {
+      "name": "Photobooth",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Photobooth",
+      "description": "Strip photobox Korea 4-Cut, roll film 35mm Kodak, grid 2×2 & tiket foto (1–4 foto / multi-mention)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "photobooth",
+        "photostrip",
+        "strip",
+        "4cut",
+        "filmstrip",
+        "maker"
       ]
     },
     {
@@ -6142,8 +7549,8 @@
     {
       "name": "Pixelate",
       "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Pixelate",
+      "category": "image_tools",
+      "path": "/command/image_tools/Pixelate",
       "description": "Ubah gambar menjadi pixel art. Angka menunjukkan ukuran blok piksel (2-100), makin besar makin kotak-kotak.",
       "permissions": {},
       "premiumOnly": "",
@@ -6154,7 +7561,7 @@
       "tags": [
         "pixelate",
         "pixel",
-        "tools"
+        "image_tools"
       ]
     },
     {
@@ -6203,7 +7610,7 @@
       "aliases": [],
       "category": "youtube",
       "path": "/command/youtube/Play",
-      "description": "Cari dan putar lagu dari YouTube Music",
+      "description": "Cari dan putar lagu dari YouTube Music (mendukung link YouTube, Spotify, Tidal, Amazon Music, dan SoundCloud)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,
@@ -6222,7 +7629,7 @@
       "aliases": [],
       "category": "youtube",
       "path": "/command/youtube/Play2",
-      "description": "Cari dan putar video dari YouTube",
+      "description": "Cari dan putar video dari YouTube (mendukung link YouTube, Spotify, Tidal, Amazon Music, dan SoundCloud)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,
@@ -6272,6 +7679,24 @@
       "tags": [
         "poke",
         "fun"
+      ]
+    },
+    {
+      "name": "Polaroid",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Polaroid",
+      "description": "Foto jadi polaroid yang digantung (1–4 foto, caption tulisan tangan)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "polaroid",
+        "photodump",
+        "maker"
       ]
     },
     {
@@ -6328,6 +7753,25 @@
       ]
     },
     {
+      "name": "Profession",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Profession",
+      "description": "Pilih profesi pengumpul dan pengrajin untuk karakter RPG",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "profession",
+        "profesi",
+        "prof",
+        "rpg"
+      ]
+    },
+    {
       "name": "Profile",
       "aliases": [],
       "category": "profile",
@@ -6342,6 +7786,25 @@
       "tags": [
         "profile",
         "me"
+      ]
+    },
+    {
+      "name": "ProfileCard",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/ProfileCard",
+      "description": "Kartu profil bergambar: level, XP, saldo, statistik, dan badge",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "profilecard",
+        "pcard",
+        "mecard",
+        "maker"
       ]
     },
     {
@@ -6361,6 +7824,25 @@
         "gameprofile",
         "game",
         "limit-game"
+      ]
+    },
+    {
+      "name": "Project",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Project",
+      "description": "Lihat dan sumbang proyek kota server-wide untuk membuka kota baru",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "project",
+        "proyek",
+        "projects",
+        "rpg"
       ]
     },
     {
@@ -6403,11 +7885,35 @@
       ]
     },
     {
+      "name": "Putihkan",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Putihkan",
+      "description": "Ubah warna kulit foto/karakter menjadi lebih putih, glowing, atau ala bule menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "putihkan",
+        "bule",
+        "glowing",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
+      ]
+    },
+    {
       "name": "QC",
       "aliases": [],
-      "category": "sticker",
-      "path": "/command/sticker/QC",
-      "description": "Buat quote chat dari teks/gambar",
+      "category": "maker",
+      "path": "/command/maker/QC",
+      "description": "Buat stiker quote chat WhatsApp dari teks/gambar (mendukung --light, --dark, --color=HEX, dan format *tebal* _miring_ ~coret~ `kode`)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -6420,7 +7926,7 @@
         "isqc",
         "jsqc",
         "tsqc",
-        "sticker"
+        "maker"
       ]
     },
     {
@@ -6441,6 +7947,25 @@
       ]
     },
     {
+      "name": "Quest",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Quest",
+      "description": "Lihat daftar quest harian RPG dan progresnya",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "quest",
+        "quests",
+        "dailyquests",
+        "rpg"
+      ]
+    },
+    {
       "name": "Racing",
       "aliases": [],
       "category": "minigame",
@@ -6457,6 +7982,24 @@
         "minigame",
         "game",
         "limit-game"
+      ]
+    },
+    {
+      "name": "Raid",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Raid",
+      "description": "Rampok karavan di rute berbahaya yang ditemukan lewat patroli",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "raid",
+        "rampok",
+        "rpg"
       ]
     },
     {
@@ -6530,6 +8073,31 @@
       ]
     },
     {
+      "name": "Realistis",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Realistis",
+      "description": "Ubah karakter anime/kartun 2D menjadi foto manusia/cosplay realistis atau render 3D (--3d) menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "realistis",
+        "to3d",
+        "toreal",
+        "jadinyata",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
+      ]
+    },
+    {
       "name": "RecapOrder",
       "aliases": [],
       "category": "store_admin",
@@ -6554,6 +8122,48 @@
       ]
     },
     {
+      "name": "Receiptify",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Receiptify",
+      "description": "Struk thermal musik (ala Receiptify) atau struk custom kocak (item=harga)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "receiptify",
+        "struklagu",
+        "strukfun",
+        "receiptcard",
+        "notalagu",
+        "maker"
+      ]
+    },
+    {
+      "name": "Reddit",
+      "aliases": [],
+      "category": "downloader",
+      "path": "/command/downloader/Reddit",
+      "description": "Download foto/video/gallery dari Reddit",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "reddit",
+        "redditdl",
+        "rdl",
+        "downloader",
+        "limit",
+        "limit harian"
+      ]
+    },
+    {
       "name": "Redeem",
       "aliases": [],
       "category": "general",
@@ -6568,6 +8178,25 @@
       "tags": [
         "redeem",
         "general"
+      ]
+    },
+    {
+      "name": "Register",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Register",
+      "description": "Buat karakter RPG baru dengan nama dan class pilihan",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "register",
+        "daftar",
+        "rpgregister",
+        "rpg"
       ]
     },
     {
@@ -6589,32 +8218,32 @@
       ]
     },
     {
-      "name": "Remove",
+      "name": "RekomendasiAnime",
       "aliases": [],
-      "category": "group_admin",
-      "path": "/command/group_admin/Remove",
-      "description": "Keluarkan anggota tertentu dari obrolan grup",
-      "permissions": {
-        "admin": true
-      },
+      "category": "animanga",
+      "path": "/command/animanga/RekomendasiAnime",
+      "description": "Rekomendasi anime trending, mirip judul tertentu, atau berdasarkan genre via AniList",
+      "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
       "delaySeconds": 0,
       "tags": [
-        "remove",
-        "dor",
-        "group_admin",
-        "admin"
+        "rekomendasianime",
+        "rekomanime",
+        "rekanime",
+        "animerec",
+        "animecom",
+        "animanga"
       ]
     },
     {
       "name": "RemoveBG",
       "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/RemoveBG",
-      "description": "Hapus background foto/stiker menggunakan AI (model: pixelcut, removebg, rembg, local)",
+      "category": "image_tools",
+      "path": "/command/image_tools/RemoveBG",
+      "description": "Hapus background foto/stiker menggunakan AI (model: pixelcut, removebg, rembg, local, bria, birefnet)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,
@@ -6625,7 +8254,7 @@
         "removebg",
         "rmbg",
         "rbg",
-        "tools",
+        "image_tools",
         "limit",
         "limit harian"
       ]
@@ -6651,6 +8280,42 @@
         "delsubowner",
         "developer",
         "owner"
+      ]
+    },
+    {
+      "name": "Rename",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Rename",
+      "description": "Ganti nama karakter RPG (tag #1234 tetap sama, cooldown 7 hari)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "rename",
+        "gantinama",
+        "rpg"
+      ]
+    },
+    {
+      "name": "Repair",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Repair",
+      "description": "Perbaiki gear rusak di NPC atau di pandai besi pemain",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "repair",
+        "perbaiki",
+        "rpg"
       ]
     },
     {
@@ -6726,8 +8391,8 @@
     {
       "name": "Resize",
       "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Resize",
+      "category": "image_tools",
+      "path": "/command/image_tools/Resize",
       "description": "Ubah ukuran gambar. Gunakan nilai pixel absolut (contoh: 512 atau 512x512) atau persentase (contoh: 50%)",
       "permissions": {},
       "premiumOnly": "",
@@ -6737,7 +8402,26 @@
       "delaySeconds": 0,
       "tags": [
         "resize",
-        "tools"
+        "image_tools"
+      ]
+    },
+    {
+      "name": "Respec",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Respec",
+      "description": "Ganti class karakter RPG (biaya gold, cooldown 14 hari)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "respec",
+        "ganticlass",
+        "gantikelas",
+        "rpg"
       ]
     },
     {
@@ -6745,7 +8429,7 @@
       "aliases": [],
       "category": "developer",
       "path": "/command/developer/Restart",
-      "description": "Restart aplikasi via PM2",
+      "description": "Restart aplikasi via systemd",
       "permissions": {
         "owner": true
       },
@@ -6801,8 +8485,8 @@
       "path": "/command/group_admin/Revoke",
       "description": "Reset tautan undangan grup dan buat tautan baru",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -6847,7 +8531,7 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
+      "delaySeconds": 0,
       "tags": [
         "roast",
         "fun"
@@ -6907,10 +8591,10 @@
       ]
     },
     {
-      "name": "ROT13",
+      "name": "Rot13",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/ROT13",
+      "path": "/command/tools/Rot13",
       "description": "Encode/decode teks menggunakan rot13",
       "permissions": {},
       "premiumOnly": "",
@@ -6926,8 +8610,8 @@
     {
       "name": "Rotate",
       "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Rotate",
+      "category": "image_tools",
+      "path": "/command/image_tools/Rotate",
       "description": "Putar gambar atau video sebesar sudut tertentu (bebas, misal 45, -30, 270)",
       "permissions": {},
       "premiumOnly": "",
@@ -6937,7 +8621,163 @@
       "delaySeconds": 0,
       "tags": [
         "rotate",
-        "tools"
+        "image_tools"
+      ]
+    },
+    {
+      "name": "RPG",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/RPG",
+      "description": "Pusat bantuan & router perintah RPG dunia fantasi bersama (bisa juga langsung pakai .daftar, .berburu, .mancing, .tas, dll.)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "rpg",
+        "shatteredrealm"
+      ]
+    },
+    {
+      "name": "RPGBuy",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/RPGBuy",
+      "description": "Beli item atau perlengkapan dari toko NPC RPG",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "rpgbuy",
+        "belirpg",
+        "buyrpg",
+        "npcbeli",
+        "rpg"
+      ]
+    },
+    {
+      "name": "RPGCancel",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/RPGCancel",
+      "description": "Batalkan pesanan terbuka milikmu di papan kota dan kembalikan escrow",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "rpgcancel",
+        "batalpesan",
+        "cancelrpg",
+        "cancelpesan",
+        "rpg"
+      ]
+    },
+    {
+      "name": "RPGDaily",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/RPGDaily",
+      "description": "Klaim hadiah harian RPG dan lihat progres quest hari ini",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "rpgdaily",
+        "harian",
+        "dailyrpg",
+        "klaimrpg",
+        "rpg"
+      ]
+    },
+    {
+      "name": "RPGOrder",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/RPGOrder",
+      "description": "Buat pesanan pembelian barang di papan kota (gold ditahan sebagai escrow)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "rpgorder",
+        "pesanitem",
+        "orderitem",
+        "pasangpesan",
+        "rpg"
+      ]
+    },
+    {
+      "name": "RPGProfile",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/RPGProfile",
+      "description": "Lihat profil, level, gold, stamina, kota, dan profesi karakter RPG",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "rpgprofile",
+        "profil",
+        "rpgprofil",
+        "rpg"
+      ]
+    },
+    {
+      "name": "RPGStats",
+      "aliases": [],
+      "category": "developer",
+      "path": "/command/developer/RPGStats",
+      "description": "Dashboard ekonomi RPG: gold masuk dan keluar per sumber, gold beredar, dan pemain aktif",
+      "permissions": {
+        "owner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "rpgstats",
+        "rpgeconomy",
+        "developer",
+        "owner"
+      ]
+    },
+    {
+      "name": "Ruins",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Ruins",
+      "description": "Dungeon solo 3 lantai tanpa party: pilih kedalaman, makin dalam makin besar hadiah & risiko",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "ruins",
+        "reruntuhan",
+        "ruin",
+        "rpg"
       ]
     },
     {
@@ -6997,6 +8837,24 @@
       ]
     },
     {
+      "name": "Salvage",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Salvage",
+      "description": "Bongkar gear cadangan menjadi bahan mentah crafting",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "salvage",
+        "bongkar",
+        "rpg"
+      ]
+    },
+    {
       "name": "SambungKata",
       "aliases": [],
       "category": "game",
@@ -7007,7 +8865,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "tags": [
         "sambungkata",
         "wordchain",
@@ -7159,11 +9017,48 @@
       ]
     },
     {
+      "name": "Sell",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Sell",
+      "description": "Jual bahan mentah atau gear cadangan dari tas ke NPC RPG",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "sell",
+        "jual",
+        "rpgsell",
+        "rpg"
+      ]
+    },
+    {
+      "name": "SellGear",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/SellGear",
+      "description": "Jual gear cadangan dari tas ke NPC RPG",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "sellgear",
+        "jualgear",
+        "rpg"
+      ]
+    },
+    {
       "name": "Separate",
       "aliases": [],
       "category": "tools",
       "path": "/command/tools/Separate",
-      "description": "Pisahkan vokal, instrumen, drum, atau bass dari lagu/audio (👑 Premium).",
+      "description": "Pisahkan vokal, instrumen, drum, atau bass dari lagu/audio (Premium).",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,
@@ -7179,6 +9074,29 @@
         "tools",
         "limit",
         "limit harian"
+      ]
+    },
+    {
+      "name": "Seragam",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Seragam",
+      "description": "Ganti pakaian foto/karakter menjadi berbagai seragam profesi lokal (--ojol, --indomaret, --alfamart, --pns, --sma, --satpam, --suster, --polisi, --tni, --dokter, --koki) menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "seragam",
+        "kerja",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
       ]
     },
     {
@@ -7540,6 +9458,29 @@
       ]
     },
     {
+      "name": "SetTheme",
+      "aliases": [],
+      "category": "group_admin",
+      "path": "/command/group_admin/SetTheme",
+      "description": "Mengganti tema obrolan & wallpaper grup untuk seluruh anggota",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "settheme",
+        "theme",
+        "temagrup",
+        "settema",
+        "grouptheme",
+        "gctheme",
+        "resettheme",
+        "group_admin"
+      ]
+    },
+    {
       "name": "SetTimezone",
       "aliases": [],
       "category": "group_admin",
@@ -7595,10 +9536,28 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
+      "delaySeconds": 0,
       "tags": [
         "ship",
         "fun"
+      ]
+    },
+    {
+      "name": "ShipCard",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/ShipCard",
+      "description": "Kartu ship bergambar: dua foto, meter hati, dan persentase",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "shipcard",
+        "scard",
+        "maker"
       ]
     },
     {
@@ -7680,7 +9639,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "tags": [
         "siapakahaku",
         "game",
@@ -7729,6 +9688,24 @@
       ]
     },
     {
+      "name": "Signal",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Signal",
+      "description": "Kirim sinyal koordinasi cepat ke anggota party dungeon",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "signal",
+        "sinyal",
+        "rpg"
+      ]
+    },
+    {
       "name": "SigStick",
       "aliases": [],
       "category": "sticker",
@@ -7756,8 +9733,8 @@
       "path": "/command/group_admin/SimulateGoodbye",
       "description": "Simulasi pesan goodbye grup dengan data kamu sebagai contoh",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -7810,6 +9787,25 @@
       "tags": [
         "sip",
         "fun"
+      ]
+    },
+    {
+      "name": "Skinning",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Skinning",
+      "description": "Menguliti bahan kulit RPG langsung (profesi utama 100%, luar profesi 30% Tier 1)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "skinning",
+        "kuliti",
+        "kulit",
+        "rpg"
       ]
     },
     {
@@ -7900,8 +9896,8 @@
     {
       "name": "SMeme",
       "aliases": [],
-      "category": "sticker",
-      "path": "/command/sticker/SMeme",
+      "category": "maker",
+      "path": "/command/maker/SMeme",
       "description": "Buat stiker meme dengan teks atas dan bawah dari gambar yang dikirim atau direply",
       "permissions": {},
       "premiumOnly": "",
@@ -7914,7 +9910,7 @@
         "ismeme",
         "jsmeme",
         "tsmeme",
-        "sticker"
+        "maker"
       ]
     },
     {
@@ -7937,9 +9933,9 @@
     {
       "name": "Smooth",
       "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Smooth",
-      "description": "Haluskan video menggunakan interpolasi frame 120fps (Premium, maks. 1:30 menit)",
+      "category": "image_tools",
+      "path": "/command/image_tools/Smooth",
+      "description": "Haluskan video menggunakan interpolasi frame pintar 60-120fps (Premium, maks. 1:30 menit, fps maks. 90)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -7948,7 +9944,7 @@
       "delaySeconds": 0,
       "tags": [
         "smooth",
-        "tools"
+        "image_tools"
       ]
     },
     {
@@ -7985,6 +9981,44 @@
         "minigame",
         "game",
         "limit-game"
+      ]
+    },
+    {
+      "name": "SoundCloud",
+      "aliases": [],
+      "category": "downloader",
+      "path": "/command/downloader/SoundCloud",
+      "description": "Download audio/lagu dari SoundCloud (mendukung link soundcloud.com, on.soundcloud.com, dan snd.sc)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "soundcloud",
+        "scdl",
+        "soundclouddl",
+        "downloader",
+        "limit",
+        "limit harian"
+      ]
+    },
+    {
+      "name": "Speed",
+      "aliases": [],
+      "category": "audiofx",
+      "path": "/command/audiofx/Speed",
+      "description": "Percepat atau perlambat video/audio/VN dengan pitch mengikuti kecepatan (0.25x-4x, maks 2 menit).",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "speed",
+        "audiofx"
       ]
     },
     {
@@ -8044,6 +10078,25 @@
         "tools",
         "premium",
         "vip"
+      ]
+    },
+    {
+      "name": "Stamina",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Stamina",
+      "description": "Cek sisa stamina/energy RPG, laju regenerasi, waktu penuh, dan biaya tiap aksi",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "stamina",
+        "energy",
+        "energi",
+        "rpg"
       ]
     },
     {
@@ -8162,7 +10215,7 @@
       "aliases": [],
       "category": "sticker",
       "path": "/command/sticker/Sticker",
-      "description": "Membuat sticker dari gambar, video, sticker, atau ZIP yang dikirim atau direply. Mendukung mode bentuk (--circle, --round), crop (--crop, --full, --smart), framerate (-fps=1-60, -fps auto), paksa rasio 1:1 langsung (--direct), dan metadata kustom (--null, --avatar, --ai, --premium).",
+      "description": "Membuat stiker WhatsApp dari gambar, video, stiker, atau ZIP (otomatis bersuara saat membalas/menyertakan audio/VN). Mendukung audio video sinkron 15 dtk (`--audio` / `.sa`, hingga 30 dtk dengan `--dur`/`--longvideo`), audio default 15 dtk, maksimal 30 dtk (batas WhatsApp), video default 15 dtk, maksimal 30 dtk dengan `--longvideo` (`--long` untuk keduanya), hapus audio (`--mute`), potong durasi (`--cut=0:05-0:20`, `--start=`, `--dur=`, `--end=`; dukung `1m30s`, `2:00`, `45`), FPS (`--fps=1-60`, `--fps=auto`), bentuk & crop (`--circle`, `--round`, `--full`, `--crop`, `--smart`, `--direct`), hapus background gambar statis (`--nobg` / `.snobg`, atau `--bria`/`--birefnet` untuk Premium), serta metadata kustom (`NamaPack|Author`, `--null`, `--avatar`, `--ai`, `--premium`).",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -8173,28 +10226,15 @@
         "sticker",
         "stiker",
         "swm",
-        "s"
-      ]
-    },
-    {
-      "name": "Sticker React",
-      "aliases": [],
-      "category": "developer",
-      "path": "/command/developer/Sticker React",
-      "description": "React pesan WhatsApp dengan stiker dari gambar (bisa tumpuk banyak react)",
-      "permissions": {
-        "owner": true
-      },
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "tags": [
-        "sticker react",
-        "sreact",
-        "developer",
-        "owner"
+        "wm",
+        "s",
+        "stickeraudio",
+        "saudio",
+        "sa",
+        "snobg",
+        "stikernobg",
+        "stickernobg",
+        "srmbg"
       ]
     },
     {
@@ -8217,6 +10257,27 @@
         "sticker",
         "limit",
         "limit harian"
+      ]
+    },
+    {
+      "name": "StickerReact",
+      "aliases": [],
+      "category": "developer",
+      "path": "/command/developer/StickerReact",
+      "description": "React pesan WhatsApp dengan stiker dari gambar (bisa tumpuk banyak react)",
+      "permissions": {
+        "owner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "stickerreact",
+        "sreact",
+        "developer",
+        "owner"
       ]
     },
     {
@@ -8243,8 +10304,8 @@
     {
       "name": "Stitch",
       "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Stitch",
+      "category": "image_tools",
+      "path": "/command/image_tools/Stitch",
       "description": "Gabungkan 2 hingga 15 gambar atau album foto secara horizontal atau vertikal",
       "permissions": {},
       "premiumOnly": "",
@@ -8257,7 +10318,7 @@
         "collage",
         "gabung",
         "gabungfoto",
-        "tools"
+        "image_tools"
       ]
     },
     {
@@ -8299,6 +10360,30 @@
       ]
     },
     {
+      "name": "Studio",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Studio",
+      "description": "Upgrade foto selfie biasa menjadi foto portrait studio profesional ala LinkedIn menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "studio",
+        "linkedin",
+        "fotostudio",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
+      ]
+    },
+    {
       "name": "Sudoku",
       "aliases": [],
       "category": "minigame",
@@ -8328,7 +10413,7 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
+      "delaySeconds": 0,
       "tags": [
         "suit",
         "rps",
@@ -8363,7 +10448,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "tags": [
         "susunkata",
         "game",
@@ -8490,6 +10575,83 @@
       ]
     },
     {
+      "name": "Talent",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Talent",
+      "description": "Lihat dan pilih skill pasif/bakat karakter di Lv 15, 30, dan 45",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "talent",
+        "bakat",
+        "talents",
+        "pasif",
+        "rpg"
+      ]
+    },
+    {
+      "name": "Tarot",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Tarot",
+      "description": "Kartu tarot (major arcana) dengan foto atau PP kamu",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "tarot",
+        "maker"
+      ]
+    },
+    {
+      "name": "Tavern",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Tavern",
+      "description": "Papan obrolan global RPG lintas grup (cari party, pasar, guild, santai)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "tavern",
+        "global",
+        "globalchat",
+        "rpgchat",
+        "rpg"
+      ]
+    },
+    {
+      "name": "TCGCard",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/TCGCard",
+      "description": "Kartu koleksi Gacha/TCG 3D pop-out hologram (UR/SSR/SR/R, 6 elemen & skill custom)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "tcgcard",
+        "tcg",
+        "gachacard",
+        "holocard",
+        "maker"
+      ]
+    },
+    {
       "name": "TebakBendera",
       "aliases": [],
       "category": "game",
@@ -8500,7 +10662,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "tags": [
         "tebakbendera",
         "game",
@@ -8518,7 +10680,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "tags": [
         "tebakbom",
         "game",
@@ -8536,7 +10698,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "tags": [
         "tebakgambar",
         "game",
@@ -8554,7 +10716,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "tags": [
         "tebakibukota",
         "game",
@@ -8572,7 +10734,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "tags": [
         "tebakkata",
         "game",
@@ -8590,7 +10752,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "tags": [
         "tebaklirik",
         "game",
@@ -8801,7 +10963,7 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "tags": [
         "tictactoe",
         "ttt",
@@ -8814,7 +10976,7 @@
       "aliases": [],
       "category": "music",
       "path": "/command/music/Tidal",
-      "description": "Cari atau download track, album, atau video dari Tidal (HiFi quality)",
+      "description": "Cari atau download track (gratis), album, playlist, atau video (Premium) dari Tidal (HiFi quality)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,
@@ -9038,6 +11200,25 @@
       ]
     },
     {
+      "name": "Tournament",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Tournament",
+      "description": "Ikuti Turnamen PvP Resmi mingguan atau buat turnamen berhadiah sendiri",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "tournament",
+        "turnamen",
+        "tourney",
+        "rpg"
+      ]
+    },
+    {
       "name": "ToVideo",
       "aliases": [],
       "category": "sticker",
@@ -9117,6 +11298,25 @@
       ]
     },
     {
+      "name": "Travel",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Travel",
+      "description": "Berangkat bepergian ke kota lain lewat rute aman atau berbahaya",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "travel",
+        "jalan",
+        "rpgtravel",
+        "rpg"
+      ]
+    },
+    {
       "name": "Trim",
       "aliases": [],
       "category": "tools",
@@ -9144,13 +11344,31 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
+      "delaySeconds": 0,
       "tags": [
         "truthordare",
         "tod",
         "truth",
         "dare",
         "fun"
+      ]
+    },
+    {
+      "name": "TTP",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/TTP",
+      "description": "Stiker teks (ttp2 = pelangi, --color=#hex untuk warna lain)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "ttp",
+        "ttp2",
+        "maker"
       ]
     },
     {
@@ -9188,6 +11406,52 @@
         "tts-ai",
         "ai-tts",
         "tools",
+        "limit",
+        "limit harian"
+      ]
+    },
+    {
+      "name": "Tua",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Tua",
+      "description": "Ubah usia orang/karakter di foto menjadi tua (--kakek/--nenek) atau muda (--bocil/--bayi) menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "tua",
+        "bocil",
+        "kakek",
+        "nenek",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
+      ]
+    },
+    {
+      "name": "Tumblr",
+      "aliases": [],
+      "category": "downloader",
+      "path": "/command/downloader/Tumblr",
+      "description": "Download foto/video dari Tumblr",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "tumblr",
+        "tumblrdl",
+        "tbdl",
+        "downloader",
         "limit",
         "limit harian"
       ]
@@ -9236,7 +11500,7 @@
       "aliases": [],
       "category": "ai",
       "path": "/command/ai/Txt2Vid",
-      "description": "Hasilkan video AI (Google Veo, MiniMax, Wan, SeaDance, Grok)",
+      "description": "Hasilkan video AI (MiniMax H3, Google Veo 3.1, Grok, Wan 3.0, SeaDance, Gemini Omni)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -9438,7 +11702,7 @@
       "aliases": [],
       "category": "developer",
       "path": "/command/developer/Update",
-      "description": "Update dan restart aplikasi via PM2",
+      "description": "Update dan restart aplikasi via systemd",
       "permissions": {
         "owner": true
       },
@@ -9451,6 +11715,24 @@
         "update",
         "developer",
         "owner"
+      ]
+    },
+    {
+      "name": "Upgrade",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Upgrade",
+      "description": "Tingkatkan level tempahan (+1 s.d. +10) gear RPG memakai Scroll",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "upgrade",
+        "tempa",
+        "rpg"
       ]
     },
     {
@@ -9491,9 +11773,9 @@
     {
       "name": "Upscaler",
       "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Upscaler",
-      "description": "Tingkatkan kualitas gambar menggunakan AI",
+      "category": "image_tools",
+      "path": "/command/image_tools/Upscaler",
+      "description": "Tingkatkan kualitas & resolusi gambar menggunakan AI hingga 24 MP (SeedVR2, ESRGAN, Anime)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,
@@ -9505,7 +11787,7 @@
         "upscale",
         "remini",
         "hd",
-        "tools",
+        "image_tools",
         "limit",
         "limit harian"
       ]
@@ -9532,7 +11814,7 @@
       "aliases": [],
       "category": "ai",
       "path": "/command/ai/VideoHD",
-      "description": "Tingkatkan resolusi & kejernihan video dengan AI RunPod (Real-CUGAN Anime & FlashVSR: 720P, 1080P & 60FPS)",
+      "description": "Tingkatkan resolusi & kejernihan video dengan AI RunPod Real-CUGAN Anime (720P, 1080P & 60FPS)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -9591,6 +11873,41 @@
       ]
     },
     {
+      "name": "Wanted",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Wanted",
+      "description": "Poster buronan ala koboi dari foto atau PP",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "wanted",
+        "maker"
+      ]
+    },
+    {
+      "name": "War",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/War",
+      "description": "Ikut perang wilayah guild, sumbang poin perang, atau atur pajak kota",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "war",
+        "perang",
+        "rpg"
+      ]
+    },
+    {
       "name": "Warn",
       "aliases": [],
       "category": "group_security",
@@ -9609,6 +11926,30 @@
         "warn",
         "group_security",
         "admin"
+      ]
+    },
+    {
+      "name": "Warnai",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Warnai",
+      "description": "Warnai foto hitam-putih jadul dan perbaiki goresan/kerusakan foto lama menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "warnai",
+        "colorize",
+        "restorefoto",
+        "image_tools",
+        "premium",
+        "vip",
+        "ai",
+        "limit-ai",
+        "limit ai"
       ]
     },
     {
@@ -9732,12 +12073,17 @@
         "sw",
         "statuswa",
         "swlist",
-        "listsw"
+        "listsw",
+        "whatsappstatus"
       ],
       "category": "tools",
       "path": "/command/tools/WhatsAppStatus",
-      "description": "Ambil atau lihat pembaruan status WhatsApp yang diterima oleh bot",
-      "permissions": {},
+      "description": "Ambil, cari, filter, dan pantau pembaruan status WhatsApp (khusus pemilik/owner bot)",
+      "permissions": {
+        "bot": true,
+        "hasbot": true,
+        "owner": true
+      },
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
@@ -9750,7 +12096,27 @@
         "swlist",
         "listsw",
         "getsw",
-        "tools"
+        "tools",
+        "owner",
+        "developer"
+      ]
+    },
+    {
+      "name": "Wild",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Wild",
+      "description": "Cek atau ubah status mode PvP liar dan pantau nilai Infamy",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "wild",
+        "liar",
+        "rpg"
       ]
     },
     {
@@ -9768,6 +12134,24 @@
       "tags": [
         "wink",
         "fun"
+      ]
+    },
+    {
+      "name": "WMP",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/WMP",
+      "description": "Lirik ala Windows Media Player (maks 4 baris, --light, --theme=, --viz=)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "wmp",
+        "mediaplayer",
+        "maker"
       ]
     },
     {
@@ -9798,12 +12182,48 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
+      "delaySeconds": 0,
       "tags": [
         "wordle",
         "katla",
         "game",
         "limit-game"
+      ]
+    },
+    {
+      "name": "WorkOrder",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/WorkOrder",
+      "description": "Setor bahan ke NPC untuk menaikkan level profesi pengrajin",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "workorder",
+        "wo",
+        "rpg"
+      ]
+    },
+    {
+      "name": "WorldBoss",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/WorldBoss",
+      "description": "Cek status, serang World Boss, dan klaim peti hadiah event",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "worldboss",
+        "boss",
+        "rpg"
       ]
     },
     {
@@ -9817,11 +12237,31 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
+      "delaySeconds": 0,
       "tags": [
         "wouldyourather",
         "wyr",
         "fun"
+      ]
+    },
+    {
+      "name": "WQ",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/WQ",
+      "description": "Meme quote Windows Media Player (banyak pose 3D, tema XP, atau foto)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "wq",
+        "wq2",
+        "windowsquote",
+        "qwindows",
+        "maker"
       ]
     },
     {
@@ -9843,6 +12283,33 @@
         "downloader",
         "limit",
         "limit harian"
+      ]
+    },
+    {
+      "name": "XPost",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/XPost",
+      "description": "Generator X/Twitter & SnapX dari link tweet asli atau teks custom (card, glass, thread, poll, community note & carousel multi-slide)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "delaySeconds": 0,
+      "tags": [
+        "xpost",
+        "tweet",
+        "faketweet",
+        "twpost",
+        "snapx",
+        "xsnap",
+        "xcard",
+        "snaptweet",
+        "tweetcard",
+        "xcarousel",
+        "xthread",
+        "maker"
       ]
     },
     {

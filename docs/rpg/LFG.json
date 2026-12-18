@@ -1,0 +1,67 @@
+{
+  "name": "LFG",
+  "commands": [
+    "lfg"
+  ],
+  "aliases": [],
+  "display": [
+    "LFG"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "lfg"
+  ],
+  "description": {
+    "en": "Browse forming dungeon parties looking for members",
+    "id": "Cari party dungeon yang sedang mencari anggota"
+  },
+  "usage": "LFG",
+  "examples": [
+    "lfg"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 563
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Morse",
+  "commands": [
+    "morse"
+  ],
+  "aliases": [],
+  "display": [
+    "Morse"
+  ],
+  "category": "tools",
+  "categories": [
+    "tools"
+  ],
+  "tags": [
+    "morse"
+  ],
+  "description": {
+    "id": "Encode/decode teks menggunakan morse",
+    "en": "Encode/decode text using morse"
+  },
+  "usage": "Morse",
+  "examples": [
+    "morse e Halo",
+    "morse d ...",
+    "morse e Hello"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

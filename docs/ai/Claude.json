@@ -22,8 +22,8 @@
     "claudeai"
   ],
   "description": {
-    "id": "Chat dengan Claude Sonnet (penalaran mendalam, penulisan kreatif & analisis teks, khusus Premium)",
-    "en": "Chat with Claude Sonnet (deep reasoning, creative writing & text analysis, Premium only)"
+    "en": "Chat with Claude Sonnet (deep reasoning, creative writing & text analysis, Premium only)",
+    "id": "Chat dengan Claude Sonnet (penalaran mendalam, penulisan kreatif & analisis teks, khusus Premium)"
   },
   "usage": "Claude",
   "examples": [
@@ -48,7 +48,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 1,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -70,7 +69,7 @@
   },
   "source": {
     "file": "internal/plugins/ai",
-    "line": 144
+    "line": 86
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

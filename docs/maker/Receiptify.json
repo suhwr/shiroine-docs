@@ -1,0 +1,70 @@
+{
+  "name": "Receiptify",
+  "commands": [
+    "receiptify",
+    "struklagu",
+    "strukfun",
+    "receiptcard",
+    "notalagu"
+  ],
+  "aliases": [],
+  "display": [
+    "Receiptify"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "receiptify",
+    "struklagu",
+    "strukfun",
+    "receiptcard",
+    "notalagu"
+  ],
+  "description": {
+    "id": "Struk thermal musik (ala Receiptify) atau struk custom kocak (item=harga)",
+    "en": "Thermal music receipt (Receiptify-style) or custom fun receipt (item=price)"
+  },
+  "usage": "Receiptify",
+  "examples": [
+    "receiptify hindia evaluasi | yoasobi idol | tulus hati-hati di jalan",
+    "strukfun STRUK DOSA | Gibah=50000 | Begadang=25000 --cafe",
+    "receiptify blinding lights | bohemian rhapsody | night changes",
+    "strukfun COFFEE RUN | Latte=5.50 | Croissant=4.00 --currency=$ --cafe"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 136
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

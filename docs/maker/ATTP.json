@@ -1,0 +1,67 @@
+{
+  "name": "ATTP",
+  "commands": [
+    "attp",
+    "attp2",
+    "attp3"
+  ],
+  "aliases": [],
+  "display": [
+    "ATTP"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "attp",
+    "attp2",
+    "attp3"
+  ],
+  "description": {
+    "id": "Stiker teks animasi (attp kedip warna, attp2 pelangi, attp3 bergelombang)",
+    "en": "Animated text sticker (attp colour blink, attp2 rainbow, attp3 wave)"
+  },
+  "usage": "ATTP",
+  "examples": [
+    "attp wkwkwk",
+    "attp2 mabar yuk",
+    "attp3 good night",
+    "attp lol",
+    "attp2 let's play"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 39
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

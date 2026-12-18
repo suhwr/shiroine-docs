@@ -1,0 +1,76 @@
+{
+  "name": "Bilibili",
+  "commands": [
+    "bilibili",
+    "bili",
+    "bilidl",
+    "bilibilidl"
+  ],
+  "aliases": [],
+  "display": [
+    "Bilibili"
+  ],
+  "category": "downloader",
+  "categories": [
+    "downloader"
+  ],
+  "tags": [
+    "bilibili",
+    "bili",
+    "bilidl",
+    "bilibilidl"
+  ],
+  "description": {
+    "id": "Download video dari Bilibili (mendukung link bilibili.com, bilibili.tv, dan b23.tv)",
+    "en": "Download videos from Bilibili (supports bilibili.com, bilibili.tv, and b23.tv links)"
+  },
+  "usage": "Bilibili",
+  "examples": [
+    "bilibili https://www.bilibili.com/video/BV1GJ411x7h7",
+    "bili https://b23.tv/xxxxx"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community",
+    "newsletter"
+  ],
+  "chatTypes": {
+    "newsletter": true,
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 1,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": true,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/downloader",
+    "line": 85
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

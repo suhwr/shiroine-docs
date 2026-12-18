@@ -17,8 +17,8 @@
     "present"
   ],
   "description": {
-    "id": "Catat hadir, izin, atau sakit sekali per sesi",
-    "en": "Check in as present, excused, or sick once per session"
+    "en": "Check in as present, excused, or sick once per session",
+    "id": "Catat hadir, izin, atau sakit sekali per sesi"
   },
   "usage": "Present",
   "examples": [
@@ -26,8 +26,8 @@
     "hadir izin acara keluarga",
     "hadir sakit demam",
     "present",
-    "present izin family event",
-    "present sakit fever"
+    "present excused family event",
+    "present sick fever"
   ],
   "minArgs": 0,
   "args": {},
@@ -45,7 +45,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -69,5 +68,5 @@
     "file": "internal/plugins/group",
     "line": 83
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

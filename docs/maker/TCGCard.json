@@ -1,0 +1,68 @@
+{
+  "name": "TCGCard",
+  "commands": [
+    "tcg",
+    "tcgcard",
+    "gachacard",
+    "holocard"
+  ],
+  "aliases": [],
+  "display": [
+    "TCGCard"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "tcg",
+    "tcgcard",
+    "gachacard",
+    "holocard"
+  ],
+  "description": {
+    "id": "Kartu koleksi Gacha/TCG 3D pop-out hologram (UR/SSR/SR/R, 6 elemen & skill custom)",
+    "en": "3D pop-out holographic Gacha/TCG collectible card (UR/SSR/SR/R, 6 elements & custom skills)"
+  },
+  "usage": "TCGCard",
+  "examples": [
+    "tcg @user --ur --fire",
+    "tcg Nayla | Celestial Mage | Starlight Burst: Menyilaukan semua musuh --ssr --light",
+    "tcg @user --ur --cyber",
+    "tcg Shiro | Abyssal Knight | Void Slash: Cuts through reality --ssr --dark"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 114
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

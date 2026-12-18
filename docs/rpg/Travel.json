@@ -1,0 +1,74 @@
+{
+  "name": "Travel",
+  "commands": [
+    "jalan",
+    "travel",
+    "rpgtravel"
+  ],
+  "aliases": [],
+  "display": [
+    "Travel"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "jalan",
+    "travel",
+    "rpgtravel"
+  ],
+  "description": {
+    "id": "Berangkat bepergian ke kota lain lewat rute aman atau berbahaya",
+    "en": "Travel to another city via a safe or dangerous route"
+  },
+  "usage": "Travel",
+  "examples": [
+    "jalan silverbrook",
+    "jalan ashenvale_keep bahaya",
+    "travel silverbrook",
+    "travel ashenvale_keep danger"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 490
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

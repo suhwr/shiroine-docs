@@ -17,8 +17,8 @@
     "unmute-member"
   ],
   "description": {
-    "id": "Unmute anggota tertentu di grup",
-    "en": "Unmute a specific member in the group"
+    "en": "Unmute a specific member in the group",
+    "id": "Unmute anggota tertentu di grup"
   },
   "usage": "UnmuteMember",
   "examples": [
@@ -37,8 +37,8 @@
     "group_community"
   ],
   "chatTypes": {
-    "group_community": true,
-    "group": true
+    "group": true,
+    "group_community": true
   },
   "permissions": {
     "admin": true,
@@ -48,7 +48,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -72,5 +71,5 @@
     "file": "internal/plugins/group",
     "line": 555
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }
