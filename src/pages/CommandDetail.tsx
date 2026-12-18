@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import {
   Heart,
@@ -20,6 +20,42 @@ import {
 import { CopyButton } from '../components/ui/CopyButton';
 import { ArgumentsBuilder } from '../components/command/ArgumentsBuilder';
 import { SimulatedChat } from '../components/command/SimulatedChat';
+import {
+  BarisDaftar,
+  KepalaAtas,
+  KepalaBagian,
+  LencanaBaris,
+  Tombol,
+  WadahDaftar,
+} from '../design-system';
+
+interface CommandDescription {
+  id?: string;
+  en?: string;
+}
+
+interface CommandDetails {
+  name?: string;
+  description?: string | CommandDescription;
+  permissions?: Record<string, boolean | undefined>;
+  premiumOnly?: string | boolean;
+  limitCost?: number;
+  limitType?: string;
+  nsfwOnly?: boolean;
+  delaySeconds?: number;
+  minArgs?: number;
+  requireMedia?: string[] | string | boolean;
+  usage?: string;
+  examples?: string[];
+  videoUrl?: string;
+  args?: Record<string, { id?: string; en?: string } | string>;
+  chatTypes?: Record<string, boolean>;
+  [key: string]: unknown;
+}
+
+interface RelatedCommand {
+  name: string;
+}
 
 interface CommandDetailProps {
   favorites: Array<{ name: string; category: string }>;
@@ -29,40 +65,46 @@ interface CommandDetailProps {
 
 export function CommandDetail({ favorites, toggleFavorite, addRecent }: CommandDetailProps) {
   const { catId, cmdName } = useParams();
-  const [details, setDetails] = useState<any>(null);
+  const [details, setDetails] = useState<CommandDetails | null>(null);
   const [loading, setLoading] = useState(true);
-  const [related, setRelated] = useState<any[]>([]);
+  const [related, setRelated] = useState<RelatedCommand[]>([]);
 
   useEffect(() => {
-    setLoading(true);
+    let cancelled = false;
     fetch(`./docs/${catId}/${cmdName}.json`)
       .then((res) => res.json())
-      .then((data) => {
+      .then((data: CommandDetails) => {
+        if (cancelled) return;
         setDetails(data);
         setLoading(false);
         if (cmdName && catId) addRecent(cmdName, catId);
-
         fetch(`./docs/${catId}/index.json`)
           .then((res) => res.json())
           .then((catIndex) => {
-            const list = (catIndex.commands || [])
-              .filter((c: any) => c.name !== cmdName)
+            if (cancelled) return;
+            const list = ((catIndex.commands || []) as RelatedCommand[])
+              .filter((c) => c.name !== cmdName)
               .slice(0, 5);
             setRelated(list);
           })
           .catch(() => {});
       })
-      .catch(() => setLoading(false));
-  }, [catId, cmdName]);
+      .catch(() => {
+        if (!cancelled) setLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [catId, cmdName, addRecent]);
 
   if (loading) {
     return (
-      <div className="space-y-6">
-        <div className="h-10 w-48 rounded-xl bg-card/60 animate-pulse" />
-        <div className="h-44 rounded-2xl bg-card/60 animate-pulse" />
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          <div className="lg:col-span-2 h-96 rounded-2xl bg-card/60 animate-pulse" />
-          <div className="h-96 rounded-2xl bg-card/60 animate-pulse" />
+      <div className="space-y-5">
+        <div className="h-8 w-48 animate-pulse rounded-[var(--ds-radius-control)] bg-muted" />
+        <div className="ds-card h-36 animate-pulse" />
+        <div className="grid grid-cols-1 gap-5 lg:grid-cols-3">
+          <div className="ds-card h-80 animate-pulse lg:col-span-2" />
+          <div className="ds-card h-80 animate-pulse" />
         </div>
       </div>
     );
@@ -70,22 +112,17 @@ export function CommandDetail({ favorites, toggleFavorite, addRecent }: CommandD
 
   if (!details) {
     return (
-      <div className="rounded-2xl border border-border/80 bg-card p-12 text-center space-y-4 max-w-lg mx-auto shadow-layer-1">
-        <div className="flex h-12 w-12 mx-auto items-center justify-center rounded-2xl bg-destructive/10 text-destructive">
-          <AlertCircle className="h-6 w-6" />
-        </div>
-        <h2 className="font-display text-xl font-bold text-foreground">
-          Perintah Tidak Ditemukan
-        </h2>
-        <p className="text-xs sm:text-sm text-muted-foreground">
+      <div className="ds-card ds-empty mx-auto max-w-lg py-10">
+        <span className="flex h-11 w-11 items-center justify-center rounded-[var(--ds-radius-control)] bg-destructive/10 text-destructive">
+          <AlertCircle className="h-5 w-5" />
+        </span>
+        <h2 className="text-base font-semibold text-foreground">Perintah Tidak Ditemukan</h2>
+        <p className="max-w-sm">
           Tidak dapat memuat metadata untuk .{cmdName}. Pastikan nama perintah valid.
         </p>
-        <Link
-          to={`/category/${catId || ''}`}
-          className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-primary text-primary-foreground text-xs font-semibold hover:opacity-90 transition-opacity"
-        >
-          <ArrowLeft className="h-4 w-4" />
-          <span>Kembali ke Kategori</span>
+        <Link to={`/category/${catId || ''}`} className="ds-btn ds-btn--primary ds-btn--sm mt-2">
+          <ArrowLeft className="h-3.5 w-3.5" />
+          Kembali ke Kategori
         </Link>
       </div>
     );
@@ -97,267 +134,228 @@ export function CommandDetail({ favorites, toggleFavorite, addRecent }: CommandD
       ? details.description
       : `${details.description?.id || ''} ${details.description?.en || ''}`;
   const descLower = descText.toLowerCase();
-
   const isOwner = Boolean(
     details.permissions?.owner ||
       catId === 'developer' ||
       catId === 'owner' ||
-      descLower.includes('owner only')
+      descLower.includes('owner only'),
   );
   const isAdmin = Boolean(
     details.permissions?.admin ||
       catId === 'store_admin' ||
       catId === 'admin' ||
-      descLower.includes('admin only')
+      descLower.includes('admin only'),
   );
   const isSubOwner = Boolean(details.permissions?.subowner);
   const isBot = Boolean(details.permissions?.bot || details.permissions?.hasbot);
   const isPrem = Boolean(
     details.premiumOnly ||
       descLower.includes('khusus premium') ||
-      descLower.includes('premium only')
+      descLower.includes('premium only'),
   );
-  const isAi = catId === 'ai' || descLower.includes('ai limit') || descLower.includes('heavy ai limit');
+  const isAi =
+    catId === 'ai' || descLower.includes('ai limit') || descLower.includes('heavy ai limit');
   const isGame = catId === 'game' || catId === 'minigame';
   const cost = details.limitCost || 0;
-
-  const hasRequireMedia =
+  const hasRequireMedia = Boolean(
     details.requireMedia &&
-    (Array.isArray(details.requireMedia)
-      ? details.requireMedia.length > 0
-      : Boolean(details.requireMedia));
+      (Array.isArray(details.requireMedia)
+        ? details.requireMedia.length > 0
+        : details.requireMedia),
+  );
   const requireMediaLabel = Array.isArray(details.requireMedia)
     ? details.requireMedia.join(' / ')
-    : details.requireMedia;
+    : typeof details.requireMedia === 'string'
+      ? details.requireMedia
+      : 'Media';
+  const usage = details.usage || `.${cmdName}`;
+  const examples = Array.from(new Set(details.examples || []));
+  const scopeLabel = isOwner ? 'Owner' : isAdmin ? 'Admin' : 'Publik';
 
   return (
-    <div className="space-y-8 animate-in fade-in duration-200">
-      {/* Breadcrumb Sticky Bar */}
-      <nav
-        aria-label="Breadcrumb"
-        className="flex items-center gap-2 text-xs sm:text-sm text-muted-foreground"
-      >
-        <Link to="/" className="hover:text-primary transition-colors">
+    <div className="space-y-5">
+      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1.5 text-xs text-muted-foreground">
+        <Link to="/" className="transition-colors hover:text-primary">
           Beranda
         </Link>
-        <ChevronRight className="h-3.5 w-3.5" />
-        <Link
-          to={`/category/${catId}`}
-          className="hover:text-primary transition-colors capitalize"
-        >
+        <ChevronRight className="h-3 w-3" />
+        <Link to={`/category/${catId}`} className="capitalize transition-colors hover:text-primary">
           {catId}
         </Link>
-        <ChevronRight className="h-3.5 w-3.5" />
-        <span className="font-mono font-semibold text-primary">
-          .{cmdName}
-        </span>
+        <ChevronRight className="h-3 w-3" />
+        <span className="font-mono font-semibold text-primary">.{cmdName}</span>
       </nav>
 
-      {/* Main Command Header Card */}
-      <div className="rounded-2xl border border-border/80 bg-card p-6 sm:p-8 shadow-layer-1 space-y-6">
-        <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
-          <div className="space-y-3">
-            {/* Title & Badges */}
-            <div className="flex flex-wrap items-center gap-2.5">
-              <h1 className="font-mono text-3xl sm:text-4xl font-extrabold tracking-tight text-foreground mr-1">
-                .{cmdName}
-              </h1>
-
-              {/* Premium Badge */}
-              {isPrem && (
-                <span className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-bold uppercase bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">
-                  <Sparkles className="h-3 w-3" />
-                  <span>{details.premiumOnly && details.premiumOnly !== 'all' ? `Prem ${details.premiumOnly}` : 'Premium'}</span>
-                </span>
-              )}
-
-              {/* Owner Badge */}
-              {isOwner && (
-                <span className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-mono font-bold uppercase bg-rose-500/10 text-rose-600 dark:text-rose-400 border border-rose-500/20">
-                  <Crown className="h-3 w-3" />
-                  <span>Owner</span>
-                </span>
-              )}
-
-              {/* Sub-owner Badge */}
-              {isSubOwner && (
-                <span className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-mono font-bold uppercase bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20">
-                  <span>Sub-owner</span>
-                </span>
-              )}
-
-              {/* Admin Badge */}
-              {isAdmin && (
-                <span className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-mono font-bold uppercase bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
-                  <Shield className="h-3 w-3" />
-                  <span>Admin</span>
-                </span>
-              )}
-
-              {/* Bot Admin Badge */}
-              {isBot && (
-                <span className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-mono font-bold uppercase bg-primary/10 text-primary border border-primary/20">
-                  <Bot className="h-3 w-3" />
-                  <span>Bot</span>
-                </span>
-              )}
-
-              {/* Limit AI Badge */}
-              {isAi && (
-                <span className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-mono font-bold uppercase bg-violet-500/10 text-violet-600 dark:text-violet-400 border border-violet-500/20">
-                  <Sparkles className="h-3 w-3" />
-                  <span>{cost > 0 ? `${cost} Limit AI` : 'Limit AI'}</span>
-                </span>
-              )}
-
-              {/* Daily Limit Badge */}
-              {!isAi && cost > 0 && (
-                <span className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-mono font-bold uppercase bg-orange-500/10 text-orange-600 dark:text-orange-400 border border-orange-500/20">
-                  <Zap className="h-3 w-3" />
-                  <span>{cost} Limit</span>
-                </span>
-              )}
-
-              {/* Game Limit Badge */}
-              {isGame && cost === 0 && (
-                <span className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-mono font-bold uppercase bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 border border-cyan-500/20">
-                  <Gamepad2 className="h-3 w-3" />
-                  <span>Limit Game</span>
-                </span>
-              )}
-
-              {/* NSFW Badge */}
-              {details.nsfwOnly && (
-                <span className="inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-xs font-bold uppercase bg-rose-500/10 text-rose-600 dark:text-rose-400 border border-rose-500/20">
-                  <AlertTriangle className="h-3 w-3" /> NSFW
-                </span>
-              )}
-
-              {/* Cooldown Badge */}
-              {details.delaySeconds > 0 && (
-                <span className="inline-flex items-center gap-1 rounded-lg px-2 py-1 text-xs font-mono font-medium bg-muted text-muted-foreground border border-border">
-                  <Clock className="h-3 w-3" /> {details.delaySeconds}s jeda
-                </span>
-              )}
-
-              <span className="rounded-lg border border-border/80 bg-surface px-2.5 py-1 font-mono text-xs font-semibold text-muted-foreground uppercase">
-                {catId}
-              </span>
-            </div>
-
-            {/* Description */}
-            <p className="text-sm sm:text-base text-foreground/90 max-w-3xl leading-relaxed pt-1">
-              {details.description?.id || details.description?.en || descText || 'Tidak ada deskripsi rinci untuk perintah ini.'}
-            </p>
-
-            {details.description?.en && details.description?.id && (
-              <p className="text-xs text-muted-foreground max-w-3xl italic">
-                EN: {details.description.en}
-              </p>
-            )}
-
-            {/* Aliases */}
-            {details.aliases && details.aliases.length > 0 && (
-              <div className="flex items-center gap-2 text-xs text-muted-foreground pt-1">
-                <span className="font-semibold">Alias:</span>
-                <div className="flex flex-wrap gap-1.5 font-mono">
-                  {details.aliases.map((a: string) => (
-                    <span key={a} className="rounded bg-muted px-1.5 py-0.5 text-foreground/80">
-                      .{a}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            )}
-          </div>
-
-          {/* Action Buttons */}
-          <div className="flex items-center gap-2 shrink-0">
-            <button
-              type="button"
-              onClick={() => toggleFavorite(cmdName!, catId!)}
-              className={`flex h-10 w-10 items-center justify-center rounded-xl border transition-all ${
-                isFavorite
-                  ? 'border-rose-500/40 bg-rose-500/10 text-rose-500'
-                  : 'border-border bg-surface text-muted-foreground hover:bg-muted hover:text-foreground'
-              }`}
+      <KepalaAtas
+        meta="Perintah"
+        scope={scopeLabel}
+        entity={`/${catId}/${cmdName}`}
+        title={
+          <span className="flex flex-wrap items-center gap-2 font-mono">
+            .{cmdName}
+            <CopyButton
+              text={`.${cmdName}`}
+              size="sm"
+              ariaLabel={`Salin perintah .${cmdName}`}
+              className="h-7 w-7"
+            />
+          </span>
+        }
+        description={
+          typeof details.description === 'string'
+            ? details.description
+            : details.description?.id ||
+              details.description?.en ||
+              'Tidak ada deskripsi rinci untuk perintah ini.'
+        }
+        actions={
+          <>
+            <Tombol
+              variant="outline"
+              size="sm"
+              onClick={() => toggleFavorite(cmdName || '', catId || '')}
+              className={isFavorite ? '!border-primary/50 !text-primary' : ''}
               aria-label={isFavorite ? 'Hapus dari favorit' : 'Tambah ke favorit'}
             >
-              <Heart className={`h-4 w-4 ${isFavorite ? 'fill-current' : ''}`} />
-            </button>
-            <CopyButton text={`.${cmdName}`} label="Salin Perintah" />
+              <Heart className={`h-3.5 w-3.5 ${isFavorite ? 'fill-current' : ''}`} />
+              {isFavorite ? 'Favorit' : 'Favoritkan'}
+            </Tombol>
+            <Link to={`/category/${catId}`} className="ds-btn ds-btn--outline ds-btn--sm">
+              <ArrowLeft className="h-3.5 w-3.5" />
+              Kategori
+            </Link>
+          </>
+        }
+      >
+        <div className="mt-3 flex flex-wrap items-center gap-1.5">
+          {isPrem ? (
+            <LencanaBaris tone="warning">
+              <Sparkles className="h-2.5 w-2.5" />
+              {details.premiumOnly && details.premiumOnly !== true && details.premiumOnly !== 'all'
+                ? `Prem ${details.premiumOnly}`
+                : 'Premium'}
+            </LencanaBaris>
+          ) : null}
+          {isOwner ? (
+            <LencanaBaris tone="danger">
+              <Crown className="h-2.5 w-2.5" />
+              Owner
+            </LencanaBaris>
+          ) : null}
+          {isSubOwner ? <LencanaBaris>Sub-owner</LencanaBaris> : null}
+          {isAdmin ? (
+            <LencanaBaris tone="success">
+              <Shield className="h-2.5 w-2.5" />
+              Admin
+            </LencanaBaris>
+          ) : null}
+          {isBot ? (
+            <LencanaBaris tone="primary">
+              <Bot className="h-2.5 w-2.5" />
+              Bot
+            </LencanaBaris>
+          ) : null}
+          {isAi ? (
+            <LencanaBaris tone="primary">
+              <Sparkles className="h-2.5 w-2.5" />
+              {cost > 0 ? `${cost} Limit AI` : 'Limit AI'}
+            </LencanaBaris>
+          ) : cost > 0 ? (
+            <LencanaBaris tone="warning">
+              <Zap className="h-2.5 w-2.5" />
+              {cost} Limit
+            </LencanaBaris>
+          ) : null}
+          {isGame && cost === 0 ? (
+            <LencanaBaris>
+              <Gamepad2 className="h-2.5 w-2.5" />
+              Limit Game
+            </LencanaBaris>
+          ) : null}
+          {details.nsfwOnly ? (
+            <LencanaBaris tone="danger">
+              <AlertTriangle className="h-2.5 w-2.5" />
+              NSFW
+            </LencanaBaris>
+          ) : null}
+          {details.delaySeconds && details.delaySeconds > 0 ? (
+            <LencanaBaris>
+              <Clock className="h-2.5 w-2.5" />
+              {details.delaySeconds}s jeda
+            </LencanaBaris>
+          ) : null}
+          <LencanaBaris>{catId}</LencanaBaris>
+        </div>
+        {typeof details.description !== 'string' && details.description?.en && details.description?.id ? (
+          <p className="mt-2 max-w-3xl text-xs italic text-muted-foreground">
+            EN: {details.description.en}
+          </p>
+        ) : null}
+      </KepalaAtas>
+
+      {hasRequireMedia ? (
+        <div className="flex items-start gap-2.5 rounded-[var(--ds-radius-card)] border border-warning/30 bg-warning/10 p-3 text-warning">
+          <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
+          <div className="space-y-0.5 text-xs">
+            <p className="font-semibold">Memerlukan Lampiran Media ({requireMediaLabel})</p>
+            <p className="text-warning/90">
+              Kirim <strong>{requireMediaLabel}</strong> dengan caption{' '}
+              <code className="ds-code">{`.${cmdName}`}</code> atau reply pesan media tersebut
+              dengan perintah ini.
+            </p>
           </div>
         </div>
+      ) : null}
 
-        {/* Require Media Warning Banner */}
-        {hasRequireMedia && (
-          <div className="rounded-xl border border-amber-500/30 bg-amber-500/10 p-4 flex items-start gap-3 text-amber-700 dark:text-amber-300">
-            <AlertCircle className="h-5 w-5 shrink-0 mt-0.5" />
-            <div className="space-y-1 text-xs sm:text-sm">
-              <span className="font-semibold block">
-                Memerlukan Lampiran Media ({requireMediaLabel})
-              </span>
-              <p className="text-amber-700/90 dark:text-amber-300/90 leading-relaxed">
-                Kirim <strong>{requireMediaLabel}</strong> dengan caption{' '}
-                <code className="rounded bg-black/10 dark:bg-white/10 px-1.5 py-0.5 font-mono font-bold">
-                  .{cmdName}
-                </code>{' '}
-                atau <em>reply</em> pesan media tersebut dengan perintah ini.
-              </p>
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-3">
+        <div className="space-y-4 lg:col-span-2">
+          <section className="ds-card ds-panel-pad space-y-3">
+            <div className="ds-section-label">
+              <Terminal className="h-3.5 w-3.5 text-primary" />
+              <span>Sintaks Penggunaan</span>
             </div>
-          </div>
-        )}
-      </div>
-
-      {/* 2-Column Details Layout */}
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-        
-        {/* Left Column (Usage, Examples, Video, Simulated Chat) */}
-        <div className="lg:col-span-2 space-y-6">
-          
-          {/* Usage Syntax Card */}
-          <div className="rounded-2xl border border-border/80 bg-card p-6 shadow-layer-1 space-y-4">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-foreground">
-                <Terminal className="h-4 w-4 text-primary" />
-                <span>Sintaks Penggunaan</span>
-              </div>
-              <CopyButton text={details.usage || `.${cmdName}`} size="sm" />
+            <div className="flex items-center gap-2 rounded-[var(--ds-radius-control)] border border-border bg-muted/60 px-3 py-2 font-mono text-xs text-primary sm:text-sm">
+              <code className="min-w-0 flex-1 overflow-x-auto whitespace-nowrap">{usage}</code>
+              <CopyButton
+                text={usage}
+                size="sm"
+                ariaLabel="Salin sintaks penggunaan"
+                className="h-6 w-6 shrink-0"
+              />
             </div>
 
-            <div className="rounded-xl border border-border/80 bg-[#0B0F19] p-3.5 sm:p-4 text-emerald-400 font-mono text-xs sm:text-sm overflow-x-auto shadow-inner">
-              <code>{details.usage || `.${cmdName}`}</code>
-            </div>
-
-            {/* Examples */}
-            {details.examples && details.examples.length > 0 && (
-              <div className="space-y-2.5 pt-2">
-                <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
-                  Contoh Penggunaan:
-                </span>
-                <div className="space-y-2">
-                  {Array.from(new Set(details.examples)).map((ex: any, idx: number) => (
+            {examples.length > 0 ? (
+              <div className="space-y-1.5 pt-1">
+                <p className="text-[11px] font-semibold uppercase tracking-wide text-muted-foreground">
+                  Contoh Penggunaan
+                </p>
+                <div className="space-y-1.5">
+                  {examples.map((ex) => (
                     <div
-                      key={idx}
-                      className="flex items-center justify-between gap-3 rounded-xl border border-border/60 bg-surface px-3.5 py-2.5 text-xs font-mono"
+                      key={ex}
+                      className="flex items-center justify-between gap-2 rounded-[var(--ds-radius-control)] border border-border bg-surface px-2.5 py-1.5 font-mono text-xs"
                     >
-                      <span className="text-foreground/90 truncate">.{ex}</span>
-                      <CopyButton text={`.${ex}`} size="sm" />
+                      <span className="min-w-0 truncate text-foreground/90">.{ex}</span>
+                      <CopyButton
+                        text={`.${ex}`}
+                        size="sm"
+                        ariaLabel={`Salin contoh .${ex}`}
+                        className="h-6 w-6 shrink-0"
+                      />
                     </div>
                   ))}
                 </div>
               </div>
-            )}
-          </div>
+            ) : null}
+          </section>
 
-          {/* Tutorial Video / Image if available */}
-          {details.videoUrl && (
-            <div className="rounded-2xl border border-border/80 bg-card p-6 shadow-layer-1 space-y-4">
-              <div className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-foreground">
-                <Play className="h-4 w-4 text-primary" />
+          {details.videoUrl ? (
+            <section className="ds-card ds-panel-pad space-y-3">
+              <div className="ds-section-label">
+                <Play className="h-3.5 w-3.5 text-primary" />
                 <span>Video Tutorial</span>
               </div>
-              <div className="overflow-hidden rounded-xl border border-border bg-black">
+              <div className="overflow-hidden rounded-[var(--ds-radius-control)] border border-border bg-black">
                 {details.videoUrl.includes('youtube.com') || details.videoUrl.includes('youtu.be') ? (
                   <iframe
                     width="100%"
@@ -369,132 +367,102 @@ export function CommandDetail({ favorites, toggleFavorite, addRecent }: CommandD
                     frameBorder="0"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen
-                    className="w-full aspect-video"
+                    className="aspect-video w-full"
                   />
                 ) : details.videoUrl.match(/\.(jpeg|jpg|gif|png|webp)($|\?)/i) ? (
                   <img
                     src={details.videoUrl}
                     alt="Tutorial Perintah"
-                    className="w-full max-h-[400px] object-cover"
+                    className="max-h-[400px] w-full object-cover"
                   />
                 ) : (
-                  <video
-                    src={details.videoUrl}
-                    controls
-                    className="w-full max-h-[400px]"
-                  />
+                  <video src={details.videoUrl} controls className="max-h-[400px] w-full" />
                 )}
               </div>
-            </div>
-          )}
+            </section>
+          ) : null}
 
-          {/* Interactive Chat Simulator */}
-          <div className="space-y-3">
-            <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground block px-1">
-              Pratinjau Simulasi Obrolan
-            </span>
-            <SimulatedChat cmdName={cmdName!} details={details} />
-          </div>
+          <section className="space-y-2">
+            <KepalaBagian label="Pratinjau" title="Simulasi Obrolan" />
+            <SimulatedChat cmdName={cmdName || ''} details={details} />
+          </section>
         </div>
 
-        {/* Right Column (Specifications & Arguments) */}
-        <div className="space-y-6">
-          
-          {/* Specifications Box */}
-          <div className="rounded-2xl border border-border/80 bg-card p-6 shadow-layer-1 space-y-5">
-            <div className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-foreground">
-              <Info className="h-4 w-4 text-primary" />
+        <div className="space-y-4">
+          <section className="ds-card ds-panel-pad space-y-3">
+            <div className="ds-section-label">
+              <Info className="h-3.5 w-3.5 text-primary" />
               <span>Spesifikasi Eksekusi</span>
             </div>
-
-            <div className="divide-y divide-border/60">
-              {/* Cooldown */}
-              <div className="flex items-center justify-between py-2.5 first:pt-0">
-                <div className="flex items-center gap-2 text-xs text-muted-foreground">
+            <div className="divide-y divide-border/60 text-xs">
+              <div className="flex items-center justify-between gap-3 py-2 first:pt-0">
+                <span className="flex items-center gap-1.5 text-muted-foreground">
                   <Clock className="h-3.5 w-3.5" />
-                  <span>Jeda (Cooldown)</span>
-                </div>
-                <span className="font-mono text-xs font-bold text-foreground">
+                  Jeda (Cooldown)
+                </span>
+                <span className="font-mono font-semibold text-foreground">
                   {details.delaySeconds || 0} detik
                 </span>
               </div>
-
-              {/* Limit Cost & Type */}
-              <div className="flex items-center justify-between py-2.5">
-                <div className="flex items-center gap-2 text-xs text-muted-foreground">
-                  <Zap className="h-3.5 w-3.5 text-amber-500" />
-                  <span>Biaya / Kuota</span>
-                </div>
-                <div className="text-right">
-                  {isAi ? (
-                    <span className="font-mono text-xs font-bold text-violet-500">
-                      {cost > 0 ? `${cost} Limit AI` : 'Kuota AI Harian'}
-                    </span>
-                  ) : isGame ? (
-                    <span className="font-mono text-xs font-bold text-cyan-500">
-                      Limit Game
-                    </span>
-                  ) : cost > 0 ? (
-                    <span className="font-mono text-xs font-bold text-orange-500">
-                      {cost} Limit Harian
-                    </span>
-                  ) : (
-                    <span className="font-mono text-xs font-medium text-emerald-500">
-                      Gratis / Bebas
-                    </span>
-                  )}
-                </div>
+              <div className="flex items-center justify-between gap-3 py-2">
+                <span className="flex items-center gap-1.5 text-muted-foreground">
+                  <Zap className="h-3.5 w-3.5 text-warning" />
+                  Biaya / Kuota
+                </span>
+                {isAi ? (
+                  <LencanaBaris tone="primary">{cost > 0 ? `${cost} Limit AI` : 'Limit AI'}</LencanaBaris>
+                ) : cost > 0 ? (
+                  <LencanaBaris tone="warning">{cost} Limit Harian</LencanaBaris>
+                ) : (
+                  <LencanaBaris tone="success">Gratis / Bebas</LencanaBaris>
+                )}
               </div>
-
-              {/* Minimum Args */}
-              <div className="flex items-center justify-between py-2.5 last:pb-0">
-                <div className="flex items-center gap-2 text-xs text-muted-foreground">
+              <div className="flex items-center justify-between gap-3 py-2">
+                <span className="flex items-center gap-1.5 text-muted-foreground">
                   <Terminal className="h-3.5 w-3.5" />
-                  <span>Argumen Minimal</span>
-                </div>
-                <span className="font-mono text-xs font-bold text-foreground">
+                  Argumen Minimal
+                </span>
+                <span className="font-mono font-semibold text-foreground">
                   {details.minArgs || 0} arg
                 </span>
               </div>
             </div>
-
-            {/* Arguments & Config Builder */}
-            <div className="pt-2 border-t border-border/60">
+            <div className="border-t border-border/60 pt-3">
               <ArgumentsBuilder details={details} />
             </div>
-          </div>
+          </section>
 
-          {/* Related Commands */}
-          {related.length > 0 && (
-            <div className="rounded-2xl border border-border/80 bg-card p-6 shadow-layer-1 space-y-4">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                  Perintah Terkait
-                </span>
-                <Link
-                  to={`/category/${catId}`}
-                  className="text-xs font-semibold text-primary hover:underline"
-                >
-                  Lihat Semua
-                </Link>
-              </div>
-
-              <div className="space-y-2">
-                {related.map((r) => (
+          {related.length > 0 ? (
+            <section className="space-y-2">
+              <KepalaBagian
+                label="Lainnya"
+                title="Perintah Terkait"
+                actions={
                   <Link
-                    key={r.name}
-                    to={`/command/${catId}/${r.name}`}
-                    className="flex items-center justify-between gap-2 rounded-xl border border-border bg-surface px-3.5 py-2.5 text-xs hover:border-primary/50 hover:bg-muted transition-all"
+                    to={`/category/${catId}`}
+                    className="text-xs font-semibold text-primary hover:underline"
                   >
-                    <span className="font-mono font-semibold text-foreground">
+                    Lihat Semua
+                  </Link>
+                }
+              />
+              <WadahDaftar>
+                {related.map((r) => (
+                  <BarisDaftar
+                    key={r.name}
+                    as={Link}
+                    to={`/command/${catId}/${r.name}`}
+                    interactive
+                    trailing={<ChevronRight className="h-3.5 w-3.5 text-muted-foreground" />}
+                  >
+                    <span className="font-mono text-xs font-semibold text-foreground">
                       .{r.name}
                     </span>
-                    <ChevronRight className="h-3.5 w-3.5 text-muted-foreground" />
-                  </Link>
+                  </BarisDaftar>
                 ))}
-              </div>
-            </div>
-          )}
+              </WadahDaftar>
+            </section>
+          ) : null}
         </div>
       </div>
     </div>

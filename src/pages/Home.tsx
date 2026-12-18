@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Search,
@@ -24,64 +24,70 @@ import {
   Briefcase,
   Wrench,
   PlaySquare,
-  BookOpen,
 } from 'lucide-react';
+import {
+  BarisDaftar,
+  KepalaAtas,
+  KepalaBagian,
+  LencanaBaris,
+  WadahDaftar,
+} from '../design-system';
 
 interface CategoryItem {
   id: string;
   name: string;
   description: string;
 }
-
 interface HomeProps {
   favorites: Array<{ name: string; category: string }>;
   recents: Array<{ name: string; category: string }>;
 }
 
 function getCategoryIcon(catId: string) {
+  const cls = 'h-4 w-4 text-primary';
   switch (catId) {
     case 'ai':
-      return <Sparkles className="h-5 w-5 text-primary" />;
+      return <Sparkles className={cls} />;
     case 'animanga':
-      return <Film className="h-5 w-5 text-indigo-400" />;
+      return <Film className={cls} />;
     case 'bot':
-      return <Cpu className="h-5 w-5 text-blue-400" />;
+      return <Cpu className={cls} />;
     case 'developer':
-      return <Terminal className="h-5 w-5 text-emerald-400" />;
+      return <Terminal className={cls} />;
     case 'downloader':
-      return <Download className="h-5 w-5 text-cyan-400" />;
+      return <Download className={cls} />;
     case 'fun':
-      return <Smile className="h-5 w-5 text-amber-400" />;
+      return <Smile className={cls} />;
     case 'game':
-      return <Gamepad2 className="h-5 w-5 text-purple-400" />;
+      return <Gamepad2 className={cls} />;
     case 'general':
-      return <Layers className="h-5 w-5 text-sky-400" />;
+      return <Layers className={cls} />;
     case 'group':
-      return <Users className="h-5 w-5 text-teal-400" />;
+      return <Users className={cls} />;
     case 'media':
-      return <Image className="h-5 w-5 text-rose-400" />;
+      return <Image className={cls} />;
     case 'minigame':
-      return <Dices className="h-5 w-5 text-orange-400" />;
+      return <Dices className={cls} />;
     case 'music':
-      return <Music className="h-5 w-5 text-pink-400" />;
+      return <Music className={cls} />;
     case 'owner':
-      return <Crown className="h-5 w-5 text-amber-500" />;
+      return <Crown className={cls} />;
     case 'profile':
-      return <User className="h-5 w-5 text-violet-400" />;
+      return <User className={cls} />;
     case 'search':
-      return <Search className="h-5 w-5 text-blue-400" />;
+      return <Search className={cls} />;
     case 'store':
-      return <ShoppingBag className="h-5 w-5 text-emerald-500" />;
+      return <ShoppingBag className={cls} />;
     case 'store_admin':
-      return <Store className="h-5 w-5 text-cyan-500" />;
+      return <Store className={cls} />;
     case 'store_owner':
-      return <Briefcase className="h-5 w-5 text-blue-500" />;
+      return <Briefcase className={cls} />;
     case 'tools':
-      return <Wrench className="h-5 w-5 text-amber-400" />;
+      return <Wrench className={cls} />;
     case 'youtube':
-      return <PlaySquare className="h-5 w-5 text-red-500" />;
+      return <PlaySquare className={cls} />;
     default:
-      return <Terminal className="h-5 w-5 text-primary" />;
+      return <Terminal className={cls} />;
   }
 }
 
@@ -100,173 +106,136 @@ export function Home({ favorites, recents }: HomeProps) {
   }, []);
 
   return (
-    <div className="space-y-12 sm:space-y-16">
-      {/* Hero Section */}
-      <section className="text-center max-w-3xl mx-auto space-y-6 pt-4 sm:pt-8">
-        <div className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3.5 py-1 text-xs font-semibold text-primary">
-          <BookOpen className="h-3.5 w-3.5" />
-          <span>Panduan Resmi & Registri Perintah</span>
-        </div>
-
-        <h1 className="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-foreground leading-[1.15]">
-          Dokumentasi Lengkap{' '}
-          <span className="text-primary">
-            Shiroine Bot
-          </span>
-        </h1>
-
-        <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-          Temukan daftar perintah WhatsApp, dokumentasi parameter, hak akses izin, dan panduan penggunaan interaktif.
-        </p>
-
-        {/* Big Search Bar Trigger */}
-        <div className="pt-2 max-w-xl mx-auto">
-          <div
+    <div className="space-y-8 sm:space-y-10">
+      <KepalaAtas
+        size="hero"
+        meta="Panduan Resmi"
+        scope="Registri Perintah"
+        entity="Shiroine Bot"
+        title="Dokumentasi Lengkap Shiroine Bot"
+        description="Temukan daftar perintah WhatsApp, dokumentasi parameter, hak akses izin, dan panduan penggunaan interaktif."
+      >
+        <div className="mt-4 max-w-xl">
+          <button
+            type="button"
             onClick={() => window.dispatchEvent(new CustomEvent('open-search'))}
-            className="flex items-center justify-between gap-3 rounded-2xl border border-border bg-card px-4 sm:px-5 py-3.5 sm:py-4 shadow-layer-1 hover:border-primary/60 hover:shadow-elevation-hover transition-all duration-200 cursor-pointer group"
+            className="ds-card flex w-full items-center justify-between gap-3 px-3.5 py-2.5 text-left transition-colors hover:border-primary/50"
           >
-            <div className="flex items-center gap-3 text-muted-foreground group-hover:text-foreground transition-colors">
-              <Search className="h-5 w-5 text-primary" />
-              <span className="text-sm sm:text-base font-normal">
-                Cari perintah, alias, atau topik...
-              </span>
-            </div>
-            <kbd className="hidden sm:inline-flex items-center rounded-lg border border-border bg-surface px-2.5 py-1 font-mono text-xs font-semibold text-muted-foreground shadow-2xs">
+            <span className="flex min-w-0 items-center gap-2.5 text-muted-foreground">
+              <Search className="h-4 w-4 shrink-0 text-primary" />
+              <span className="truncate text-sm">Cari perintah, alias, atau topik...</span>
+            </span>
+            <kbd className="hidden shrink-0 items-center rounded border border-border bg-muted px-2 py-1 font-mono text-[11px] font-semibold text-muted-foreground sm:inline-flex">
               Ctrl + K
             </kbd>
+          </button>
+          <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px] font-medium text-muted-foreground sm:text-xs">
+            <span className="flex items-center gap-1.5">
+              <span className="h-1.5 w-1.5 rounded-full bg-primary" />
+              Perintah siap pakai
+            </span>
+            <span className="flex items-center gap-1.5">
+              <span className="h-1.5 w-1.5 rounded-full bg-success" />
+              {categories.length || 20}+ kategori
+            </span>
+            <span className="flex items-center gap-1.5">
+              <span className="h-1.5 w-1.5 rounded-full bg-warning" />
+              Simulasi obrolan nyata
+            </span>
           </div>
         </div>
+      </KepalaAtas>
 
-        {/* Quick Highlights */}
-        <div className="flex flex-wrap items-center justify-center gap-6 pt-2 text-xs font-medium text-muted-foreground">
-          <div className="flex items-center gap-2">
-            <span className="h-2 w-2 rounded-full bg-emerald-500" />
-            <span>500+ Perintah Siap Pakai</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <span className="h-2 w-2 rounded-full bg-primary" />
-            <span>20+ Kategori Fitur</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <span className="h-2 w-2 rounded-full bg-amber-500" />
-            <span>Simulasi Obrolan Nyata</span>
-          </div>
-        </div>
-      </section>
-
-      {/* Recents and Favorites Grid */}
       {(favorites.length > 0 || recents.length > 0) && (
-        <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* Favorites */}
+        <section className="grid grid-cols-1 gap-4 md:grid-cols-2">
           {favorites.length > 0 && (
-            <div className="rounded-2xl border border-border/80 bg-card p-5 sm:p-6 space-y-4 shadow-layer-1">
-              <div className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-foreground">
-                <Heart className="h-4 w-4 text-rose-500 fill-rose-500" />
+            <div className="ds-card ds-panel-pad space-y-3">
+              <div className="flex items-center gap-2 text-sm font-semibold text-foreground">
+                <Heart className="h-4 w-4 text-primary" />
                 <span>Perintah Favorit</span>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <WadahDaftar>
                 {favorites.map((f) => (
-                  <Link
+                  <BarisDaftar
                     key={f.name}
+                    as={Link}
                     to={`/command/${f.category}/${f.name}`}
-                    className="flex items-center justify-between gap-2 rounded-xl border border-border bg-surface px-3 py-2 text-xs font-medium hover:border-primary/50 hover:bg-muted transition-all"
+                    interactive
+                    trailing={
+                      <LencanaBaris>{f.category}</LencanaBaris>
+                    }
                   >
-                    <span className="font-mono font-semibold text-foreground truncate">
-                      .{f.name}
-                    </span>
-                    <span className="rounded bg-muted px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground uppercase shrink-0">
-                      {f.category}
-                    </span>
-                  </Link>
+                    <span className="ds-list-title font-mono">.{f.name}</span>
+                  </BarisDaftar>
                 ))}
-              </div>
+              </WadahDaftar>
             </div>
           )}
-
-          {/* Recents */}
           {recents.length > 0 && (
-            <div className="rounded-2xl border border-border/80 bg-card p-5 sm:p-6 space-y-4 shadow-layer-1">
-              <div className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-foreground">
+            <div className="ds-card ds-panel-pad space-y-3">
+              <div className="flex items-center gap-2 text-sm font-semibold text-foreground">
                 <History className="h-4 w-4 text-primary" />
                 <span>Terakhir Dilihat</span>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              <WadahDaftar>
                 {recents.map((r) => (
-                  <Link
+                  <BarisDaftar
                     key={r.name}
+                    as={Link}
                     to={`/command/${r.category}/${r.name}`}
-                    className="flex items-center justify-between gap-2 rounded-xl border border-border bg-surface px-3 py-2 text-xs font-medium hover:border-primary/50 hover:bg-muted transition-all"
+                    interactive
+                    trailing={<LencanaBaris>{r.category}</LencanaBaris>}
                   >
-                    <span className="font-mono font-semibold text-foreground truncate">
-                      .{r.name}
-                    </span>
-                    <span className="rounded bg-muted px-1.5 py-0.5 font-mono text-[10px] text-muted-foreground uppercase shrink-0">
-                      {r.category}
-                    </span>
-                  </Link>
+                    <span className="ds-list-title font-mono">.{r.name}</span>
+                  </BarisDaftar>
                 ))}
-              </div>
+              </WadahDaftar>
             </div>
           )}
         </section>
       )}
 
-      {/* Categories Grid Section */}
-      <section className="space-y-6">
-        <div className="flex items-center justify-between">
-          <div className="space-y-1">
-            <h2 className="font-display text-xl sm:text-2xl font-bold tracking-tight text-foreground">
-              Kategori Perintah
-            </h2>
-            <p className="text-xs sm:text-sm text-muted-foreground">
-              Pilih kategori untuk melihat seluruh perintah beserta spesifikasinya.
-            </p>
-          </div>
-          <span className="rounded-lg border border-border/80 bg-surface px-2.5 py-1 font-mono text-xs font-semibold text-muted-foreground">
-            {categories.length} Kategori
-          </span>
-        </div>
+      <section>
+        <KepalaBagian
+          label="Jelajahi"
+          title="Kategori Perintah"
+          description="Pilih kategori untuk melihat seluruh perintah beserta spesifikasinya."
+          actions={<LencanaBaris tone="primary">{categories.length} Kategori</LencanaBaris>}
+        />
 
         {loading ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {[1, 2, 3, 4, 5, 6].map((n) => (
-              <div
-                key={n}
-                className="h-36 rounded-2xl border border-border/60 bg-card/60 animate-pulse"
-              />
+              <div key={n} className="ds-card h-28 animate-pulse" />
             ))}
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {categories.map((cat) => (
               <Link
                 key={cat.id}
                 to={`/category/${cat.id}`}
-                className="group relative flex flex-col justify-between rounded-2xl border border-border/80 bg-card p-5 hover:border-primary/60 hover:shadow-elevation-hover transition-all duration-200"
+                className="ds-card group flex flex-col justify-between p-3.5 transition-colors hover:border-primary/45 sm:p-4"
               >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-border bg-surface shadow-2xs group-hover:border-primary/40 group-hover:scale-105 transition-all">
+                <div className="space-y-2.5">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-[var(--ds-radius-control)] border border-border bg-muted">
                       {getCategoryIcon(cat.id)}
-                    </div>
-                    <ChevronRight className="h-4 w-4 text-muted-foreground group-hover:text-primary group-hover:translate-x-0.5 transition-all" />
+                    </span>
+                    <ChevronRight className="h-4 w-4 text-muted-foreground transition-transform group-hover:translate-x-0.5 group-hover:text-primary" />
                   </div>
-
-                  <div>
-                    <h3 className="font-display text-base font-bold text-foreground group-hover:text-primary transition-colors capitalize">
+                  <div className="min-w-0">
+                    <h3 className="truncate text-sm font-semibold capitalize text-foreground group-hover:text-primary">
                       {cat.name}
                     </h3>
-                    <p className="mt-1 text-xs sm:text-sm text-muted-foreground leading-relaxed line-clamp-2">
+                    <p className="mt-0.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground">
                       {cat.description}
                     </p>
                   </div>
                 </div>
-
-                <div className="mt-4 pt-3 border-t border-border/60 flex items-center justify-between text-xs text-muted-foreground font-mono">
+                <div className="mt-3 flex items-center justify-between border-t border-border/60 pt-2 font-mono text-[11px] text-muted-foreground">
                   <span>/{cat.id}</span>
-                  <span className="text-primary font-semibold group-hover:underline">
-                    Buka panduan
-                  </span>
+                  <span className="font-semibold text-primary">Buka</span>
                 </div>
               </Link>
             ))}

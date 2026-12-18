@@ -2,6 +2,8 @@ import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Search, Moon, Sun, LayoutDashboard, Terminal, ExternalLink } from 'lucide-react';
 import { SearchModal } from '../search/SearchModal';
+import { KerangkaHalaman, SlotFooter, Tombol } from '../../design-system';
+import { useKeyboardFooterGuard } from '../../hooks/use-keyboard-footer-guard';
 
 export function Layout({ children }: { children: React.ReactNode }) {
   const [theme, setTheme] = useState<'dark' | 'light'>(() => {
@@ -12,6 +14,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
     return 'dark';
   });
   const [isSearchOpen, setIsSearchOpen] = useState(false);
+  useKeyboardFooterGuard();
 
   useEffect(() => {
     const root = document.documentElement;
@@ -24,20 +27,18 @@ export function Layout({ children }: { children: React.ReactNode }) {
     localStorage.setItem('theme', theme);
   }, [theme]);
 
-  const toggleTheme = () => setTheme(prev => prev === 'dark' ? 'light' : 'dark');
+  const toggleTheme = () => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
-        setIsSearchOpen(prev => !prev);
+        setIsSearchOpen((prev) => !prev);
       }
     };
     const handleOpenSearch = () => setIsSearchOpen(true);
-    
     window.addEventListener('keydown', handleKeyDown);
     window.addEventListener('open-search', handleOpenSearch);
-    
     return () => {
       window.removeEventListener('keydown', handleKeyDown);
       window.removeEventListener('open-search', handleOpenSearch);
@@ -45,159 +46,136 @@ export function Layout({ children }: { children: React.ReactNode }) {
   }, []);
 
   return (
-    <div className="min-h-screen flex flex-col bg-background text-foreground selection:bg-primary/20 selection:text-primary">
-      {/* Background ambient light */}
-      <div className="bg-ambient" />
-
-      {/* Header */}
-      <header className="sticky top-0 z-40 w-full border-b border-border/60 bg-background/90 backdrop-blur-md transition-colors duration-200 shadow-2xs">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
-          
-          {/* Logo Brand */}
+    <div className="app-shell text-foreground selection:bg-primary/20 selection:text-primary">
+      <header className="docs-header sticky top-0 z-50 w-full border-b border-border/70">
+        <div className="ds-container flex h-14 items-center justify-between gap-2 sm:gap-3">
           <Link
             to="/"
-            className="flex items-center gap-2.5 sm:gap-3 group focus:outline-none focus-visible:ring-2 focus-visible:ring-ring rounded-lg py-1"
+            className="flex items-center gap-2 rounded-[var(--ds-radius-control)] py-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
-            <div className="flex h-9 w-9 items-center justify-center rounded-lg border border-border/80 bg-surface shadow-2xs text-primary group-hover:border-primary/60 transition-colors">
-              <Terminal className="h-5 w-5" />
-            </div>
-            <div className="flex flex-col">
-              <div className="flex items-center gap-2">
-                <span className="font-display text-lg sm:text-xl font-bold tracking-tight text-foreground group-hover:text-primary transition-colors">
-                  Shiroine
-                </span>
-                <span className="rounded-md border border-primary/30 bg-primary/10 px-1.5 py-0.2 text-[10px] font-mono font-semibold uppercase text-primary">
-                  Docs
-                </span>
-              </div>
-            </div>
+            <span className="flex h-8 w-8 items-center justify-center rounded-[var(--ds-radius-control)] border border-border bg-surface text-primary">
+              <Terminal className="h-4 w-4" />
+            </span>
+            <span className="flex items-center gap-1.5">
+              <span className="font-display text-base font-semibold tracking-tight text-foreground sm:text-lg">
+                Shiroine
+              </span>
+              <span className="rounded border border-primary/30 bg-primary/10 px-1.5 py-px font-mono text-[10px] font-semibold uppercase text-primary">
+                Docs
+              </span>
+            </span>
           </Link>
 
-          {/* Search Trigger Bar */}
           <button
             type="button"
             onClick={() => setIsSearchOpen(true)}
-            className="hidden md:flex items-center justify-between gap-3 px-3.5 py-2 rounded-xl border border-border bg-surface text-xs sm:text-sm text-muted-foreground hover:border-primary/50 hover:bg-muted/60 transition-all duration-150 w-64 lg:w-80 shadow-2xs cursor-pointer"
+            className="hidden h-9 w-64 items-center justify-between gap-3 rounded-[var(--ds-radius-control)] border border-border bg-surface px-3 text-xs text-muted-foreground transition-colors hover:border-primary/45 md:flex lg:w-80"
             aria-label="Cari dokumentasi"
           >
-            <div className="flex items-center gap-2">
-              <Search className="h-4 w-4 text-muted-foreground" />
+            <span className="flex items-center gap-2">
+              <Search className="h-3.5 w-3.5 text-muted-foreground" />
               <span>Cari perintah atau topik...</span>
-            </div>
-            <kbd className="inline-flex items-center gap-0.5 rounded border border-border bg-muted px-1.5 py-0.5 text-[10px] font-mono font-medium text-muted-foreground">
+            </span>
+            <kbd className="inline-flex items-center rounded border border-border bg-muted px-1.5 py-0.5 font-mono text-[10px] font-medium text-muted-foreground">
               Ctrl K
             </kbd>
           </button>
 
-          {/* Right Action Controls */}
-          <div className="flex items-center gap-2 sm:gap-3">
-            {/* Mobile Search Button */}
-            <button
-              type="button"
+          <div className="flex items-center gap-1.5 sm:gap-2">
+            <Tombol
+              variant="outline"
+              size="icon"
               onClick={() => setIsSearchOpen(true)}
-              className="md:hidden flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-surface text-muted-foreground hover:bg-muted hover:text-foreground transition-colors"
+              className="md:hidden"
               aria-label="Cari"
             >
               <Search className="h-4 w-4" />
-            </button>
-
-            {/* Link to main Dashboard */}
+            </Tombol>
             <a
               href="https://www.shiroine.com/dashboard"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 h-9 text-xs sm:text-sm font-semibold rounded-lg border border-border bg-surface hover:bg-muted text-foreground transition-colors shadow-2xs"
+              className="ds-btn ds-btn--outline"
             >
-              <LayoutDashboard className="h-4 w-4 text-primary shrink-0" />
+              <LayoutDashboard className="h-3.5 w-3.5 shrink-0 text-primary" />
               <span className="hidden sm:inline">Dashboard</span>
-              <ExternalLink className="h-3 w-3 text-muted-foreground shrink-0" />
+              <ExternalLink className="h-3 w-3 shrink-0 text-muted-foreground" />
             </a>
-
-            {/* Theme Switcher */}
-            <button
-              type="button"
+            <Tombol
+              variant="outline"
+              size="icon"
               onClick={toggleTheme}
-              className="flex h-9 w-9 items-center justify-center rounded-lg border border-border bg-surface text-muted-foreground hover:text-foreground hover:bg-muted transition-colors cursor-pointer"
               aria-label="Ganti tema tampilan"
+              title={theme === 'dark' ? 'Mode terang' : 'Mode gelap'}
             >
-              {theme === 'dark' ? (
-                <Sun className="h-4 w-4" />
-              ) : (
-                <Moon className="h-4 w-4" />
-              )}
-            </button>
+              {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+            </Tombol>
           </div>
         </div>
       </header>
 
-      {/* Main Body */}
-      <main className="flex-1 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-        {children}
-      </main>
+      <div className="app-shell-content">
+        <KerangkaHalaman maxWidth="wide">{children}</KerangkaHalaman>
 
-      {/* Footer */}
-      <footer className="border-t border-border/60 bg-surface/50 transition-colors duration-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-6">
-            
-            {/* Left side brand info */}
-            <div className="flex flex-col items-center md:items-start text-center md:text-left gap-1">
-              <div className="flex items-center gap-2">
-                <span className="font-display font-bold text-foreground">Shiroine Bot</span>
-                <span className="text-xs text-muted-foreground">• Dokumentasi & Registri Perintah</span>
+        <SlotFooter>
+          <div className="ds-container py-6 sm:py-8">
+            <div className="flex flex-col items-center justify-between gap-4 md:flex-row">
+              <div className="flex flex-col items-center gap-1 text-center md:items-start md:text-left">
+                <div className="flex items-center gap-2">
+                  <span className="font-display text-sm font-semibold text-foreground">
+                    Shiroine Bot
+                  </span>
+                  <span className="text-xs text-muted-foreground">
+                    · Dokumentasi & Registri Perintah
+                  </span>
+                </div>
+                <p className="text-xs text-muted-foreground">
+                  Sistem dokumentasi otomasi dan panduan integrasi resmi untuk ekosistem Shiroine.
+                </p>
               </div>
-              <p className="text-xs text-muted-foreground">
-                Sistem dokumentasi otomasi dan panduan integrasi resmi untuk ekosistem Shiroine.
-              </p>
+              <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs font-medium text-muted-foreground">
+                <a
+                  href="https://www.shiroine.com/"
+                  className="transition-colors hover:text-primary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Beranda
+                </a>
+                <a
+                  href="https://www.shiroine.com/dashboard/tickets"
+                  className="transition-colors hover:text-primary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Pusat Bantuan
+                </a>
+                <a
+                  href="https://www.shiroine.com/terms-of-service"
+                  className="transition-colors hover:text-primary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Ketentuan Layanan
+                </a>
+                <a
+                  href="https://www.shiroine.com/privacy-policy"
+                  className="transition-colors hover:text-primary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Kebijakan Privasi
+                </a>
+              </div>
             </div>
-
-            {/* Right side navigation links */}
-            <div className="flex flex-wrap items-center justify-center gap-4 text-xs font-medium text-muted-foreground">
-              <a
-                href="https://www.shiroine.com/"
-                className="hover:text-primary transition-colors"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Beranda
-              </a>
-              <span>•</span>
-              <a
-                href="https://www.shiroine.com/dashboard/tickets"
-                className="hover:text-primary transition-colors"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Pusat Bantuan
-              </a>
-              <span>•</span>
-              <a
-                href="https://www.shiroine.com/terms-of-service"
-                className="hover:text-primary transition-colors"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Ketentuan Layanan
-              </a>
-              <span>•</span>
-              <a
-                href="https://www.shiroine.com/privacy-policy"
-                className="hover:text-primary transition-colors"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Kebijakan Privasi
-              </a>
+            <div className="mt-4 border-t border-border/60 pt-4 text-center text-[11px] text-muted-foreground">
+              © 2026 Shiroine. Seluruh hak cipta dilindungi undang-undang.
             </div>
           </div>
+        </SlotFooter>
+      </div>
 
-          <div className="mt-6 pt-6 border-t border-border/40 text-center text-xs text-muted-foreground">
-            © 2026 Shiroine. Seluruh hak cipta dilindungi undang-undang.
-          </div>
-        </div>
-      </footer>
-
-      {isSearchOpen && <SearchModal onClose={() => setIsSearchOpen(false)} />}
+      {isSearchOpen ? <SearchModal onClose={() => setIsSearchOpen(false)} /> : null}
     </div>
   );
 }
