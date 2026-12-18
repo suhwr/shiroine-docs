@@ -8,7 +8,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "airkiss"
@@ -22,7 +21,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "angry"
@@ -36,7 +34,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "angrystare"
@@ -50,7 +47,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "baka"
@@ -64,7 +60,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "bite"
@@ -78,7 +73,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "bleh"
@@ -92,7 +86,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "blush"
@@ -106,7 +99,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "bored"
@@ -120,7 +112,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "brofist"
@@ -134,7 +125,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
       "minArgs": 0,
       "tags": [
         "cek",
@@ -149,7 +139,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "celebrate"
@@ -163,7 +152,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "cheers"
@@ -177,7 +165,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "clap"
@@ -191,7 +178,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "confused"
@@ -205,7 +191,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "cool"
@@ -219,7 +204,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "cry"
@@ -233,7 +217,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "cuddle"
@@ -247,7 +230,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
       "minArgs": 0,
       "tags": [
         "dadu",
@@ -262,7 +244,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "dance"
@@ -276,7 +257,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
       "minArgs": 0,
       "tags": [
         "debate",
@@ -291,7 +271,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "drool"
@@ -305,7 +284,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "evillaugh"
@@ -319,7 +297,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "facepalm"
@@ -333,7 +310,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "fact",
@@ -348,7 +324,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "feed"
@@ -362,7 +337,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "handhold"
@@ -376,7 +350,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "happy"
@@ -390,7 +363,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "headbang"
@@ -404,7 +376,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "highfive"
@@ -418,7 +389,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "hug"
@@ -432,7 +402,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "kick"
@@ -446,7 +415,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "kill"
@@ -460,7 +428,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "kiss"
@@ -474,7 +441,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
       "minArgs": 0,
       "tags": [
         "koin",
@@ -489,7 +455,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "laugh"
@@ -503,7 +468,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "lick"
@@ -517,7 +481,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "mad"
@@ -531,7 +494,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "meme"
@@ -545,7 +507,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
       "minArgs": 0,
       "tags": [
         "mostlikely",
@@ -560,7 +521,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "nervous"
@@ -574,7 +534,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "no"
@@ -588,7 +547,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "nod"
@@ -602,7 +560,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "nom"
@@ -616,7 +573,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "nuzzle"
@@ -630,7 +586,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "nyah"
@@ -644,7 +599,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "pat"
@@ -658,7 +612,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "peck"
@@ -672,7 +625,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "peek"
@@ -686,7 +638,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "pinch"
@@ -700,7 +651,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "poke"
@@ -714,7 +664,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "pout"
@@ -728,7 +677,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "punch"
@@ -742,7 +690,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "reaction"
@@ -756,7 +703,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
       "minArgs": 0,
       "tags": [
         "roast"
@@ -770,7 +716,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "roll"
@@ -784,7 +729,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "run"
@@ -798,7 +742,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "sad"
@@ -812,7 +755,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "scared"
@@ -826,7 +768,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
       "minArgs": 0,
       "tags": [
         "ship"
@@ -840,7 +781,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "shoot"
@@ -854,7 +794,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "shout"
@@ -868,7 +807,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "shrug"
@@ -882,7 +820,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "shy"
@@ -896,7 +833,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "sigh"
@@ -910,7 +846,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "sip"
@@ -924,7 +859,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "slap"
@@ -938,7 +872,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "sleep"
@@ -952,7 +885,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "slowclap"
@@ -966,7 +898,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "smack"
@@ -980,7 +911,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "smile"
@@ -994,7 +924,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "smug"
@@ -1008,7 +937,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "stare"
@@ -1022,7 +950,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
       "minArgs": 0,
       "tags": [
         "suit",
@@ -1037,7 +964,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "surprised"
@@ -1051,7 +977,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "sweat"
@@ -1065,7 +990,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "think"
@@ -1079,7 +1003,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "thumbsup"
@@ -1093,7 +1016,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "tickle"
@@ -1107,7 +1029,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "tired"
@@ -1121,7 +1042,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
       "minArgs": 0,
       "tags": [
         "truthordare",
@@ -1138,7 +1058,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "wave"
@@ -1152,7 +1071,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "wink"
@@ -1166,7 +1084,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "woah"
@@ -1180,7 +1097,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
       "minArgs": 0,
       "tags": [
         "wouldyourather",
@@ -1195,7 +1111,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "yawn"
@@ -1209,7 +1124,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "yay"
@@ -1223,7 +1137,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "yeet"
@@ -1237,7 +1150,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "yes"

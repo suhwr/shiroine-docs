@@ -1,0 +1,76 @@
+{
+  "name": "Duel",
+  "commands": [
+    "duel",
+    "timduel",
+    "teamduel"
+  ],
+  "aliases": [],
+  "display": [
+    "Duel"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "duel",
+    "timduel",
+    "teamduel"
+  ],
+  "description": {
+    "id": "Tantang pemain duel arena 1v1 atau tim 2v2/3v3 ber-ELO dan taruhan",
+    "en": "Challenge players to ranked ELO 1v1 or 2v2/3v3 team arena duels"
+  },
+  "usage": "Duel",
+  "examples": [
+    "duel Quin#1234 100",
+    "duel @user 100",
+    "duel terima 4",
+    "timduel Kawan#1234 lawan A#1111 B#2222 100",
+    "duel accept 4",
+    "teamduel Ally#1234 vs A#1111 B#2222 100"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 696
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

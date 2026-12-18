@@ -1,0 +1,61 @@
+{
+  "name": "Tarot",
+  "commands": [
+    "tarot"
+  ],
+  "aliases": [],
+  "display": [
+    "Tarot"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "tarot"
+  ],
+  "description": {
+    "id": "Kartu tarot (major arcana) dengan foto atau PP kamu",
+    "en": "Tarot card (major arcana) with your photo or profile picture"
+  },
+  "usage": "Tarot",
+  "examples": [
+    "tarot",
+    "tarot @user",
+    "tarot Nayla | 17"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 49
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

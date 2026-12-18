@@ -1,0 +1,72 @@
+{
+  "name": "Berotot",
+  "commands": [
+    "berotot",
+    "gendut",
+    "kurus",
+    "gigachad"
+  ],
+  "aliases": [],
+  "display": [
+    "Berotot"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "berotot",
+    "gendut",
+    "kurus",
+    "gigachad"
+  ],
+  "description": {
+    "id": "Ubah postur tubuh foto/karakter menjadi kekar (--gymbro/--gigachad), --gendut, atau --kurus menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+    "en": "Transform body build to muscular (--gymbro/--gigachad), chubby (--gendut), or slim (--kurus) using AI (Premium Only, 2–3 AI Limits)."
+  },
+  "usage": "Berotot",
+  "examples": [
+    "berotot (kirim/reply gambar)",
+    "gigachad (kirim/reply gambar)",
+    "gendut (kirim/reply gambar)",
+    "kurus (kirim/reply gambar)",
+    "berotot (send/reply image)",
+    "gigachad (send/reply image)",
+    "gendut (send/reply image)",
+    "kurus (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "all",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

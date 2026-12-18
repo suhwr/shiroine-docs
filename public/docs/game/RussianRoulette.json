@@ -40,7 +40,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": true,
   "sendsToPrivate": false,
@@ -62,7 +61,7 @@
   },
   "source": {
     "file": "internal/plugins/game",
-    "line": 2221
+    "line": 2451
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

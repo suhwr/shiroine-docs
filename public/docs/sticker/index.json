@@ -1,68 +1,6 @@
 {
   "commands": [
     {
-      "name": "Brat",
-      "description": "Create BRAT style text stickers (green/black background, static or animated video, blur or HD)",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "brat",
-        "bratvid",
-        "bratvideo",
-        "brathd",
-        "brathdvid",
-        "brathdvideo",
-        "bratvidhd",
-        "ibrat",
-        "ibratvid",
-        "ibratvideo",
-        "ibrathd",
-        "ibrathdvid",
-        "ibrathdvideo",
-        "ibratvidhd",
-        "jbrat",
-        "jbratvid",
-        "jbratvideo",
-        "jbrathd",
-        "jbrathdvid",
-        "jbrathdvideo",
-        "jbratvidhd",
-        "tbrat",
-        "tbratvid",
-        "tbratvideo",
-        "tbrathd",
-        "tbrathdvid",
-        "tbrathdvideo",
-        "tbratvidhd",
-        "brat2",
-        "brat2vid",
-        "brat2video",
-        "brat2hd",
-        "brat2hdvid",
-        "brat2hdvideo",
-        "brat2vidhd",
-        "brat3",
-        "brat3vid",
-        "brat3video",
-        "brat3hd",
-        "brat3hdvid",
-        "brat3hdvideo",
-        "brat3vidhd",
-        "brat4",
-        "brat4vid",
-        "brat4video",
-        "brat4hd",
-        "brat4hdvid",
-        "brat4hdvideo",
-        "brat4vidhd"
-      ]
-    },
-    {
       "name": "DownloadStickerPack",
       "description": "Download a WhatsApp sticker pack message as a ZIP file",
       "permissions": {},
@@ -70,25 +8,9 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "downloadstickerpack"
-      ]
-    },
-    {
-      "name": "Emojimix",
-      "description": "Mix two emojis into one (Emoji Kitchen)",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 1,
-      "limitType": "daily",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "emojimix",
-        "mixemoji"
       ]
     },
     {
@@ -99,7 +21,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "fstik",
@@ -117,7 +38,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "getexif"
@@ -131,47 +51,11 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "linesticker",
         "linestick",
         "line"
-      ]
-    },
-    {
-      "name": "QC",
-      "description": "Create chat quotes from text/images",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "qc",
-        "sqc",
-        "isqc",
-        "jsqc",
-        "tsqc"
-      ]
-    },
-    {
-      "name": "SMeme",
-      "description": "Create meme sticker with top and bottom text from sent or replied image",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "smeme",
-        "ismeme",
-        "jsmeme",
-        "tsmeme"
       ]
     },
     {
@@ -182,7 +66,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "sigstick",
@@ -192,19 +75,26 @@
     },
     {
       "name": "Sticker",
-      "description": "Create a sticker from an image, video, sticker, or ZIP file sent or replied to. Supports shape modes (--circle, --round), crop modes (--crop, --full, --smart), framerate (-fps=1-60, -fps auto), direct 1:1 forced ratio (--direct), and custom metadata (--null, --avatar, --ai, --premium).",
+      "description": "Create WhatsApp stickers from an image, video, sticker, or ZIP archive (automatically adds audio when replying to or attaching audio/VN). Supports synced video audio up to 15s (`--audio` / `.sa`, up to 30s with `--dur`/`--longvideo`), audio default 15s, capped at 30s max (WhatsApp limit), video default 15s, up to 30s max with `--longvideo` (`--long` enables both), audio stripping (`--mute`), trimming (`--cut=0:05-0:20`, `--start=`, `--dur=`, `--end=`; supports `1m30s`, `2:00`, `45`), frame rate (`--fps=1-60`, `--fps=auto`), shape & crop (`--circle`, `--round`, `--full`, `--crop`, `--smart`, `--direct`), static background removal (`--nobg` / `.snobg`, or `--bria`/`--birefnet` for Premium), and custom metadata (`Pack|Author`, `--null`, `--avatar`, `--ai`, `--premium`).",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "sticker",
         "stiker",
         "swm",
-        "s"
+        "wm",
+        "s",
+        "stickeraudio",
+        "saudio",
+        "sa",
+        "snobg",
+        "stikernobg",
+        "stickernobg",
+        "srmbg"
       ]
     },
     {
@@ -215,7 +105,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "stickerly",
@@ -232,7 +121,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "stickersgg",
@@ -248,7 +136,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "telegramsticker",
@@ -264,7 +151,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "telegramstickerv2",
@@ -279,7 +165,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "togif"
@@ -293,7 +178,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "toimage",
@@ -308,7 +192,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "tovideo",

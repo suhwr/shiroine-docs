@@ -1,0 +1,68 @@
+{
+  "name": "Studio",
+  "commands": [
+    "studio",
+    "linkedin",
+    "fotostudio"
+  ],
+  "aliases": [],
+  "display": [
+    "Studio"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "studio",
+    "linkedin",
+    "fotostudio"
+  ],
+  "description": {
+    "en": "Upgrade a casual selfie into a professional LinkedIn-grade studio portrait using AI (Premium Only, 2–3 AI Limits).",
+    "id": "Upgrade foto selfie biasa menjadi foto portrait studio profesional ala LinkedIn menggunakan AI (Khusus Premium, 2–3 Limit AI)."
+  },
+  "usage": "Studio",
+  "examples": [
+    "studio (kirim/reply gambar)",
+    "studio --casual (kirim/reply gambar)",
+    "linkedin --dramatic (kirim/reply gambar)",
+    "studio (send/reply image)",
+    "studio --casual (send/reply image)",
+    "linkedin --dramatic (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "all",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

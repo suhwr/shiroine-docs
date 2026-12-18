@@ -1,0 +1,71 @@
+{
+  "name": "RemoveBG",
+  "commands": [
+    "removebg",
+    "rmbg",
+    "rbg"
+  ],
+  "aliases": [],
+  "display": [
+    "RemoveBG"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "removebg",
+    "rmbg",
+    "rbg"
+  ],
+  "description": {
+    "id": "Hapus background foto/stiker menggunakan AI (model: pixelcut, removebg, rembg, local, bria, birefnet)",
+    "en": "Remove photo/sticker background using AI (models: pixelcut, removebg, rembg, local, bria, birefnet)"
+  },
+  "usage": "RemoveBG",
+  "examples": [
+    "removebg (kirim/reply gambar)",
+    "removebg list",
+    "removebg pixelcut (kirim/reply gambar)",
+    "removebg bria (kirim/reply gambar)",
+    "removebg birefnet (kirim/reply gambar)",
+    "removebg (send/reply image)",
+    "removebg pixelcut (send/reply image)",
+    "removebg bria (send/reply image)",
+    "removebg birefnet (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 1,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 196
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

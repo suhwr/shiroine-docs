@@ -1,28 +1,26 @@
 {
   "commands": [
     {
-      "name": "ASCII85",
+      "name": "Ascii85",
       "description": "Encode/decode text using ascii85",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ascii85"
       ]
     },
     {
-      "name": "ATBASH",
+      "name": "Atbash",
       "description": "Encode/decode text using atbash",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "atbash"
@@ -36,7 +34,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "b32"
@@ -50,80 +47,9 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "b64"
-      ]
-    },
-    {
-      "name": "BASE32",
-      "description": "Encode/decode text using base32",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "base32"
-      ]
-    },
-    {
-      "name": "BASE64",
-      "description": "Encode/decode text using base64",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "base64"
-      ]
-    },
-    {
-      "name": "BASE85",
-      "description": "Encode/decode text using base85",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "base85"
-      ]
-    },
-    {
-      "name": "BIN",
-      "description": "Encode/decode text using bin",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "bin"
-      ]
-    },
-    {
-      "name": "BINARY",
-      "description": "Encode/decode text using binary",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "binary"
       ]
     },
     {
@@ -134,10 +60,48 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "barcode"
+      ]
+    },
+    {
+      "name": "Base32",
+      "description": "Encode/decode text using base32",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "base32"
+      ]
+    },
+    {
+      "name": "Base64",
+      "description": "Encode/decode text using base64",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "base64"
+      ]
+    },
+    {
+      "name": "Base85",
+      "description": "Encode/decode text using base85",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "base85"
       ]
     },
     {
@@ -148,24 +112,35 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "bestframe"
       ]
     },
     {
-      "name": "Blur",
-      "description": "Apply blur effect to an image (gaussian, box, motion, pixelate).",
+      "name": "Bin",
+      "description": "Encode/decode text using bin",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
-        "blur"
+        "bin"
+      ]
+    },
+    {
+      "name": "Binary",
+      "description": "Encode/decode text using binary",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "binary"
       ]
     },
     {
@@ -176,12 +151,34 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "calculator",
         "calc",
         "kalkulator"
+      ]
+    },
+    {
+      "name": "CekWA",
+      "description": "Check a WhatsApp account, linked device count, each device detail, and Shiroine bot session matches.",
+      "permissions": {
+        "owner": true,
+        "subowner": true,
+        "moderator": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "cekwa",
+        "cekakun",
+        "cekperangkat",
+        "perangkat",
+        "ceklinked",
+        "linkeddevices",
+        "deviceinfo"
       ]
     },
     {
@@ -194,7 +191,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "chschedule",
@@ -205,37 +201,6 @@
       ]
     },
     {
-      "name": "CoAscii",
-      "description": "Convert an image to ASCII art text document (.txt).",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "coascii",
-        "ascii",
-        "toascii",
-        "asciiart"
-      ]
-    },
-    {
-      "name": "Color",
-      "description": "Adjust image colors using flags or presets. Use 'color list' to see presets.",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "color"
-      ]
-    },
-    {
       "name": "Compress",
       "description": "Smart image compression with progressive scan, optimal quality & maximum size savings",
       "permissions": {},
@@ -243,24 +208,9 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "compress"
-      ]
-    },
-    {
-      "name": "Crop",
-      "description": "Crop image: ratio (4:3), center, free, or x/y coordinates",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "crop"
       ]
     },
     {
@@ -271,7 +221,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "cuaca",
@@ -286,7 +235,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "decode"
@@ -300,7 +248,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "encode"
@@ -314,26 +261,11 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "fakethumbnail",
         "fakethumb",
         "spoofmedia"
-      ]
-    },
-    {
-      "name": "Flip",
-      "description": "Flip image/video horizontally (h) or vertically (v)",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "flip"
       ]
     },
     {
@@ -344,7 +276,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "gempa",
@@ -359,7 +290,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "generatelrc",
@@ -375,7 +305,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "getidch"
@@ -389,7 +318,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "getmedia"
@@ -403,24 +331,9 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "getmsgid"
-      ]
-    },
-    {
-      "name": "HEX",
-      "description": "Encode/decode text using hex",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "hex"
       ]
     },
     {
@@ -431,10 +344,22 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "html"
+      ]
+    },
+    {
+      "name": "Hex",
+      "description": "Encode/decode text using hex",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "hex"
       ]
     },
     {
@@ -445,24 +370,9 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "humming"
-      ]
-    },
-    {
-      "name": "IQC",
-      "description": "Create iPhone WhatsApp Chat screenshot (self-hosted)\nOptional args: --time=HH:MM --battery=0-100 --carrier=NAME\nEmbed image: send/reply image + text",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "iqc"
       ]
     },
     {
@@ -473,26 +383,9 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "jwt"
-      ]
-    },
-    {
-      "name": "JadiBurik",
-      "description": "Drastically lower the quality of media (image, audio, video).",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "jadiburik",
-        "burik",
-        "lowquality"
       ]
     },
     {
@@ -503,7 +396,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "lang",
@@ -518,7 +410,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "lens",
@@ -533,7 +424,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "lorem"
@@ -547,39 +437,36 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "lower"
       ]
     },
     {
-      "name": "MORSE",
+      "name": "MediaQuality",
+      "description": "Expert forensic quality analysis for images, videos, audio, stickers, & documents (Spek spectrogram, EBU R128, BPP, blockiness, EXIF) — Free",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "mediaquality",
+        "mq"
+      ]
+    },
+    {
+      "name": "Morse",
       "description": "Encode/decode text using morse",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "morse"
-      ]
-    },
-    {
-      "name": "MediaQuality",
-      "description": "Analyze specifications and quality of an image, video, or audio",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "mediaquality",
-        "mq"
       ]
     },
     {
@@ -590,35 +477,32 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ocr"
       ]
     },
     {
-      "name": "OCT",
+      "name": "Oct",
       "description": "Encode/decode text using oct",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "oct"
       ]
     },
     {
-      "name": "OCTAL",
+      "name": "Octal",
       "description": "Encode/decode text using octal",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "octal"
@@ -632,7 +516,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "msg",
@@ -647,28 +530,12 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "fotolive",
         "photolive",
         "motionphoto",
         "livephoto"
-      ]
-    },
-    {
-      "name": "Pixelate",
-      "description": "Convert image to pixel art. Number represents pixel block size (2-100), larger means more blocky.",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "pixelate",
-        "pixel"
       ]
     },
     {
@@ -679,24 +546,9 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "qr"
-      ]
-    },
-    {
-      "name": "ROT13",
-      "description": "Encode/decode text using rot13",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "rot13"
       ]
     },
     {
@@ -707,7 +559,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "readmore",
@@ -722,7 +573,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "readqris"
@@ -736,41 +586,10 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "rvo",
         "readviewonce"
-      ]
-    },
-    {
-      "name": "RemoveBG",
-      "description": "Remove photo/sticker background using AI (models: pixelcut, removebg, rembg, local)",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 1,
-      "limitType": "daily",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "removebg",
-        "rmbg",
-        "rbg"
-      ]
-    },
-    {
-      "name": "Resize",
-      "description": "Resize image. Use absolute pixel value (e.g. 512 or 512x512) or percentage (e.g. 50%)",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "resize"
       ]
     },
     {
@@ -781,7 +600,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "reverse"
@@ -795,7 +613,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "romanize",
@@ -804,17 +621,16 @@
       ]
     },
     {
-      "name": "Rotate",
-      "description": "Rotate an image or video by any angle (e.g. 45, -30, 270)",
+      "name": "Rot13",
+      "description": "Encode/decode text using rot13",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
-        "rotate"
+        "rot13"
       ]
     },
     {
@@ -825,7 +641,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ssweb",
@@ -835,13 +650,12 @@
     },
     {
       "name": "Separate",
-      "description": "Separate vocals, instruments, drums, or bass from audio/song (👑 Premium).",
+      "description": "Separate vocals, instruments, drums, or bass from audio/song (Premium).",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "separate",
@@ -859,24 +673,9 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "setqris"
-      ]
-    },
-    {
-      "name": "Smooth",
-      "description": "Smooth video with 120fps frame interpolation (Premium, max. 1:30 min)",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "smooth"
       ]
     },
     {
@@ -887,27 +686,9 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "stabilize"
-      ]
-    },
-    {
-      "name": "Stitch",
-      "description": "Stitch 2 up to 15 images or photo albums horizontally or vertically",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "stitch",
-        "collage",
-        "gabung",
-        "gabungfoto"
       ]
     },
     {
@@ -918,7 +699,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "tts",
@@ -933,7 +713,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "tts-ai",
@@ -949,7 +728,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "testimage",
@@ -964,7 +742,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "todocmsg",
@@ -979,7 +756,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "tomp3",
@@ -995,7 +771,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "topdf",
@@ -1011,7 +786,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "toptv",
@@ -1028,7 +802,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "transcribe",
@@ -1045,7 +818,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "translate",
@@ -1061,7 +833,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "trim"
@@ -1075,7 +846,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "url"
@@ -1089,7 +859,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "upload",
@@ -1104,27 +873,9 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "upper"
-      ]
-    },
-    {
-      "name": "Upscaler",
-      "description": "Enhance image quality using AI",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 1,
-      "limitType": "daily",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "upscaler",
-        "upscale",
-        "remini",
-        "hd"
       ]
     },
     {
@@ -1135,7 +886,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "whatmusic",
@@ -1144,13 +894,15 @@
     },
     {
       "name": "WhatsAppStatus",
-      "description": "Fetch or view WhatsApp status updates collected by the bot",
-      "permissions": {},
+      "description": "Fetch, search, filter, and inspect WhatsApp status updates (bot owner only)",
+      "permissions": {
+        "bot": true,
+        "hasbot": true
+      },
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "getsw",

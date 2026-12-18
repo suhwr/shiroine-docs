@@ -1,0 +1,74 @@
+{
+  "name": "Gather",
+  "commands": [
+    "kumpul",
+    "gather"
+  ],
+  "aliases": [],
+  "display": [
+    "Gather"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "kumpul",
+    "gather"
+  ],
+  "description": {
+    "id": "Kumpulkan bahan sesuai profesi pengumpul utamamu (atau sebutkan profesi langsung)",
+    "en": "Gather materials for your main gathering profession (or specify one)"
+  },
+  "usage": "Gather",
+  "examples": [
+    "kumpul",
+    "kumpul 3",
+    "kumpul fishing 2",
+    "gather",
+    "gather 3",
+    "gather fishing 2"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 160
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

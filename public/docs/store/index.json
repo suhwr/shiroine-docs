@@ -8,7 +8,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "buy",
@@ -24,7 +23,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "catalog",
@@ -42,7 +40,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "listvoucher",
@@ -59,7 +56,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "pay",
@@ -75,7 +71,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "stock",
@@ -90,7 +85,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "struk",

@@ -21,8 +21,8 @@
     "blacklist"
   ],
   "description": {
-    "en": "Ban a user from all bots you own",
-    "id": "Ban user dari semua bot yang kamu miliki"
+    "id": "Ban user dari semua bot yang kamu miliki",
+    "en": "Ban a user from all bots you own"
   },
   "usage": "BanUser",
   "examples": [
@@ -53,7 +53,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -75,7 +74,7 @@
   },
   "source": {
     "file": "internal/plugins/developer",
-    "line": 128
+    "line": 131
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

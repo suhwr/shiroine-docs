@@ -1,0 +1,72 @@
+{
+  "name": "Stamina",
+  "commands": [
+    "stamina",
+    "energy",
+    "energi"
+  ],
+  "aliases": [],
+  "display": [
+    "Stamina"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "stamina",
+    "energy",
+    "energi"
+  ],
+  "description": {
+    "en": "Check your RPG stamina/energy, regen rate, full time, and action costs",
+    "id": "Cek sisa stamina/energy RPG, laju regenerasi, waktu penuh, dan biaya tiap aksi"
+  },
+  "usage": "Stamina",
+  "examples": [
+    "stamina",
+    "energy"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 99
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

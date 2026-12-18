@@ -1,0 +1,501 @@
+{
+  "commands": [
+    {
+      "name": "ATTP",
+      "description": "Animated text sticker (attp colour blink, attp2 rainbow, attp3 wave)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "attp",
+        "attp2",
+        "attp3"
+      ]
+    },
+    {
+      "name": "Brat",
+      "description": "Create BRAT style text stickers (green/black background, static or animated video, blur or HD)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "brat",
+        "bratvid",
+        "bratvideo",
+        "brathd",
+        "brathdvid",
+        "brathdvideo",
+        "bratvidhd",
+        "ibrat",
+        "ibratvid",
+        "ibratvideo",
+        "ibrathd",
+        "ibrathdvid",
+        "ibrathdvideo",
+        "ibratvidhd",
+        "jbrat",
+        "jbratvid",
+        "jbratvideo",
+        "jbrathd",
+        "jbrathdvid",
+        "jbrathdvideo",
+        "jbratvidhd",
+        "tbrat",
+        "tbratvid",
+        "tbratvideo",
+        "tbrathd",
+        "tbrathdvid",
+        "tbrathdvideo",
+        "tbratvidhd",
+        "brat2",
+        "brat2vid",
+        "brat2video",
+        "brat2hd",
+        "brat2hdvid",
+        "brat2hdvideo",
+        "brat2vidhd",
+        "brat3",
+        "brat3vid",
+        "brat3video",
+        "brat3hd",
+        "brat3hdvid",
+        "brat3hdvideo",
+        "brat3vidhd",
+        "brat4",
+        "brat4vid",
+        "brat4video",
+        "brat4hd",
+        "brat4hdvid",
+        "brat4hdvideo",
+        "brat4vidhd"
+      ]
+    },
+    {
+      "name": "BreakingNews",
+      "description": "TV Breaking News broadcast, Cable Alert, Vintage Newspaper & Tabloid cover from photo/avatar",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "breaking",
+        "breakingnews",
+        "fakenews",
+        "koran",
+        "newspaper"
+      ]
+    },
+    {
+      "name": "Cover3D",
+      "description": "3D depth magazine cover, movie poster, manga volume & iOS lockscreen wallpaper",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "cover",
+        "cover3d",
+        "magazine",
+        "majalah",
+        "poster",
+        "depthcover"
+      ]
+    },
+    {
+      "name": "Emojimix",
+      "description": "Mix two emojis into one (Emoji Kitchen)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "emojimix",
+        "mixemoji"
+      ]
+    },
+    {
+      "name": "FakeCall",
+      "description": "Create realistic multi-device fake WhatsApp call screenshots (Samsung One UI, iPhone Dynamic Island/Notch, Google Pixel, Xiaomi HyperOS). Supports photo/profile avatar, Calling/Ringing/Incoming states, and flexible timers (02:34 / 02.34 / 01:05:22).",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "fakecall",
+        "fc",
+        "fcall",
+        "fakecallwa"
+      ]
+    },
+    {
+      "name": "FakeChat",
+      "description": "Fake chat screenshot in WhatsApp (fakewa), IG DM (fakeig) or TikTok (fakett) style",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "fakechat",
+        "fakewa",
+        "fakeig",
+        "fakett",
+        "fakeigdm",
+        "faketiktok"
+      ]
+    },
+    {
+      "name": "FakeNotif",
+      "description": "Phone lock screen with fake chat notifications and custom wallpaper",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "fakenotif",
+        "fakenotifwa",
+        "notifwa"
+      ]
+    },
+    {
+      "name": "IDCard",
+      "description": "Physical studio lanyard PVC ID card (Corporate, Backstage VIP Pass, Student ID, Secret Agent & Cyber ID)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "idcard",
+        "vippass",
+        "agentid",
+        "badgecard"
+      ]
+    },
+    {
+      "name": "IGNote",
+      "description": "Create an Instagram Note image (thought bubble + optional music)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "ignote",
+        "fakenote",
+        "notesig"
+      ]
+    },
+    {
+      "name": "IGPost",
+      "description": "Instagram feed post screenshot from 1–4 photos (carousel, #tag caption, dark mode)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "igpost",
+        "fakepost",
+        "igfeed"
+      ]
+    },
+    {
+      "name": "IGStory",
+      "description": "IG story screenshot from 1 photo, or a layout from 2–4 photos (album)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "igstory",
+        "fakestory",
+        "albumstory"
+      ]
+    },
+    {
+      "name": "IQC",
+      "description": "Create iPhone WhatsApp Chat screenshot (self-hosted)\nOptional args: --light --dark --time=HH:MM --battery=0-100 --carrier=NAME --color=HEX\nEmbed image: send/reply image + text",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "iqc"
+      ]
+    },
+    {
+      "name": "LyricCard",
+      "description": "Aesthetic lyric share card (Spotify, Apple Music Mesh, Vinyl Sleeve & Retro Cassette) with YTMusic cover",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "lyriccard",
+        "lirikcard",
+        "vinyl",
+        "cassette",
+        "songquote"
+      ]
+    },
+    {
+      "name": "Music3D",
+      "description": "Photo collage with 1–4 3D song cards (cover & info from YouTube Music)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "music3d"
+      ]
+    },
+    {
+      "name": "Photobooth",
+      "description": "Korean 4-Cut photo strip, 35mm Kodak film roll, 2×2 photobooth grid & photo ticket (1–4 photos / mentions)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "photobooth",
+        "photostrip",
+        "strip",
+        "4cut",
+        "filmstrip"
+      ]
+    },
+    {
+      "name": "Polaroid",
+      "description": "Photos as hanging polaroids (1–4 photos, handwritten captions)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "polaroid",
+        "photodump"
+      ]
+    },
+    {
+      "name": "ProfileCard",
+      "description": "Profile card image: level, XP, balance, stats and badges",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "profilecard",
+        "pcard",
+        "mecard"
+      ]
+    },
+    {
+      "name": "QC",
+      "description": "Create WhatsApp chat quote stickers from text/images (supports --light, --dark, --color=HEX, and *bold* _italic_ ~strike~ `code`)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "qc",
+        "sqc",
+        "isqc",
+        "jsqc",
+        "tsqc"
+      ]
+    },
+    {
+      "name": "Receiptify",
+      "description": "Thermal music receipt (Receiptify-style) or custom fun receipt (item=price)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "receiptify",
+        "struklagu",
+        "strukfun",
+        "receiptcard",
+        "notalagu"
+      ]
+    },
+    {
+      "name": "SMeme",
+      "description": "Create meme sticker with top and bottom text from sent or replied image",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "smeme",
+        "ismeme",
+        "jsmeme",
+        "tsmeme"
+      ]
+    },
+    {
+      "name": "ShipCard",
+      "description": "Ship card image: two photos, heart meter and percentage",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "shipcard",
+        "scard"
+      ]
+    },
+    {
+      "name": "TCGCard",
+      "description": "3D pop-out holographic Gacha/TCG collectible card (UR/SSR/SR/R, 6 elements & custom skills)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "tcg",
+        "tcgcard",
+        "gachacard",
+        "holocard"
+      ]
+    },
+    {
+      "name": "TTP",
+      "description": "Text sticker (ttp2 = rainbow, --color=#hex for other colours)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "ttp",
+        "ttp2"
+      ]
+    },
+    {
+      "name": "Tarot",
+      "description": "Tarot card (major arcana) with your photo or profile picture",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "tarot"
+      ]
+    },
+    {
+      "name": "WMP",
+      "description": "Windows Media Player lyrics (up to 4 lines, --light, --theme=, --viz=)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "wmp",
+        "mediaplayer"
+      ]
+    },
+    {
+      "name": "WQ",
+      "description": "Windows Media Player quote meme (multiple 3D poses, XP themes, or photo)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "wq",
+        "wq2",
+        "windowsquote",
+        "qwindows"
+      ]
+    },
+    {
+      "name": "Wanted",
+      "description": "Old-west wanted poster from a photo or profile picture",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "wanted"
+      ]
+    },
+    {
+      "name": "XPost",
+      "description": "X/Twitter & SnapX studio generator from live tweet URLs or custom text (card, glass, thread, poll, community note & multi-slide carousel)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "xpost",
+        "tweet",
+        "faketweet",
+        "twpost",
+        "snapx",
+        "xsnap",
+        "xcard",
+        "snaptweet",
+        "tweetcard",
+        "xcarousel",
+        "xthread"
+      ]
+    }
+  ]
+}

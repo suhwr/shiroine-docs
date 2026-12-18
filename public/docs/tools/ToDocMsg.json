@@ -17,8 +17,8 @@
     "todoc"
   ],
   "description": {
-    "en": "Convert media (image/video/audio) into a document message",
-    "id": "Ubah media (gambar/video/audio) menjadi pesan dokumen"
+    "id": "Ubah media (gambar/video/audio) menjadi pesan dokumen",
+    "en": "Convert media (image/video/audio) into a document message"
   },
   "usage": "ToDocMsg",
   "examples": [
@@ -35,7 +35,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -57,7 +56,7 @@
   },
   "source": {
     "file": "internal/plugins/tools",
-    "line": 81
+    "line": 82
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

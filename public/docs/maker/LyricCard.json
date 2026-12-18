@@ -1,0 +1,71 @@
+{
+  "name": "LyricCard",
+  "commands": [
+    "lyriccard",
+    "lirikcard",
+    "vinyl",
+    "cassette",
+    "songquote"
+  ],
+  "aliases": [],
+  "display": [
+    "LyricCard"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "lyriccard",
+    "lirikcard",
+    "vinyl",
+    "cassette",
+    "songquote"
+  ],
+  "description": {
+    "id": "Kartu lirik estetik (Spotify, Apple Music Mesh, Piringan Vinyl & Kaset Retro) dengan cover YTMusic",
+    "en": "Aesthetic lyric share card (Spotify, Apple Music Mesh, Vinyl Sleeve & Retro Cassette) with YTMusic cover"
+  },
+  "usage": "LyricCard",
+  "examples": [
+    "lyriccard hindia evaluasi | Bilas saja semua luka / Yang tersisa di dada",
+    "vinyl yoasobi idol | Muteki no egao de arasu media",
+    "cassette tulus monokrom | Lembaran foto hitam putih --color=amber",
+    "lyriccard night changes | Does it ever drive you crazy / Just how fast the night changes --apple",
+    "vinyl blinding lights | I said ooh I'm blinded by the lights"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 118
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

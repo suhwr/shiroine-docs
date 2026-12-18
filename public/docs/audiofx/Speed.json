@@ -1,0 +1,62 @@
+{
+  "name": "Speed",
+  "commands": [
+    "speed"
+  ],
+  "aliases": [],
+  "display": [
+    "Speed"
+  ],
+  "category": "audiofx",
+  "categories": [
+    "audiofx"
+  ],
+  "tags": [
+    "speed"
+  ],
+  "description": {
+    "id": "Percepat atau perlambat video/audio/VN dengan pitch mengikuti kecepatan (0.25x-4x, maks 2 menit).",
+    "en": "Speed up or slow down video/audio/VN with pitch following the speed (0.25x-4x, max 2 minutes)."
+  },
+  "usage": "Speed",
+  "examples": [
+    "speed 0.5",
+    "speed 1.5",
+    "speed 2",
+    "speed 2 (reply video/audio/VN)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/audiofx",
+    "line": 216
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

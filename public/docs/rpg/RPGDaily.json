@@ -1,0 +1,75 @@
+{
+  "name": "RPGDaily",
+  "commands": [
+    "harian",
+    "rpgdaily",
+    "dailyrpg",
+    "klaimrpg"
+  ],
+  "aliases": [],
+  "display": [
+    "RPGDaily"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "harian",
+    "rpgdaily",
+    "dailyrpg",
+    "klaimrpg"
+  ],
+  "description": {
+    "id": "Klaim hadiah harian RPG dan lihat progres quest hari ini",
+    "en": "Claim your daily RPG reward and check today's quests"
+  },
+  "usage": "RPGDaily",
+  "examples": [
+    "harian",
+    "rpgdaily",
+    "dailyrpg"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "group_community": true,
+    "private": true,
+    "group": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 257
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

@@ -25,17 +25,19 @@
     "buatgambar"
   ],
   "description": {
-    "id": "Hasilkan gambar AI via Flare 2.5, Grok, Nano Banana (Premium User: 3-5 Limit AI, Premium Grup: 5-8 Limit AI).",
-    "en": "Generate AI images via Flare 2.5, Grok, Nano Banana (User Premium: 3-5 AI Limits, Group Premium: 5-8 AI Limits)."
+    "id": "Hasilkan atau edit gambar AI via GPT Image (Sunburst/Flare), Nano Banana (Gemini), dan Grok. Default: Sunburst 2.5 Ext di 1K, Nano Banana 2.1 di 2K/4K, Nano Banana 3 di 8K.",
+    "en": "Generate or edit AI images via GPT Image (Sunburst/Flare), Nano Banana (Gemini), and Grok. Default: Sunburst 2.5 Ext at 1K, Nano Banana 2.1 at 2K/4K, Nano Banana 3 at 8K."
   },
   "usage": "Imagine",
   "examples": [
-    "imagine seekor kucing lucu",
-    "imagine --grok mobil sport",
-    "imagine --banana pemandangan",
-    "imagine a cute cat in space",
-    "imagine --grok sports car",
-    "imagine --banana landscape"
+    "imagine seekor rubah merah di salju saat fajar",
+    "imagine --flare26 poster minimalis --ratio=3:4",
+    "imagine pemandangan gunung berkabut --4k --ratio=16:9",
+    "imagine --banana3 kota futuristik --2k --ratio=16:9",
+    "imagine a red fox in fresh snow at dawn",
+    "imagine --flare26 minimal coffee poster --ratio=3:4",
+    "imagine misty mountain landscape --4k --ratio=16:9",
+    "imagine --banana3 futuristic skyline --8k --ratio=16:9"
   ],
   "minArgs": 0,
   "args": {},
@@ -47,7 +49,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -69,7 +70,7 @@
   },
   "source": {
     "file": "internal/plugins/ai",
-    "line": 261
+    "line": 358
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

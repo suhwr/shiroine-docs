@@ -1,0 +1,65 @@
+{
+  "name": "IGPost",
+  "commands": [
+    "igpost",
+    "fakepost",
+    "igfeed"
+  ],
+  "aliases": [],
+  "display": [
+    "IGPost"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "igpost",
+    "fakepost",
+    "igfeed"
+  ],
+  "description": {
+    "id": "Screenshot postingan feed Instagram dari 1–4 foto (carousel, caption #tag, mode gelap)",
+    "en": "Instagram feed post screenshot from 1–4 photos (carousel, #tag caption, dark mode)"
+  },
+  "usage": "IGPost",
+  "examples": [
+    "igpost menikmati senja #vibes",
+    "igpost nayla.cantika | weekend dump ✨ --dark --verified",
+    "igpost chasing sunsets #vibes"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 93
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

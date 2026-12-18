@@ -1,0 +1,77 @@
+{
+  "name": "Party",
+  "commands": [
+    "party",
+    "dungeon",
+    "rpgparty"
+  ],
+  "aliases": [],
+  "display": [
+    "Party"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "party",
+    "dungeon",
+    "rpgparty"
+  ],
+  "description": {
+    "id": "Buat, gabung, mulai, dan pantau papan dungeon party bersama",
+    "en": "Create, join, start, and view party dungeon boards"
+  },
+  "usage": "Party",
+  "examples": [
+    "party",
+    "party buat 1 live",
+    "party gabung 3",
+    "party mulai",
+    "party create 1 live",
+    "party join 3",
+    "party start"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 551
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

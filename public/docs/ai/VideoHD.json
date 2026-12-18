@@ -25,16 +25,14 @@
     "hdvideo"
   ],
   "description": {
-    "id": "Tingkatkan resolusi & kejernihan video dengan AI RunPod (Real-CUGAN Anime & FlashVSR: 720P, 1080P & 60FPS)",
-    "en": "Enhance video resolution and clarity with RunPod AI (Real-CUGAN Anime & FlashVSR: 720P, 1080P & 60FPS)"
+    "id": "Tingkatkan resolusi & kejernihan video dengan AI RunPod Real-CUGAN Anime (720P, 1080P & 60FPS)",
+    "en": "Enhance video resolution and clarity with RunPod AI Real-CUGAN Anime (720P, 1080P & 60FPS)"
   },
   "usage": "VideoHD",
   "examples": [
     "hdvid (reply video)",
     "hdvid --720p (reply video)",
     "hdvid --60fps (reply video)",
-    "hdvid --flashvsr (reply video)",
-    "hdvid --flashvsr --60fps (reply video)",
     "hdvid --dur=5 (reply video)"
   ],
   "minArgs": 0,
@@ -47,7 +45,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -69,7 +66,7 @@
   },
   "source": {
     "file": "internal/plugins/ai",
-    "line": 510
+    "line": 519
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

@@ -1,0 +1,79 @@
+{
+  "name": "Herbalism",
+  "commands": [
+    "herbal",
+    "herbalism",
+    "herbs",
+    "meramu",
+    "ramuan"
+  ],
+  "aliases": [],
+  "display": [
+    "Herbalism"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "herbal",
+    "herbalism",
+    "herbs",
+    "meramu",
+    "ramuan"
+  ],
+  "description": {
+    "id": "Memetik tanaman herbal RPG langsung (profesi utama 100%, luar profesi 30% Tier 1)",
+    "en": "Gather RPG herbs directly (100% main profession yield, 30% Tier 1 off-profession)"
+  },
+  "usage": "Herbalism",
+  "examples": [
+    "herbal",
+    "herbal 3",
+    "herbalism 5",
+    "herbalism",
+    "herbs 3"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 208
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

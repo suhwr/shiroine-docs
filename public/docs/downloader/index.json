@@ -1,6 +1,38 @@
 {
   "commands": [
     {
+      "name": "AlightMotion",
+      "description": "Download Alight Motion project package and all its assets",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "alightmotion",
+        "amdl",
+        "almdl",
+        "am"
+      ]
+    },
+    {
+      "name": "Bilibili",
+      "description": "Download videos from Bilibili (supports bilibili.com, bilibili.tv, and b23.tv links)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "bilibili",
+        "bili",
+        "bilidl",
+        "bilibilidl"
+      ]
+    },
+    {
       "name": "CapCut",
       "description": "Download template video from CapCut",
       "permissions": {},
@@ -8,7 +40,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "capcut",
@@ -24,7 +55,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "dl",
@@ -39,7 +69,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "facebook",
@@ -55,7 +84,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "gdrive",
@@ -71,7 +99,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "gist",
@@ -86,7 +113,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "gofile",
@@ -101,7 +127,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "instagram",
@@ -117,7 +142,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "mediafire",
@@ -132,7 +156,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "mcpedl",
@@ -150,7 +173,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "pastebin",
@@ -166,7 +188,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "pinterestdownloader",
@@ -183,7 +204,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "pixeldrain",
@@ -199,11 +219,40 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "pixiv",
         "pxdl"
+      ]
+    },
+    {
+      "name": "Reddit",
+      "description": "Download photo/video/gallery from Reddit",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "reddit",
+        "redditdl",
+        "rdl"
+      ]
+    },
+    {
+      "name": "SoundCloud",
+      "description": "Download audio tracks from SoundCloud (supports soundcloud.com, on.soundcloud.com, and snd.sc links)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "soundcloud",
+        "scdl",
+        "soundclouddl"
       ]
     },
     {
@@ -214,7 +263,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "threads",
@@ -230,13 +278,27 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "tiktok",
         "ttdl",
         "tt",
         "douyin"
+      ]
+    },
+    {
+      "name": "Tumblr",
+      "description": "Download photo/video from Tumblr",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "tumblr",
+        "tumblrdl",
+        "tbdl"
       ]
     },
     {
@@ -247,7 +309,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "twitter",
@@ -264,7 +325,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "xiaohongshu",

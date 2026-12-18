@@ -1,0 +1,68 @@
+{
+  "name": "Botak",
+  "commands": [
+    "botak",
+    "gundul",
+    "plontos"
+  ],
+  "aliases": [],
+  "display": [
+    "Botak"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "botak",
+    "gundul",
+    "plontos"
+  ],
+  "description": {
+    "id": "Ubah rambut karakter/orang di foto menjadi botak plontos mengkilap menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+    "en": "Make the person or character completely bald with a shiny head using AI (Premium Only, 2–3 AI Limits)."
+  },
+  "usage": "Botak",
+  "examples": [
+    "botak (kirim/reply gambar)",
+    "botak --licin (kirim/reply gambar)",
+    "gundul --tuyul (kirim/reply gambar)",
+    "botak (send/reply image)",
+    "botak --licin (send/reply image)",
+    "gundul --tuyul (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "all",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

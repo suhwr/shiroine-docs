@@ -17,8 +17,8 @@
     "hban"
   ],
   "description": {
-    "en": "Ban user globally (permanent)",
-    "id": "Ban user secara global (permanen)"
+    "id": "Ban user secara global (permanen)",
+    "en": "Ban user globally (permanent)"
   },
   "usage": "HardBan",
   "examples": [
@@ -42,15 +42,14 @@
     "newsletter": true
   },
   "permissions": {
-    "owner": true,
     "moderator": true,
-    "subowner": true
+    "subowner": true,
+    "owner": true
   },
   "premiumOnly": "",
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -72,7 +71,7 @@
   },
   "source": {
     "file": "internal/plugins/developer",
-    "line": 172
+    "line": 301
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

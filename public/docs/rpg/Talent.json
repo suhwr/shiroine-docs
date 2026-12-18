@@ -1,0 +1,78 @@
+{
+  "name": "Talent",
+  "commands": [
+    "bakat",
+    "talent",
+    "talents",
+    "pasif"
+  ],
+  "aliases": [],
+  "display": [
+    "Talent"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "bakat",
+    "talent",
+    "talents",
+    "pasif"
+  ],
+  "description": {
+    "id": "Lihat dan pilih skill pasif/bakat karakter di Lv 15, 30, dan 45",
+    "en": "View and choose passive character talents at Lv 15, 30, and 45"
+  },
+  "usage": "Talent",
+  "examples": [
+    "bakat",
+    "bakat pilih 15 a",
+    "bakat reset",
+    "talent",
+    "talent pick 15 a",
+    "talent reset"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 804
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

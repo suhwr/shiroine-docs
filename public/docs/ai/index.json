@@ -8,7 +8,6 @@
       "limitCost": 1,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ai"
@@ -22,7 +21,6 @@
       "limitCost": 0,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "aichara"
@@ -36,7 +34,6 @@
       "limitCost": 0,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "aimemory",
@@ -52,7 +49,6 @@
       "limitCost": 1,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "claude",
@@ -63,13 +59,12 @@
     },
     {
       "name": "ComfyUI",
-      "description": "Generate modern DiT anime images via ComfyUI (Nova Anime, Anima Base, Silvermoon. Supports presets, img2img, & turbo).",
+      "description": "Generate & edit images via ComfyUI (Hires Fix, artist presets, automatic editing on image reply).",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "cui",
@@ -84,7 +79,6 @@
       "limitCost": 2,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "deepseek"
@@ -98,7 +92,6 @@
       "limitCost": 1,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "gpt"
@@ -112,7 +105,6 @@
       "limitCost": 1,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "gemini"
@@ -120,13 +112,12 @@
     },
     {
       "name": "Imagine",
-      "description": "Generate AI images via Flare 2.5, Grok, Nano Banana (User Premium: 3-5 AI Limits, Group Premium: 5-8 AI Limits).",
+      "description": "Generate or edit AI images via GPT Image (Sunburst/Flare), Nano Banana (Gemini), and Grok. Default: Sunburst 2.5 Ext at 1K, Nano Banana 2.1 at 2K/4K, Nano Banana 3 at 8K.",
       "permissions": {},
       "premiumOnly": "all",
       "limitCost": 0,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "imagine",
@@ -138,23 +129,6 @@
       ]
     },
     {
-      "name": "JadiAnime",
-      "description": "Convert photo to Japanese Anime, Studio Ghibli, etc. using AI (Free: 4 AI limits, Group Prem: 3, User Prem: 2)",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "ai",
-      "nsfwOnly": false,
-      "delaySeconds": 0,
-      "minArgs": 0,
-      "tags": [
-        "jadianime",
-        "toanime",
-        "toghibli",
-        "jadighibli"
-      ]
-    },
-    {
       "name": "JobStatus",
       "description": "Check the status of an ongoing AI video job",
       "permissions": {},
@@ -162,7 +136,6 @@
       "limitCost": 0,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "jobstatus",
@@ -179,7 +152,6 @@
       "limitCost": 0,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "llm"
@@ -193,7 +165,6 @@
       "limitCost": 0,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "llmstats",
@@ -210,7 +181,6 @@
       "limitCost": 0,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "resetai",
@@ -223,13 +193,12 @@
     },
     {
       "name": "Txt2Vid",
-      "description": "Generate AI videos (Google Veo, MiniMax, Wan, SeaDance, Grok)",
+      "description": "Generate AI videos (MiniMax H3, Google Veo 3.1, Grok, Wan 3.0, SeaDance, Gemini Omni)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "txt2vid",
@@ -248,13 +217,12 @@
     },
     {
       "name": "VideoHD",
-      "description": "Enhance video resolution and clarity with RunPod AI (Real-CUGAN Anime & FlashVSR: 720P, 1080P & 60FPS)",
+      "description": "Enhance video resolution and clarity with RunPod AI Real-CUGAN Anime (720P, 1080P & 60FPS)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "ai",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "videohd",

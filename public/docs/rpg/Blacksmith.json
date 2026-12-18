@@ -1,0 +1,73 @@
+{
+  "name": "Blacksmith",
+  "commands": [
+    "pandai",
+    "smiths",
+    "blacksmith"
+  ],
+  "aliases": [],
+  "display": [
+    "Blacksmith"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "pandai",
+    "smiths",
+    "blacksmith"
+  ],
+  "description": {
+    "id": "Lihat daftar pandai besi pemain yang tersedia di kotamu",
+    "en": "List player blacksmiths available in your current city"
+  },
+  "usage": "Blacksmith",
+  "examples": [
+    "pandai",
+    "blacksmith",
+    "smiths"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "group": true,
+    "group_community": true,
+    "private": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 404
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

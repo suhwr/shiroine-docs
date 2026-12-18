@@ -1,0 +1,66 @@
+{
+  "name": "Hitamkan",
+  "commands": [
+    "hitamkan",
+    "hytamkan"
+  ],
+  "aliases": [],
+  "display": [
+    "Hitamkan"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "hitamkan",
+    "hytamkan"
+  ],
+  "description": {
+    "en": "Darken a character/person's skin tone to deep dark or pitch-black using AI (Premium Only, 2–3 AI Limits).",
+    "id": "Edit warna kulit foto/karakter menjadi gelap atau hitam legam menggunakan AI (Khusus Premium, 2–3 Limit AI)."
+  },
+  "usage": "Hitamkan",
+  "examples": [
+    "hitamkan (kirim/reply gambar)",
+    "hytamkan --coklat (kirim/reply gambar)",
+    "hitamkan --legam (kirim/reply gambar)",
+    "hitamkan (send/reply image)",
+    "hytamkan --coklat (send/reply image)",
+    "hitamkan --legam (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "all",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 165
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

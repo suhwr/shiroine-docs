@@ -1,0 +1,70 @@
+{
+  "name": "QC",
+  "commands": [
+    "qc",
+    "sqc",
+    "isqc",
+    "jsqc",
+    "tsqc"
+  ],
+  "aliases": [],
+  "display": [
+    "QC"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "qc",
+    "sqc",
+    "isqc",
+    "jsqc",
+    "tsqc"
+  ],
+  "description": {
+    "id": "Buat stiker quote chat WhatsApp dari teks/gambar (mendukung --light, --dark, --color=HEX, dan format *tebal* _miring_ ~coret~ `kode`)",
+    "en": "Create WhatsApp chat quote stickers from text/images (supports --light, --dark, --color=HEX, and *bold* _italic_ ~strike~ `code`)"
+  },
+  "usage": "QC",
+  "examples": [
+    "qc halo dunia",
+    "qc halo *semua* --light",
+    "qc hello world",
+    "qc hello *everyone* --light"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 201
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

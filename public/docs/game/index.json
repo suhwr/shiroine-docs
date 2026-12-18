@@ -8,7 +8,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
       "minArgs": 0,
       "tags": [
         "asahotak"
@@ -22,7 +21,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "badges",
@@ -37,7 +35,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
       "minArgs": 0,
       "tags": [
         "caklontong"
@@ -51,7 +48,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "catur",
@@ -66,7 +62,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "gamelimit"
@@ -80,7 +75,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "gamestats",
@@ -97,7 +91,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "globalleaderboard",
@@ -113,7 +106,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "groupachievements",
@@ -128,7 +120,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "groupcarry"
@@ -142,7 +133,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "groupcompare"
@@ -156,7 +146,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "groupcontrib",
@@ -171,7 +160,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "groupmvp"
@@ -185,7 +173,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "groupstats"
@@ -199,7 +186,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "leaderboard",
@@ -215,7 +201,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
       "minArgs": 0,
       "tags": [
         "math"
@@ -229,7 +214,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "profilegame",
@@ -244,7 +228,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "rival"
@@ -258,7 +241,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "russianroulette",
@@ -276,7 +258,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
       "minArgs": 0,
       "tags": [
         "sambungkata",
@@ -292,7 +273,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
       "minArgs": 0,
       "tags": [
         "siapakahaku"
@@ -306,7 +286,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
       "minArgs": 0,
       "tags": [
         "susunkata"
@@ -320,7 +299,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
       "minArgs": 0,
       "tags": [
         "tebakbendera"
@@ -334,7 +312,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
       "minArgs": 0,
       "tags": [
         "tebakbom"
@@ -348,7 +325,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
       "minArgs": 0,
       "tags": [
         "tebakgambar"
@@ -362,7 +338,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
       "minArgs": 0,
       "tags": [
         "tebakibukota"
@@ -376,7 +351,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
       "minArgs": 0,
       "tags": [
         "tebakkata"
@@ -390,7 +364,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
       "minArgs": 0,
       "tags": [
         "tebaklirik"
@@ -404,7 +377,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
       "minArgs": 0,
       "tags": [
         "tictactoe",
@@ -419,7 +391,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ulartangga",
@@ -435,7 +406,6 @@
       "limitCost": 0,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 3,
       "minArgs": 0,
       "tags": [
         "wordle",

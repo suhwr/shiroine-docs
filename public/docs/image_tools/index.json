@@ -1,0 +1,477 @@
+{
+  "commands": [
+    {
+      "name": "Berotot",
+      "description": "Transform body build to muscular (--gymbro/--gigachad), chubby (--gendut), or slim (--kurus) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "berotot",
+        "gendut",
+        "kurus",
+        "gigachad"
+      ]
+    },
+    {
+      "name": "Blur",
+      "description": "Apply blur effect to an image (gaussian, box, motion, pixelate).",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "blur"
+      ]
+    },
+    {
+      "name": "Botak",
+      "description": "Make the person or character completely bald with a shiny head using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "botak",
+        "gundul",
+        "plontos"
+      ]
+    },
+    {
+      "name": "CoAscii",
+      "description": "Convert an image to ASCII art text document (.txt).",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "coascii",
+        "ascii",
+        "toascii",
+        "asciiart"
+      ]
+    },
+    {
+      "name": "Color",
+      "description": "Adjust image colors using flags or presets. Use 'color list' to see presets.",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "color"
+      ]
+    },
+    {
+      "name": "Cosplay",
+      "description": "Dress the subject in a cosplay theme (--maid, --samurai, --cyberpunk, --kimono, or any custom theme) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "cosplay"
+      ]
+    },
+    {
+      "name": "Crop",
+      "description": "Crop image: ratio (4:3), center, free, or x/y coordinates",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "crop"
+      ]
+    },
+    {
+      "name": "Figure",
+      "description": "Turn a photo/character into a collectible PVC figure, boxed action figure (--box), or --nendoroid using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "figure",
+        "actionfigure",
+        "jadifigure",
+        "nendoroid"
+      ]
+    },
+    {
+      "name": "Flip",
+      "description": "Flip image/video horizontally (h) or vertically (v)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "flip"
+      ]
+    },
+    {
+      "name": "GameStyle",
+      "description": "Transform a photo into iconic game/cartoon styles (--ps2, --gta, --minecraft, --lego, --pixar) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "ps2",
+        "gta",
+        "tominecraft",
+        "lego",
+        "pixar",
+        "gamestyle"
+      ]
+    },
+    {
+      "name": "GantiBG",
+      "description": "Replace the photo background according to your prompt with natural lighting integration using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "gantibg",
+        "gantibackground",
+        "changebg"
+      ]
+    },
+    {
+      "name": "GantiBaju",
+      "description": "Replace the subject's outfit according to your text prompt while preserving face and background using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "gantibaju",
+        "outfit",
+        "tukarbaju"
+      ]
+    },
+    {
+      "name": "Hitamkan",
+      "description": "Darken a character/person's skin tone to deep dark or pitch-black using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "hitamkan",
+        "hytamkan"
+      ]
+    },
+    {
+      "name": "JadiAnime",
+      "description": "Convert photo to Japanese Anime, Studio Ghibli, etc. using AI (Free: 4 AI limits, Group Prem: 3, User Prem: 2)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "jadianime",
+        "toanime",
+        "toghibli",
+        "jadighibli"
+      ]
+    },
+    {
+      "name": "JadiBurik",
+      "description": "Drastically lower the quality of media (image, audio, video).",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "jadiburik",
+        "burik",
+        "lowquality"
+      ]
+    },
+    {
+      "name": "JadiHantu",
+      "description": "Transform a photo into horror themes (--pocong, --kuntilanak, --zombie, --vampir) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "jadihantu",
+        "hantu",
+        "pocong",
+        "kuntilanak"
+      ]
+    },
+    {
+      "name": "Kondangan",
+      "description": "Transform the outfit into Indonesian batik, santri attire, or wedding attire (--batik, --santri, --jawa, --modern) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "kondangan",
+        "nikah",
+        "pengantin"
+      ]
+    },
+    {
+      "name": "Mugshot",
+      "description": "Turn a photo into a realistic police mugshot with orange jumpsuit and height chart using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "mugshot",
+        "penjara",
+        "tahanan"
+      ]
+    },
+    {
+      "name": "PasFoto",
+      "description": "Turn a casual photo into a formal ID/passport photo (suit/shirt + --merah, --biru, or --putih background) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "pasfoto",
+        "fotoktp",
+        "fotoformal"
+      ]
+    },
+    {
+      "name": "Pixelate",
+      "description": "Convert image to pixel art. Number represents pixel block size (2-100), larger means more blocky.",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "pixelate",
+        "pixel"
+      ]
+    },
+    {
+      "name": "Putihkan",
+      "description": "Lighten a character/person's skin tone to fair, glowing, or porcelain pale using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "putihkan",
+        "bule",
+        "glowing"
+      ]
+    },
+    {
+      "name": "Realistis",
+      "description": "Turn a 2D anime/cartoon character into a realistic live-action photo/cosplay or 3D render (--3d) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "realistis",
+        "to3d",
+        "toreal",
+        "jadinyata"
+      ]
+    },
+    {
+      "name": "RemoveBG",
+      "description": "Remove photo/sticker background using AI (models: pixelcut, removebg, rembg, local, bria, birefnet)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "removebg",
+        "rmbg",
+        "rbg"
+      ]
+    },
+    {
+      "name": "Resize",
+      "description": "Resize image. Use absolute pixel value (e.g. 512 or 512x512) or percentage (e.g. 50%)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "resize"
+      ]
+    },
+    {
+      "name": "Rotate",
+      "description": "Rotate an image or video by any angle (e.g. 45, -30, 270)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "rotate"
+      ]
+    },
+    {
+      "name": "Seragam",
+      "description": "Change the subject's outfit into Indonesian/local job uniforms (--ojol, --indomaret, --alfamart, --pns, --sma, --satpam, --suster, --polisi, --tni, --dokter, --koki) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "seragam",
+        "kerja"
+      ]
+    },
+    {
+      "name": "Smooth",
+      "description": "Smooth video with smart 60-120fps frame interpolation (Premium, max. 1:30 min, max 90fps input)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "smooth"
+      ]
+    },
+    {
+      "name": "Stitch",
+      "description": "Stitch 2 up to 15 images or photo albums horizontally or vertically",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "stitch",
+        "collage",
+        "gabung",
+        "gabungfoto"
+      ]
+    },
+    {
+      "name": "Studio",
+      "description": "Upgrade a casual selfie into a professional LinkedIn-grade studio portrait using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "studio",
+        "linkedin",
+        "fotostudio"
+      ]
+    },
+    {
+      "name": "Tua",
+      "description": "Change the subject's age to elderly (--kakek/--nenek) or young child (--bocil/--bayi) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "tua",
+        "bocil",
+        "kakek",
+        "nenek"
+      ]
+    },
+    {
+      "name": "Upscaler",
+      "description": "Enhance image quality & resolution with AI up to 24 MP (SeedVR2, ESRGAN, Anime)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "upscaler",
+        "upscale",
+        "remini",
+        "hd"
+      ]
+    },
+    {
+      "name": "Warnai",
+      "description": "Colorize black-and-white photos and restore old damaged photos using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "warnai",
+        "colorize",
+        "restorefoto"
+      ]
+    }
+  ]
+}

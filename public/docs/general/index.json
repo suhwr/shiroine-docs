@@ -8,7 +8,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "about"
@@ -22,7 +21,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ask",
@@ -38,7 +36,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "saldo",
@@ -54,7 +51,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "mutasi",
@@ -73,7 +69,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "buyprem",
@@ -90,7 +85,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "batal",
@@ -109,7 +103,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 2,
       "minArgs": 0,
       "tags": [
         "cekbenefit"
@@ -123,7 +116,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "daily"
@@ -137,7 +129,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "donatur",
@@ -153,7 +144,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "help"
@@ -167,7 +157,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 1,
       "tags": [
         "join"
@@ -181,7 +170,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "limit"
@@ -195,7 +183,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "menu"
@@ -209,7 +196,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "nsfw",
@@ -224,7 +210,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "owner"
@@ -238,7 +223,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ping"
@@ -252,7 +236,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "premium",
@@ -267,7 +250,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 1,
       "tags": [
         "redeem"
@@ -281,7 +263,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "sc",
@@ -296,7 +277,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "top"
@@ -310,7 +290,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "topup",

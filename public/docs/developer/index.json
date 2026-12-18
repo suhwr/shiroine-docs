@@ -10,7 +10,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 2,
       "tags": [
         "adddonatur",
@@ -27,7 +26,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 2,
       "tags": [
         "addprem",
@@ -44,11 +42,26 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "addsubowner",
         "addsub"
+      ]
+    },
+    {
+      "name": "AdzanTest",
+      "description": "Send the adzan voice note to this chat now to test delivery",
+      "permissions": {
+        "owner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "adzantest",
+        "testadzan"
       ]
     },
     {
@@ -61,7 +74,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "bcgroup",
@@ -80,7 +92,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "banmedia"
@@ -97,7 +108,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ban-user",
@@ -116,7 +126,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "broadcast",
@@ -133,7 +142,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 1,
       "tags": [
         "credeem"
@@ -149,7 +157,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "cancelbroadcast",
@@ -169,7 +176,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "cleardb"
@@ -185,7 +191,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 3,
       "tags": [
         "create-redeem",
@@ -202,7 +207,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "delmod",
@@ -220,7 +224,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "deletenametable"
@@ -236,7 +239,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "errors",
@@ -253,7 +255,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "forwardchannel",
@@ -271,7 +272,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "httprequest",
@@ -292,7 +292,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "hardban",
@@ -303,15 +302,14 @@
       "name": "HardBanGC",
       "description": "Ban group globally (all bots)",
       "permissions": {
+        "owner": true,
         "subowner": true,
-        "moderator": true,
-        "owner": true
+        "moderator": true
       },
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 1,
       "tags": [
         "hardbangc",
@@ -323,15 +321,14 @@
       "name": "HardBanList",
       "description": "Show global ban list",
       "permissions": {
+        "moderator": true,
         "subowner": true,
-        "owner": true,
-        "moderator": true
+        "owner": true
       },
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "hardbanlist",
@@ -350,7 +347,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "hardunban",
@@ -369,7 +365,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 1,
       "tags": [
         "hardunbangc",
@@ -387,7 +382,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "listsubowners",
@@ -406,7 +400,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "logger"
@@ -422,11 +415,26 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "param",
         "params"
+      ]
+    },
+    {
+      "name": "RPGStats",
+      "description": "RPG economy dashboard: gold created and destroyed per source, gold supply, and active players",
+      "permissions": {
+        "owner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "rpgstats",
+        "rpgeconomy"
       ]
     },
     {
@@ -439,7 +447,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "removesubowner",
@@ -450,7 +457,7 @@
     },
     {
       "name": "Restart",
-      "description": "Restart application via PM2",
+      "description": "Restart application via systemd",
       "permissions": {
         "owner": true
       },
@@ -458,7 +465,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "restart"
@@ -474,7 +480,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "setbroadcast",
@@ -491,7 +496,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "setrole",
@@ -509,7 +513,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "statusbroadcast",
@@ -518,7 +521,7 @@
       ]
     },
     {
-      "name": "Sticker React",
+      "name": "StickerReact",
       "description": "React to a WhatsApp message with a sticker from image (supports stacking multiple reacts)",
       "permissions": {
         "owner": true
@@ -527,11 +530,10 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "sreact",
-        "sticker react"
+        "stickerreact"
       ]
     },
     {
@@ -544,7 +546,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 2,
       "tags": [
         "swap"
@@ -560,7 +561,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "syncpersona",
@@ -578,7 +578,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 1,
       "tags": [
         "terminal",
@@ -595,7 +594,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "testwg"
@@ -612,7 +610,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "unban-user",
@@ -623,7 +620,7 @@
     },
     {
       "name": "Update",
-      "description": "Update and restart application via PM2",
+      "description": "Update and restart application via systemd",
       "permissions": {
         "owner": true
       },
@@ -631,7 +628,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "update"

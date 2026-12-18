@@ -1,0 +1,70 @@
+{
+  "name": "Equip",
+  "commands": [
+    "pakai",
+    "equip"
+  ],
+  "aliases": [],
+  "display": [
+    "Equip"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "pakai",
+    "equip"
+  ],
+  "description": {
+    "id": "Pasang gear dari daftar tas berdasarkan nomornya",
+    "en": "Equip a piece of gear from your bag by its slot number"
+  },
+  "usage": "Equip",
+  "examples": [
+    "pakai 4",
+    "equip 4"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "group_community": true,
+    "private": true,
+    "group": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 368
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

@@ -18,8 +18,8 @@
     "ceksider"
   ],
   "description": {
-    "en": "Manage inactive members (siders) and group cleanup",
-    "id": "Manajemen anggota pasif (sider) dan pembersihan grup"
+    "id": "Manajemen anggota pasif (sider) dan pembersihan grup",
+    "en": "Manage inactive members (siders) and group cleanup"
   },
   "usage": "Sider",
   "examples": [
@@ -49,7 +49,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -71,7 +70,7 @@
   },
   "source": {
     "file": "internal/plugins/group",
-    "line": 535
+    "line": 558
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

@@ -1,0 +1,72 @@
+{
+  "name": "Register",
+  "commands": [
+    "daftar",
+    "register",
+    "rpgregister"
+  ],
+  "aliases": [],
+  "display": [
+    "Register"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "daftar",
+    "register",
+    "rpgregister"
+  ],
+  "description": {
+    "en": "Create a new RPG character with your chosen name and class",
+    "id": "Buat karakter RPG baru dengan nama dan class pilihan"
+  },
+  "usage": "Register",
+  "examples": [
+    "daftar Raka warrior",
+    "register Raka warrior"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "group_community": true,
+    "private": true,
+    "group": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 75
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

@@ -15,8 +15,8 @@
     "weblogin"
   ],
   "description": {
-    "id": "Membuat kode 6-digit untuk login ke website Shiroine dan dashboard Prism.",
-    "en": "Generate a 6-digit code to log in to Shiroine and Prism dashboard."
+    "en": "Generate a 6-digit code to log in to Shiroine and Prism dashboard.",
+    "id": "Membuat kode 6-digit untuk login ke website Shiroine dan dashboard Prism."
   },
   "usage": "WebLogin",
   "examples": [
@@ -32,7 +32,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": true,
   "sendsToPrivate": false,
@@ -54,7 +53,7 @@
   },
   "source": {
     "file": "internal/plugins/profile",
-    "line": 158
+    "line": 189
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

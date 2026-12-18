@@ -1,0 +1,61 @@
+{
+  "name": "Bin",
+  "commands": [
+    "bin"
+  ],
+  "aliases": [],
+  "display": [
+    "Bin"
+  ],
+  "category": "tools",
+  "categories": [
+    "tools"
+  ],
+  "tags": [
+    "bin"
+  ],
+  "description": {
+    "id": "Encode/decode teks menggunakan bin",
+    "en": "Encode/decode text using bin"
+  },
+  "usage": "Bin",
+  "examples": [
+    "bin e Halo",
+    "bin d ...",
+    "bin e Hello"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

@@ -37,8 +37,8 @@
     "grok"
   ],
   "description": {
-    "id": "Hasilkan video AI (Google Veo, MiniMax, Wan, SeaDance, Grok)",
-    "en": "Generate AI videos (Google Veo, MiniMax, Wan, SeaDance, Grok)"
+    "id": "Hasilkan video AI (MiniMax H3, Google Veo 3.1, Grok, Wan 3.0, SeaDance, Gemini Omni)",
+    "en": "Generate AI videos (MiniMax H3, Google Veo 3.1, Grok, Wan 3.0, SeaDance, Gemini Omni)"
   },
   "usage": "Txt2Vid",
   "examples": [
@@ -55,7 +55,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -77,7 +76,7 @@
   },
   "source": {
     "file": "internal/plugins/ai",
-    "line": 667
+    "line": 697
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

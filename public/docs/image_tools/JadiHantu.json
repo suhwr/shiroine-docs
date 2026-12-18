@@ -1,0 +1,70 @@
+{
+  "name": "JadiHantu",
+  "commands": [
+    "jadihantu",
+    "hantu",
+    "pocong",
+    "kuntilanak"
+  ],
+  "aliases": [],
+  "display": [
+    "JadiHantu"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "jadihantu",
+    "hantu",
+    "pocong",
+    "kuntilanak"
+  ],
+  "description": {
+    "id": "Ubah foto menjadi versi horor lokal (--pocong, --kuntilanak, --zombie, --vampir) menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+    "en": "Transform a photo into horror themes (--pocong, --kuntilanak, --zombie, --vampir) using AI (Premium Only, 2–3 AI Limits)."
+  },
+  "usage": "JadiHantu",
+  "examples": [
+    "jadihantu --pocong (kirim/reply gambar)",
+    "kuntilanak (kirim/reply gambar)",
+    "jadihantu --zombie (kirim/reply gambar)",
+    "jadihantu --pocong (send/reply image)",
+    "kuntilanak (send/reply image)",
+    "jadihantu --zombie (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "all",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

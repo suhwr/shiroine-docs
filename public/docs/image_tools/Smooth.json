@@ -1,0 +1,61 @@
+{
+  "name": "Smooth",
+  "commands": [
+    "smooth"
+  ],
+  "aliases": [],
+  "display": [
+    "Smooth"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "smooth"
+  ],
+  "description": {
+    "id": "Haluskan video menggunakan interpolasi frame pintar 60-120fps (Premium, maks. 1:30 menit, fps maks. 90)",
+    "en": "Smooth video with smart 60-120fps frame interpolation (Premium, max. 1:30 min, max 90fps input)"
+  },
+  "usage": "Smooth",
+  "examples": [
+    "smooth",
+    "smooth (reply video)",
+    "smooth 120 (reply video)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 283
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

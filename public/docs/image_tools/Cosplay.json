@@ -1,0 +1,64 @@
+{
+  "name": "Cosplay",
+  "commands": [
+    "cosplay"
+  ],
+  "aliases": [],
+  "display": [
+    "Cosplay"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "cosplay"
+  ],
+  "description": {
+    "id": "Ubah outfit foto menjadi cosplay karakter/tema tertentu (--maid, --samurai, --cyberpunk, --kimono, atau ketik tema bebas) menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+    "en": "Dress the subject in a cosplay theme (--maid, --samurai, --cyberpunk, --kimono, or any custom theme) using AI (Premium Only, 2–3 AI Limits)."
+  },
+  "usage": "Cosplay",
+  "examples": [
+    "cosplay --maid (kirim/reply gambar)",
+    "cosplay --samurai (kirim/reply gambar)",
+    "cosplay Gojo Satoru (kirim/reply gambar)",
+    "cosplay --maid (send/reply image)",
+    "cosplay --samurai (send/reply image)",
+    "cosplay Gojo Satoru (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "all",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

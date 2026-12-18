@@ -8,7 +8,8 @@
     "sw",
     "statuswa",
     "swlist",
-    "listsw"
+    "listsw",
+    "whatsappstatus"
   ],
   "display": [
     "WhatsAppStatus"
@@ -26,27 +27,36 @@
     "listsw"
   ],
   "description": {
-    "id": "Ambil atau lihat pembaruan status WhatsApp yang diterima oleh bot",
-    "en": "Fetch or view WhatsApp status updates collected by the bot"
+    "id": "Ambil, cari, filter, dan pantau pembaruan status WhatsApp (khusus pemilik/owner bot)",
+    "en": "Fetch, search, filter, and inspect WhatsApp status updates (bot owner only)"
   },
   "usage": "WhatsAppStatus",
   "examples": [
     "sw list",
+    "getsw bots",
+    "getsw -b 2 1 2",
     "getsw 1",
-    "getsw 62812xxx",
-    "getsw 62812xxx all"
+    "getsw Budi",
+    "getsw 1 1-3",
+    "getsw 1 video",
+    "getsw 62812xxx all",
+    "getsw 1 info",
+    "getsw latest",
+    "getsw help"
   ],
   "minArgs": 0,
   "args": {},
   "requireMedia": [],
   "chatPermissions": [],
   "chatTypes": {},
-  "permissions": {},
+  "permissions": {
+    "bot": true,
+    "hasbot": true
+  },
   "premiumOnly": "",
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -68,7 +78,7 @@
   },
   "source": {
     "file": "internal/plugins/tools",
-    "line": 291
+    "line": 1180
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

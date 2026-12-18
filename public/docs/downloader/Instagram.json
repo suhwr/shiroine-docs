@@ -19,8 +19,8 @@
     "ig"
   ],
   "description": {
-    "id": "Download foto/video dari Instagram",
-    "en": "Download photo/video from Instagram"
+    "en": "Download photo/video from Instagram",
+    "id": "Download foto/video dari Instagram"
   },
   "usage": "Instagram",
   "examples": [
@@ -36,7 +36,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 1,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -58,7 +57,7 @@
   },
   "source": {
     "file": "internal/plugins/downloader",
-    "line": 103
+    "line": 144
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

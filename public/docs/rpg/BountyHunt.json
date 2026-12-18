@@ -1,0 +1,74 @@
+{
+  "name": "BountyHunt",
+  "commands": [
+    "buru",
+    "bountyhunt",
+    "hunt-player"
+  ],
+  "aliases": [],
+  "display": [
+    "BountyHunt"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "buru",
+    "bountyhunt",
+    "hunt-player"
+  ],
+  "description": {
+    "id": "Buru target Outlaw atau pemain buronan bounty di kotamu",
+    "en": "Hunt an Outlaw or bounty target located in your city"
+  },
+  "usage": "BountyHunt",
+  "examples": [
+    "buru Rex#1234",
+    "buru @user",
+    "bountyhunt Rex#1234",
+    "bountyhunt @user"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 672
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

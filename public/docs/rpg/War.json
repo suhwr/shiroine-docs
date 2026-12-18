@@ -1,0 +1,74 @@
+{
+  "name": "War",
+  "commands": [
+    "perang",
+    "war"
+  ],
+  "aliases": [],
+  "display": [
+    "War"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "perang",
+    "war"
+  ],
+  "description": {
+    "id": "Ikut perang wilayah guild, sumbang poin perang, atau atur pajak kota",
+    "en": "Join guild territory wars, fund war points, or set ruling city tax"
+  },
+  "usage": "War",
+  "examples": [
+    "perang",
+    "perang serang",
+    "perang dana 1000",
+    "war",
+    "war attack",
+    "war fund 1000"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 684
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

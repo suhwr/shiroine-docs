@@ -1,0 +1,80 @@
+{
+  "name": "Eat",
+  "commands": [
+    "makan",
+    "eat",
+    "rpgeat",
+    "minum",
+    "drink"
+  ],
+  "aliases": [],
+  "display": [
+    "Eat"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "makan",
+    "eat",
+    "rpgeat",
+    "minum",
+    "drink"
+  ],
+  "description": {
+    "id": "Makan makanan atau minum eliksir RPG untuk memulihkan stamina",
+    "en": "Eat food or drink stamina tonics to restore RPG stamina"
+  },
+  "usage": "Eat",
+  "examples": [
+    "makan",
+    "makan t2",
+    "minum",
+    "eat",
+    "eat t2",
+    "drink"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 232
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

@@ -23,8 +23,8 @@
     "delbroadcast"
   ],
   "description": {
-    "id": "Menghentikan kampanye passive broadcast yang sedang aktif",
-    "en": "Cancel active passive broadcast campaign"
+    "en": "Cancel active passive broadcast campaign",
+    "id": "Menghentikan kampanye passive broadcast yang sedang aktif"
   },
   "usage": "CancelBroadcast",
   "examples": [
@@ -50,7 +50,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -72,7 +71,7 @@
   },
   "source": {
     "file": "internal/plugins/developer",
-    "line": 254
+    "line": 255
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

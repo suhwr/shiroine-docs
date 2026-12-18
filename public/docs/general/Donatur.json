@@ -36,17 +36,16 @@
     "newsletter"
   ],
   "chatTypes": {
-    "private": true,
-    "group": true,
     "group_community": true,
-    "newsletter": true
+    "newsletter": true,
+    "private": true,
+    "group": true
   },
   "permissions": {},
   "premiumOnly": "",
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -67,8 +66,8 @@
     "video": ""
   },
   "source": {
-    "file": "internal/plugins/developer",
-    "line": 310
+    "file": "internal/plugins/general",
+    "line": 350
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

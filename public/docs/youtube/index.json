@@ -8,7 +8,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "album"
@@ -16,13 +15,12 @@
     },
     {
       "name": "Play",
-      "description": "Search and play songs from YouTube Music",
+      "description": "Search and play songs from YouTube Music (supports YouTube, Spotify, Tidal, Amazon Music, and SoundCloud links)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "play"
@@ -30,13 +28,12 @@
     },
     {
       "name": "Play2",
-      "description": "Search and play videos from YouTube",
+      "description": "Search and play videos from YouTube (supports YouTube, Spotify, Tidal, Amazon Music, and SoundCloud links)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "play2"
@@ -50,7 +47,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "playdownloader",
@@ -66,7 +62,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "yt",
@@ -81,7 +76,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ytclip",
@@ -96,7 +90,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ytmp3"
@@ -110,7 +103,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ytmp4",
@@ -125,7 +117,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ytm",
@@ -141,7 +132,6 @@
       "limitCost": 1,
       "limitType": "daily",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ytms",
@@ -156,7 +146,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "yts",
@@ -171,7 +160,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ytsub",
@@ -187,7 +175,6 @@
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "ytthumb",

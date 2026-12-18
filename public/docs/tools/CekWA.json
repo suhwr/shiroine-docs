@@ -1,0 +1,86 @@
+{
+  "name": "CekWA",
+  "commands": [
+    "cekwa"
+  ],
+  "aliases": [
+    "cekakun",
+    "cekperangkat",
+    "perangkat",
+    "ceklinked",
+    "linkeddevices",
+    "deviceinfo"
+  ],
+  "display": [
+    "CekWA"
+  ],
+  "category": "tools",
+  "categories": [
+    "tools"
+  ],
+  "tags": [
+    "cekwa",
+    "cekakun",
+    "cekperangkat",
+    "perangkat",
+    "ceklinked",
+    "linkeddevices",
+    "deviceinfo"
+  ],
+  "description": {
+    "id": "Cek akun WhatsApp, jumlah perangkat tertaut, detail setiap device, dan kecocokan sesi bot Shiroine.",
+    "en": "Check a WhatsApp account, linked device count, each device detail, and Shiroine bot session matches."
+  },
+  "usage": "CekWA",
+  "examples": [
+    "cekwa",
+    "cekwa 6281234567890",
+    "cekwa 123456789@lid"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "group": true,
+    "group_community": true,
+    "private": true
+  },
+  "permissions": {
+    "owner": true,
+    "subowner": true,
+    "moderator": true
+  },
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/tools",
+    "line": 601
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

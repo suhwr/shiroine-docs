@@ -15,8 +15,8 @@
     "cmd"
   ],
   "description": {
-    "id": "Nonaktifkan atau aktifkan perintah bot di grup ini secara satuan maupun massal",
-    "en": "Disable or enable bot commands in this group individually or in bulk"
+    "en": "Disable or enable bot commands in this group individually or in bulk",
+    "id": "Nonaktifkan atau aktifkan perintah bot di grup ini secara satuan maupun massal"
   },
   "usage": "Cmd",
   "examples": [
@@ -44,7 +44,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -68,5 +67,5 @@
     "file": "internal/plugins/group",
     "line": 243
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

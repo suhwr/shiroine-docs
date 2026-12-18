@@ -1,0 +1,72 @@
+{
+  "name": "IDCard",
+  "commands": [
+    "idcard",
+    "vippass",
+    "agentid",
+    "badgecard"
+  ],
+  "aliases": [],
+  "display": [
+    "IDCard"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "idcard",
+    "vippass",
+    "agentid",
+    "badgecard"
+  ],
+  "description": {
+    "id": "Kartu ID lanyard PVC realistis (Corporate, Backstage VIP Pass, Kartu Pelajar, Secret Agent & Cyber ID)",
+    "en": "Physical studio lanyard PVC ID card (Corporate, Backstage VIP Pass, Student ID, Secret Agent & Cyber ID)"
+  },
+  "usage": "IDCard",
+  "examples": [
+    "idcard Nayla | Creative Lead | Shiro Labs",
+    "vippass @user | Backstage Guest",
+    "idcard @user | Kelas 12 IPA --campus",
+    "agentid Phantom | Special Ops",
+    "idcard Shiro | Lead Engineer | Shiro Labs",
+    "vippass @user | All Access",
+    "idcard @user | Informatics --campus",
+    "idcard @user --cyber"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 94
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

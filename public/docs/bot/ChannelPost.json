@@ -8,7 +8,8 @@
     "postchannel",
     "kirimsaluran",
     "upsaluran",
-    "chpost"
+    "chpost",
+    "upsl"
   ],
   "display": [
     "ChannelPost"
@@ -23,19 +24,24 @@
     "postchannel",
     "kirimsaluran",
     "upsaluran",
-    "chpost"
+    "chpost",
+    "upsl"
   ],
   "description": {
-    "id": "Upload konten (teks/media) ke saluran WhatsApp yang dikelola (dukung flag --gif, --nowaveform, dan --upsw)",
-    "en": "Upload content (text/media) to managed WhatsApp channels (supports --gif, --nowaveform, and --upsw flags)"
+    "id": "Upload konten (teks/media/album/stiker audio) ke saluran WhatsApp yang dikelola (flag: --sa, --gif, --nowaveform, --upsw, --chsw)",
+    "en": "Upload content (text/media/album/audio sticker) to managed WhatsApp channels (flags: --sa, --gif, --nowaveform, --upsw, --chsw)"
   },
   "usage": "ChannelPost",
   "examples": [
     "upch Pesan teks",
+    "upch Album dengan caption",
+    "upch --sa",
     "upch --gif",
     "upch --nowaveform",
     "upch --upsw",
-    "upch Text message"
+    "upch --chsw",
+    "upch Text message",
+    "upch Album with caption"
   ],
   "minArgs": 0,
   "args": {},
@@ -57,7 +63,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -79,7 +84,7 @@
   },
   "source": {
     "file": "internal/plugins/bot",
-    "line": 73
+    "line": 101
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

@@ -1,0 +1,71 @@
+{
+  "name": "Enchant",
+  "commands": [
+    "enchant",
+    "sihir"
+  ],
+  "aliases": [],
+  "display": [
+    "Enchant"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "enchant",
+    "sihir"
+  ],
+  "description": {
+    "id": "Pasang/acak enchantment pada gear atau alat gathering (bisa dibantu Enchanter)",
+    "en": "Apply or reroll an enchantment on gear or a gathering tool (optional Enchanter assist)"
+  },
+  "usage": "Enchant",
+  "examples": [
+    "enchant 1",
+    "enchant mining",
+    "enchant 1 Raka#1234"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 780
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

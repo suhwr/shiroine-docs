@@ -1,0 +1,78 @@
+{
+  "name": "Mining",
+  "commands": [
+    "nambang",
+    "mining",
+    "mine",
+    "tambang"
+  ],
+  "aliases": [],
+  "display": [
+    "Mining"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "nambang",
+    "mining",
+    "mine",
+    "tambang"
+  ],
+  "description": {
+    "id": "Menambang bijih mineral RPG langsung (profesi utama 100%, luar profesi 30% Tier 1)",
+    "en": "Mine RPG ores directly (100% main profession yield, 30% Tier 1 off-profession)"
+  },
+  "usage": "Mining",
+  "examples": [
+    "nambang",
+    "nambang 3",
+    "mining 5",
+    "mining",
+    "mine 3",
+    "nambang 5"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 184
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

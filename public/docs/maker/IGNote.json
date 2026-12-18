@@ -1,0 +1,68 @@
+{
+  "name": "IGNote",
+  "commands": [
+    "ignote",
+    "fakenote",
+    "notesig"
+  ],
+  "aliases": [],
+  "display": [
+    "IGNote"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "ignote",
+    "fakenote",
+    "notesig"
+  ],
+  "description": {
+    "id": "Buat gambar Instagram Note (gelembung catatan + musik opsional)",
+    "en": "Create an Instagram Note image (thought bubble + optional music)"
+  },
+  "usage": "IGNote",
+  "examples": [
+    "ignote lagi pengen kopi ☕",
+    "ignote lagi galau --music=komang --dark",
+    "ignote nayla | kangen --inbox",
+    "ignote craving coffee ☕",
+    "ignote late night --music=komang --dark",
+    "ignote nayla | miss u --inbox"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 81
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

@@ -15,8 +15,8 @@
     "tidal"
   ],
   "description": {
-    "id": "Cari atau download track, album, atau video dari Tidal (HiFi quality)",
-    "en": "Search or download track, album, or video from Tidal (HiFi quality)"
+    "id": "Cari atau download track (gratis), album, playlist, atau video (Premium) dari Tidal (HiFi quality)",
+    "en": "Search or download tracks (free), albums, playlists, or videos (Premium) from Tidal (HiFi quality)"
   },
   "usage": "Tidal",
   "examples": [
@@ -35,7 +35,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 1,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -57,7 +56,7 @@
   },
   "source": {
     "file": "internal/plugins/music",
-    "line": 319
+    "line": 326
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

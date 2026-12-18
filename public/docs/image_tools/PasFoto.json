@@ -1,0 +1,68 @@
+{
+  "name": "PasFoto",
+  "commands": [
+    "pasfoto",
+    "fotoktp",
+    "fotoformal"
+  ],
+  "aliases": [],
+  "display": [
+    "PasFoto"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "pasfoto",
+    "fotoktp",
+    "fotoformal"
+  ],
+  "description": {
+    "id": "Ubah foto biasa menjadi pas foto formal (jas/kemeja rapi + background --merah, --biru, atau --putih) menggunakan AI (Khusus Premium, 2–3 Limit AI).",
+    "en": "Turn a casual photo into a formal ID/passport photo (suit/shirt + --merah, --biru, or --putih background) using AI (Premium Only, 2–3 AI Limits)."
+  },
+  "usage": "PasFoto",
+  "examples": [
+    "pasfoto --merah (kirim/reply gambar)",
+    "pasfoto --biru (kirim/reply gambar)",
+    "pasfoto --putih (kirim/reply gambar)",
+    "pasfoto --merah (send/reply image)",
+    "pasfoto --biru (send/reply image)",
+    "pasfoto --putih (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "all",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

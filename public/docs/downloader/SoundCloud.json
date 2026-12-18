@@ -1,0 +1,74 @@
+{
+  "name": "SoundCloud",
+  "commands": [
+    "soundcloud",
+    "scdl",
+    "soundclouddl"
+  ],
+  "aliases": [],
+  "display": [
+    "SoundCloud"
+  ],
+  "category": "downloader",
+  "categories": [
+    "downloader"
+  ],
+  "tags": [
+    "soundcloud",
+    "scdl",
+    "soundclouddl"
+  ],
+  "description": {
+    "id": "Download audio/lagu dari SoundCloud (mendukung link soundcloud.com, on.soundcloud.com, dan snd.sc)",
+    "en": "Download audio tracks from SoundCloud (supports soundcloud.com, on.soundcloud.com, and snd.sc links)"
+  },
+  "usage": "SoundCloud",
+  "examples": [
+    "soundcloud https://soundcloud.com/forss/flickermood",
+    "scdl https://on.soundcloud.com/xxxxx"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community",
+    "newsletter"
+  ],
+  "chatTypes": {
+    "group": true,
+    "group_community": true,
+    "newsletter": true,
+    "private": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 1,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": true,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/downloader",
+    "line": 91
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

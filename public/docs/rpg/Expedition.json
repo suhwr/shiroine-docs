@@ -1,0 +1,80 @@
+{
+  "name": "Expedition",
+  "commands": [
+    "ekspedisi",
+    "expedition"
+  ],
+  "aliases": [],
+  "display": [
+    "Expedition"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "ekspedisi",
+    "expedition"
+  ],
+  "description": {
+    "id": "Ekspedisi co-op di grup: cari porter penyabot lewat jaga, selidiki, petunjuk, dan voting",
+    "en": "Co-op group Expedition: find the saboteur porter by guarding, investigating, clues, and voting"
+  },
+  "usage": "Expedition",
+  "examples": [
+    "ekspedisi",
+    "ekspedisi buka",
+    "ekspedisi ikut",
+    "ekspedisi jaga",
+    "ekspedisi selidiki 3",
+    "ekspedisi tuduh 2",
+    "expedition",
+    "expedition open",
+    "expedition join",
+    "expedition guard",
+    "expedition investigate 3",
+    "expedition accuse 2"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 720
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

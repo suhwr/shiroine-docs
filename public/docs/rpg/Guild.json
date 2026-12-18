@@ -1,0 +1,75 @@
+{
+  "name": "Guild",
+  "commands": [
+    "guild",
+    "gilda"
+  ],
+  "aliases": [],
+  "display": [
+    "Guild"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "guild",
+    "gilda"
+  ],
+  "description": {
+    "id": "Kelola guild: info, buat, gabung, sumbang, bangun markas, dan papan pesan",
+    "en": "Manage guilds: info, create, join, donate, upgrade buildings, and board"
+  },
+  "usage": "Guild",
+  "examples": [
+    "guild",
+    "guild buat IronWolves",
+    "guild gabung IronWolves",
+    "guild sumbang 500",
+    "guild create IronWolves",
+    "guild join IronWolves",
+    "guild donate 500"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 502
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

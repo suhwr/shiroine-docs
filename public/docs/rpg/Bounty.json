@@ -1,0 +1,69 @@
+{
+  "name": "Bounty",
+  "commands": [
+    "bounty"
+  ],
+  "aliases": [],
+  "display": [
+    "Bounty"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "bounty"
+  ],
+  "description": {
+    "id": "Lihat papan bounty atau pasang hadiah buruan untuk pemain lain",
+    "en": "View the bounty board or place a bounty on another player"
+  },
+  "usage": "Bounty",
+  "examples": [
+    "bounty",
+    "bounty pasang Rex#1234 500",
+    "bounty place Rex#1234 500"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "group_community": true,
+    "private": true,
+    "group": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 660
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

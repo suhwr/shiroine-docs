@@ -1,0 +1,76 @@
+{
+  "name": "Tournament",
+  "commands": [
+    "turnamen",
+    "tournament",
+    "tourney"
+  ],
+  "aliases": [],
+  "display": [
+    "Tournament"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "turnamen",
+    "tournament",
+    "tourney"
+  ],
+  "description": {
+    "id": "Ikuti Turnamen PvP Resmi mingguan atau buat turnamen berhadiah sendiri",
+    "en": "Join weekly Official PvP Tournaments or host your own prize tournament"
+  },
+  "usage": "Tournament",
+  "examples": [
+    "turnamen",
+    "turnamen gabung 1",
+    "turnamen buat Piala Kota | 500 | 3000 | 8",
+    "tournament",
+    "tournament join 1",
+    "tournament create City Cup | 500 | 3000 | 8"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 828
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

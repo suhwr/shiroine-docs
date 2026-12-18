@@ -1,0 +1,62 @@
+{
+  "name": "IQC",
+  "commands": [
+    "iqc"
+  ],
+  "aliases": [],
+  "display": [
+    "IQC"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "iqc"
+  ],
+  "description": {
+    "id": "Buat screenshot iPhone WhatsApp Chat (self-host)\nArgs opsional: --light --dark --time=HH:MM --battery=0-100 --carrier=NAMA --color=HEX\nSupport embed gambar: kirim/reply gambar + teks",
+    "en": "Create iPhone WhatsApp Chat screenshot (self-hosted)\nOptional args: --light --dark --time=HH:MM --battery=0-100 --carrier=NAME --color=HEX\nEmbed image: send/reply image + text"
+  },
+  "usage": "IQC",
+  "examples": [
+    "iqc halo dunia 😂",
+    "iqc halo --light --time=09:41 --battery=37 --carrier=XL",
+    "iqc hello world 😂",
+    "iqc hello --light --time=09:41 --battery=80 --carrier=INDOSAT"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 108
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

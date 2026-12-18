@@ -23,8 +23,8 @@
     "pisah"
   ],
   "description": {
-    "id": "Pisahkan vokal, instrumen, drum, atau bass dari lagu/audio (👑 Premium).",
-    "en": "Separate vocals, instruments, drums, or bass from audio/song (👑 Premium)."
+    "id": "Pisahkan vokal, instrumen, drum, atau bass dari lagu/audio (Premium).",
+    "en": "Separate vocals, instruments, drums, or bass from audio/song (Premium)."
   },
   "usage": "Separate",
   "examples": [
@@ -51,7 +51,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 1,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -73,7 +72,7 @@
   },
   "source": {
     "file": "internal/plugins/tools",
-    "line": 251
+    "line": 254
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

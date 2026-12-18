@@ -1,0 +1,72 @@
+{
+  "name": "Board",
+  "commands": [
+    "papan",
+    "board"
+  ],
+  "aliases": [],
+  "display": [
+    "Board"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "papan",
+    "board"
+  ],
+  "description": {
+    "id": "Lihat papan pesanan pemain yang terbuka di kotamu",
+    "en": "Browse open player buy orders in your current city"
+  },
+  "usage": "Board",
+  "examples": [
+    "papan",
+    "papan fishing_t1",
+    "board",
+    "board fishing_t1"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 429
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

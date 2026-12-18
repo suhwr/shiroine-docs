@@ -1,0 +1,62 @@
+{
+  "name": "Wanted",
+  "commands": [
+    "wanted"
+  ],
+  "aliases": [],
+  "display": [
+    "Wanted"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "wanted"
+  ],
+  "description": {
+    "id": "Poster buronan ala koboi dari foto atau PP",
+    "en": "Old-west wanted poster from a photo or profile picture"
+  },
+  "usage": "Wanted",
+  "examples": [
+    "wanted",
+    "wanted @user",
+    "wanted Budi | 50.000.000 | Mencuri hati banyak orang",
+    "wanted Budi | 50,000,000 | Stealing hearts"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 48
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

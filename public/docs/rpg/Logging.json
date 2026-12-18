@@ -1,0 +1,79 @@
+{
+  "name": "Logging",
+  "commands": [
+    "tebang",
+    "nebang",
+    "logging",
+    "chop",
+    "menebang"
+  ],
+  "aliases": [],
+  "display": [
+    "Logging"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "tebang",
+    "nebang",
+    "logging",
+    "chop",
+    "menebang"
+  ],
+  "description": {
+    "id": "Menebang kayu RPG langsung (profesi utama 100%, luar profesi 30% Tier 1)",
+    "en": "Chop RPG timber directly (100% main profession yield, 30% Tier 1 off-profession)"
+  },
+  "usage": "Logging",
+  "examples": [
+    "tebang",
+    "tebang 3",
+    "logging 5",
+    "logging",
+    "chop 3"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 196
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

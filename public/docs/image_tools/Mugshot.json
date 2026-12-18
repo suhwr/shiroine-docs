@@ -1,0 +1,66 @@
+{
+  "name": "Mugshot",
+  "commands": [
+    "mugshot",
+    "penjara",
+    "tahanan"
+  ],
+  "aliases": [],
+  "display": [
+    "Mugshot"
+  ],
+  "category": "image_tools",
+  "categories": [
+    "image_tools"
+  ],
+  "tags": [
+    "mugshot",
+    "penjara",
+    "tahanan"
+  ],
+  "description": {
+    "en": "Turn a photo into a realistic police mugshot with orange jumpsuit and height chart using AI (Premium Only, 2–3 AI Limits).",
+    "id": "Ubah foto menjadi foto tahanan (mugshot) lengkap dengan baju oranye dan papan nomor polisi menggunakan AI (Khusus Premium, 2–3 Limit AI)."
+  },
+  "usage": "Mugshot",
+  "examples": [
+    "mugshot (kirim/reply gambar)",
+    "penjara --hitamputih (kirim/reply gambar)",
+    "mugshot (send/reply image)",
+    "penjara --hitamputih (send/reply image)"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "all",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/image_tools",
+    "line": 1
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

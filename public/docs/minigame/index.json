@@ -8,7 +8,6 @@
       "limitCost": 1,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "2048"
@@ -22,10 +21,22 @@
       "limitCost": 1,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "breakout"
+      ]
+    },
+    {
+      "name": "Chess",
+      "description": "Play Chess",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "game",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "chess"
       ]
     },
     {
@@ -36,7 +47,6 @@
       "limitCost": 1,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "dinorun"
@@ -50,7 +60,6 @@
       "limitCost": 1,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "flappybird"
@@ -64,7 +73,6 @@
       "limitCost": 1,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "frogger"
@@ -78,7 +86,6 @@
       "limitCost": 1,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "galaga"
@@ -92,7 +99,6 @@
       "limitCost": 1,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "minesweeper"
@@ -106,7 +112,6 @@
       "limitCost": 1,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "minigame"
@@ -120,7 +125,6 @@
       "limitCost": 1,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "pacman"
@@ -134,7 +138,6 @@
       "limitCost": 1,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "racing"
@@ -148,7 +151,6 @@
       "limitCost": 1,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "snake"
@@ -162,7 +164,6 @@
       "limitCost": 1,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "sudoku"
@@ -176,7 +177,6 @@
       "limitCost": 1,
       "limitType": "game",
       "nsfwOnly": false,
-      "delaySeconds": 0,
       "minArgs": 0,
       "tags": [
         "tetris"

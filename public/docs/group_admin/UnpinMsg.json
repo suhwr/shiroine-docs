@@ -21,8 +21,8 @@
     "lepassemat"
   ],
   "description": {
-    "en": "Unpin message in group",
-    "id": "Lepas sematan pesan di grup"
+    "id": "Lepas sematan pesan di grup",
+    "en": "Unpin message in group"
   },
   "usage": "UnpinMsg",
   "examples": [
@@ -48,7 +48,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -70,7 +69,7 @@
   },
   "source": {
     "file": "internal/plugins/group",
-    "line": 31
+    "line": 33
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

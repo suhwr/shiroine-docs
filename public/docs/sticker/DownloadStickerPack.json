@@ -33,7 +33,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 1,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -54,8 +53,8 @@
     "video": ""
   },
   "source": {
-    "file": "internal/plugins/downloader",
-    "line": 55
+    "file": "internal/plugins/sticker",
+    "line": 56
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

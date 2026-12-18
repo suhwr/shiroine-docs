@@ -1,0 +1,963 @@
+{
+  "commands": [
+    {
+      "name": "Action",
+      "description": "Submit your combat action for the current dungeon round",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "aksi",
+        "action"
+      ]
+    },
+    {
+      "name": "Arena",
+      "description": "View RPG arena ELO ladder and your open duel challenges",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "arena"
+      ]
+    },
+    {
+      "name": "Bag",
+      "description": "View your RPG inventory, materials, goods, and gear",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "tas",
+        "bag",
+        "inv",
+        "inventory",
+        "rpgbag"
+      ]
+    },
+    {
+      "name": "Blacksmith",
+      "description": "List player blacksmiths available in your current city",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "pandai",
+        "smiths",
+        "blacksmith"
+      ]
+    },
+    {
+      "name": "Board",
+      "description": "Browse open player buy orders in your current city",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "papan",
+        "board"
+      ]
+    },
+    {
+      "name": "Bounty",
+      "description": "View the bounty board or place a bounty on another player",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "bounty"
+      ]
+    },
+    {
+      "name": "BountyHunt",
+      "description": "Hunt an Outlaw or bounty target located in your city",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "buru",
+        "bountyhunt",
+        "hunt-player"
+      ]
+    },
+    {
+      "name": "Calendar",
+      "description": "View World Boss schedule, daily WIB reset countdown, and city projects",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "kalender",
+        "calendar"
+      ]
+    },
+    {
+      "name": "Caravan",
+      "description": "Send trade cargo between cities or view active caravans",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "karavan",
+        "caravan"
+      ]
+    },
+    {
+      "name": "Class",
+      "description": "List RPG classes with their skills, combos, and dungeon & expedition roles",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "kelas",
+        "class",
+        "classes"
+      ]
+    },
+    {
+      "name": "Craft",
+      "description": "View crafting recipes or craft RPG items and gear",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "craft",
+        "buat",
+        "rpgcraft"
+      ]
+    },
+    {
+      "name": "Duel",
+      "description": "Challenge players to ranked ELO 1v1 or 2v2/3v3 team arena duels",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "duel",
+        "timduel",
+        "teamduel"
+      ]
+    },
+    {
+      "name": "Eat",
+      "description": "Eat food or drink stamina tonics to restore RPG stamina",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "makan",
+        "eat",
+        "rpgeat",
+        "minum",
+        "drink"
+      ]
+    },
+    {
+      "name": "Enchant",
+      "description": "Apply or reroll an enchantment on gear or a gathering tool (optional Enchanter assist)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "enchant",
+        "sihir"
+      ]
+    },
+    {
+      "name": "Enchanters",
+      "description": "List player Enchanters in your city (+3%–8% upgrade bonus & no-duplicate enchant rerolls)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "enchanter",
+        "enchanters"
+      ]
+    },
+    {
+      "name": "Equip",
+      "description": "Equip a piece of gear from your bag by its slot number",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "pakai",
+        "equip"
+      ]
+    },
+    {
+      "name": "Escort",
+      "description": "Find caravan escorts in this city or register for escort hire",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "pengawal",
+        "escort"
+      ]
+    },
+    {
+      "name": "Expedition",
+      "description": "Co-op group Expedition: find the saboteur porter by guarding, investigating, clues, and voting",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "ekspedisi",
+        "expedition"
+      ]
+    },
+    {
+      "name": "FillOrder",
+      "description": "Fill another player's city board order using items from your bag",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "setor",
+        "fill",
+        "fillorder"
+      ]
+    },
+    {
+      "name": "Fishing",
+      "description": "Go fishing in RPG directly (100% main profession yield, 30% Tier 1 off-profession)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "mancing",
+        "fish",
+        "fishing",
+        "memancing"
+      ]
+    },
+    {
+      "name": "Gather",
+      "description": "Gather materials for your main gathering profession (or specify one)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "kumpul",
+        "gather"
+      ]
+    },
+    {
+      "name": "Guild",
+      "description": "Manage guilds: info, create, join, donate, upgrade buildings, and board",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "guild",
+        "gilda"
+      ]
+    },
+    {
+      "name": "Herbalism",
+      "description": "Gather RPG herbs directly (100% main profession yield, 30% Tier 1 off-profession)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "herbal",
+        "herbalism",
+        "herbs",
+        "meramu",
+        "ramuan"
+      ]
+    },
+    {
+      "name": "Hunt",
+      "description": "Hunt the city's zone monsters (elites, chests, ambushes) using stamina for gold, XP, and hides",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "berburu",
+        "hunt"
+      ]
+    },
+    {
+      "name": "Inbox",
+      "description": "Read your latest RPG news (orders, caravans, party invites, and more)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "inbox",
+        "rpginbox"
+      ]
+    },
+    {
+      "name": "LFG",
+      "description": "Browse forming dungeon parties looking for members",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "lfg"
+      ]
+    },
+    {
+      "name": "Logging",
+      "description": "Chop RPG timber directly (100% main profession yield, 30% Tier 1 off-profession)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "tebang",
+        "nebang",
+        "logging",
+        "chop",
+        "menebang"
+      ]
+    },
+    {
+      "name": "Mail",
+      "description": "Send a direct message to another player's RPG inbox across groups",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "surat",
+        "mail",
+        "rpgmail"
+      ]
+    },
+    {
+      "name": "Map",
+      "description": "World map image: your location, safe & dangerous routes, locked cities, and hunting zones",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "peta",
+        "map",
+        "rpgmap"
+      ]
+    },
+    {
+      "name": "Mining",
+      "description": "Mine RPG ores directly (100% main profession yield, 30% Tier 1 off-profession)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "nambang",
+        "mining",
+        "mine",
+        "tambang"
+      ]
+    },
+    {
+      "name": "MyOrders",
+      "description": "View your active orders and gold held in escrow",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "pesananku",
+        "myorders"
+      ]
+    },
+    {
+      "name": "NPCShop",
+      "description": "Browse consumables and gear sold by the RPG NPC shop",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "toko",
+        "npcshop",
+        "rpgshop",
+        "shoprpg"
+      ]
+    },
+    {
+      "name": "Party",
+      "description": "Create, join, start, and view party dungeon boards",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "party",
+        "dungeon",
+        "rpgparty"
+      ]
+    },
+    {
+      "name": "Patrol",
+      "description": "Patrol a dangerous route to spot other players' caravans",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "patroli",
+        "patrol"
+      ]
+    },
+    {
+      "name": "Pet",
+      "description": "Adopt, feed, and activate companion pets with utility buffs",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "pet",
+        "pets",
+        "hewan"
+      ]
+    },
+    {
+      "name": "Profession",
+      "description": "Choose gathering and crafting professions for your RPG character",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "profesi",
+        "profession",
+        "prof"
+      ]
+    },
+    {
+      "name": "Project",
+      "description": "View and donate to server-wide city projects to unlock new cities",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "proyek",
+        "project",
+        "projects"
+      ]
+    },
+    {
+      "name": "Quest",
+      "description": "View today's RPG quests and progress",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "quest",
+        "quests",
+        "dailyquests"
+      ]
+    },
+    {
+      "name": "RPG",
+      "description": "Shared fantasy RPG help hub & command router (you can also run .register, .hunt, .fish, .bag, etc. directly)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "rpg",
+        "shatteredrealm"
+      ]
+    },
+    {
+      "name": "RPGBuy",
+      "description": "Buy consumables or gear from the RPG NPC shop",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "belirpg",
+        "rpgbuy",
+        "buyrpg",
+        "npcbeli"
+      ]
+    },
+    {
+      "name": "RPGCancel",
+      "description": "Cancel your open city board order and refund escrow gold",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "batalpesan",
+        "rpgcancel",
+        "cancelrpg",
+        "cancelpesan"
+      ]
+    },
+    {
+      "name": "RPGDaily",
+      "description": "Claim your daily RPG reward and check today's quests",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "harian",
+        "rpgdaily",
+        "dailyrpg",
+        "klaimrpg"
+      ]
+    },
+    {
+      "name": "RPGOrder",
+      "description": "Post a buy order on the city order board (gold held in escrow)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "pesanitem",
+        "rpgorder",
+        "orderitem",
+        "pasangpesan"
+      ]
+    },
+    {
+      "name": "RPGProfile",
+      "description": "View your RPG character profile, level, gold, stamina, city, and professions",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "profil",
+        "rpgprofil",
+        "rpgprofile"
+      ]
+    },
+    {
+      "name": "Raid",
+      "description": "Raid a caravan on a dangerous route found via patrol",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "rampok",
+        "raid"
+      ]
+    },
+    {
+      "name": "Register",
+      "description": "Create a new RPG character with your chosen name and class",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "daftar",
+        "register",
+        "rpgregister"
+      ]
+    },
+    {
+      "name": "Rename",
+      "description": "Rename your RPG character (keeps your #1234 tag, 7-day cooldown)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "gantinama",
+        "rename"
+      ]
+    },
+    {
+      "name": "Repair",
+      "description": "Repair damaged gear at the NPC or a player blacksmith",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "repair",
+        "perbaiki"
+      ]
+    },
+    {
+      "name": "Respec",
+      "description": "Change your RPG character class (gold cost, 14-day cooldown)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "ganticlass",
+        "gantikelas",
+        "respec"
+      ]
+    },
+    {
+      "name": "Ruins",
+      "description": "Solo 3-floor dungeon, no party needed: pick a depth, deeper pays and risks more",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "reruntuhan",
+        "ruins",
+        "ruin"
+      ]
+    },
+    {
+      "name": "Salvage",
+      "description": "Dismantle spare gear back into crafting materials",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "bongkar",
+        "salvage"
+      ]
+    },
+    {
+      "name": "Sell",
+      "description": "Sell raw materials or spare gear from your bag to the RPG NPC",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "jual",
+        "sell",
+        "rpgsell"
+      ]
+    },
+    {
+      "name": "SellGear",
+      "description": "Sell spare gear from your bag to the RPG NPC",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "jualgear",
+        "sellgear"
+      ]
+    },
+    {
+      "name": "Signal",
+      "description": "Send a quick coordination signal to your dungeon party",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "sinyal",
+        "signal"
+      ]
+    },
+    {
+      "name": "Skinning",
+      "description": "Gather RPG hides via skinning directly (100% main profession yield, 30% Tier 1 off-profession)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "kuliti",
+        "kulit",
+        "skinning"
+      ]
+    },
+    {
+      "name": "Stamina",
+      "description": "Check your RPG stamina/energy, regen rate, full time, and action costs",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "stamina",
+        "energy",
+        "energi"
+      ]
+    },
+    {
+      "name": "Talent",
+      "description": "View and choose passive character talents at Lv 15, 30, and 45",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "bakat",
+        "talent",
+        "talents",
+        "pasif"
+      ]
+    },
+    {
+      "name": "Tavern",
+      "description": "Cross-group RPG Global Tavern board (party, market, guild, chat)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "tavern",
+        "global",
+        "globalchat",
+        "rpgchat"
+      ]
+    },
+    {
+      "name": "Tournament",
+      "description": "Join weekly Official PvP Tournaments or host your own prize tournament",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "turnamen",
+        "tournament",
+        "tourney"
+      ]
+    },
+    {
+      "name": "Travel",
+      "description": "Travel to another city via a safe or dangerous route",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "jalan",
+        "travel",
+        "rpgtravel"
+      ]
+    },
+    {
+      "name": "Upgrade",
+      "description": "Upgrade RPG gear enhancement (+1 to +10) using Scrolls",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "upgrade",
+        "tempa"
+      ]
+    },
+    {
+      "name": "War",
+      "description": "Join guild territory wars, fund war points, or set ruling city tax",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "perang",
+        "war"
+      ]
+    },
+    {
+      "name": "Wild",
+      "description": "Check or toggle wild PvP mode and view your Infamy",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "liar",
+        "wild"
+      ]
+    },
+    {
+      "name": "WorkOrder",
+      "description": "Turn in materials to the NPC for crafting profession XP",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "workorder",
+        "wo"
+      ]
+    },
+    {
+      "name": "WorldBoss",
+      "description": "Check World Boss status, attack it, and claim reward chests",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "minArgs": 0,
+      "tags": [
+        "boss",
+        "worldboss"
+      ]
+    }
+  ]
+}

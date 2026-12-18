@@ -19,8 +19,8 @@
     "character"
   ],
   "description": {
-    "id": "Cari biodata dan foto karakter anime/manga",
-    "en": "Search anime/manga character profile and photo"
+    "en": "Search anime/manga character profile and photo",
+    "id": "Cari biodata dan foto karakter anime/manga"
   },
   "usage": "Character",
   "examples": [
@@ -38,7 +38,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -59,8 +58,8 @@
     "video": ""
   },
   "source": {
-    "file": "internal/plugins/anime",
-    "line": 144
+    "file": "internal/plugins/animanga",
+    "line": 143
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

@@ -15,8 +15,8 @@
     "deletenametable"
   ],
   "description": {
-    "id": "Hapus tabel 'name' secara permanen (dianggap tidak berguna)",
-    "en": "Permanently delete 'name' table (considered useless)"
+    "en": "Permanently delete 'name' table (considered useless)",
+    "id": "Hapus tabel 'name' secara permanen (dianggap tidak berguna)"
   },
   "usage": "DeleteNameTable",
   "examples": [
@@ -44,7 +44,6 @@
   "nsfwOnly": false,
   "level": 0,
   "limitCost": 0,
-  "delaySeconds": 0,
   "ignoreQueue": false,
   "disableProcessLimit": false,
   "sendsToPrivate": false,
@@ -68,5 +67,5 @@
     "file": "internal/plugins/developer",
     "line": 108
   },
-  "lastUpdated": "2026-11-23T20:18:48Z"
+  "lastUpdated": "2026-12-18T22:14:09Z"
 }

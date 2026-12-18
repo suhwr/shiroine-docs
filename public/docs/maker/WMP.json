@@ -1,0 +1,64 @@
+{
+  "name": "WMP",
+  "commands": [
+    "wmp",
+    "mediaplayer"
+  ],
+  "aliases": [],
+  "display": [
+    "WMP"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "wmp",
+    "mediaplayer"
+  ],
+  "description": {
+    "en": "Windows Media Player lyrics (up to 4 lines, --light, --theme=, --viz=)",
+    "id": "Lirik ala Windows Media Player (maks 4 baris, --light, --theme=, --viz=)"
+  },
+  "usage": "WMP",
+  "examples": [
+    "wmp ngapain cemburu | kan | cuman sebatas | teman",
+    "wmp aku | kamu --theme=dark --viz=wave",
+    "wmp why so jealous | we are | only | friends",
+    "wmp me | you --theme=dark --viz=wave"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 54
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

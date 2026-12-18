@@ -1,0 +1,84 @@
+{
+  "name": "RPG",
+  "commands": [
+    "rpg",
+    "shatteredrealm"
+  ],
+  "aliases": [],
+  "display": [
+    "RPG"
+  ],
+  "category": "rpg",
+  "categories": [
+    "rpg"
+  ],
+  "tags": [
+    "rpg",
+    "shatteredrealm"
+  ],
+  "description": {
+    "id": "Pusat bantuan & router perintah RPG dunia fantasi bersama (bisa juga langsung pakai .daftar, .berburu, .mancing, .tas, dll.)",
+    "en": "Shared fantasy RPG help hub & command router (you can also run .register, .hunt, .fish, .bag, etc. directly)"
+  },
+  "usage": "RPG",
+  "examples": [
+    "rpg",
+    "daftar Raka warrior",
+    "profil",
+    "berburu 5",
+    "mancing 3",
+    "tas",
+    "toko",
+    "craft potion_t1 5",
+    "peta",
+    "register Raka warrior",
+    "rpgprofile",
+    "hunt 5",
+    "fish 3",
+    "bag",
+    "npcshop",
+    "map"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [
+    "private",
+    "group",
+    "group_community"
+  ],
+  "chatTypes": {
+    "private": true,
+    "group": true,
+    "group_community": true
+  },
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/rpg",
+    "line": 22
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}

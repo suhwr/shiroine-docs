@@ -74,7 +74,7 @@
       "aliases": [],
       "category": "ai",
       "path": "/command/ai/ComfyUI",
-      "description": "Generate modern DiT anime images via ComfyUI (Nova Anime, Anima Base, Silvermoon. Supports presets, img2img, & turbo).",
+      "description": "Generate & edit images via ComfyUI (Hires Fix, artist presets, automatic editing on image reply).",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -135,7 +135,7 @@
       "aliases": [],
       "category": "ai",
       "path": "/command/ai/Imagine",
-      "description": "Generate AI images via Flare 2.5, Grok, Nano Banana (User Premium: 3-5 AI Limits, Group Premium: 5-8 AI Limits).",
+      "description": "Generate or edit AI images via GPT Image (Sunburst/Flare), Nano Banana (Gemini), and Grok. Default: Sunburst 2.5 Ext at 1K, Nano Banana 2.1 at 2K/4K, Nano Banana 3 at 8K.",
       "permissions": {},
       "premiumOnly": "all",
       "limitCost": 0,
@@ -148,24 +148,6 @@
         "imagegen",
         "draw",
         "buatgambar"
-      ]
-    },
-    {
-      "name": "JadiAnime",
-      "aliases": [],
-      "category": "ai",
-      "path": "/command/ai/JadiAnime",
-      "description": "Convert photo to Japanese Anime, Studio Ghibli, etc. using AI (Free: 4 AI limits, Group Prem: 3, User Prem: 2)",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "ai",
-      "nsfwOnly": false,
-      "tags": [
-        "jadianime",
-        "toanime",
-        "toghibli",
-        "jadighibli"
       ]
     },
     {
@@ -258,7 +240,7 @@
       "aliases": [],
       "category": "ai",
       "path": "/command/ai/Txt2Vid",
-      "description": "Generate AI videos (Google Veo, MiniMax, Wan, SeaDance, Grok)",
+      "description": "Generate AI videos (MiniMax H3, Google Veo 3.1, Grok, Wan 3.0, SeaDance, Gemini Omni)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -284,7 +266,7 @@
       "aliases": [],
       "category": "ai",
       "path": "/command/ai/VideoHD",
-      "description": "Enhance video resolution and clarity with RunPod AI (Real-CUGAN Anime & FlashVSR: 720P, 1080P & 60FPS)",
+      "description": "Enhance video resolution and clarity with RunPod AI Real-CUGAN Anime (720P, 1080P & 60FPS)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -528,6 +510,25 @@
       ]
     },
     {
+      "name": "RekomendasiAnime",
+      "aliases": [],
+      "category": "animanga",
+      "path": "/command/animanga/RekomendasiAnime",
+      "description": "Anime recommendations: trending, similar to a title, or by genre via AniList",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "rekomanime",
+        "rekanime",
+        "animerec",
+        "animecom",
+        "rekomendasianime"
+      ]
+    },
+    {
       "name": "SauceNAO",
       "aliases": [],
       "category": "animanga",
@@ -626,26 +627,11 @@
       ]
     },
     {
-      "name": "AudioEffect",
-      "aliases": [],
-      "category": "audiofx",
-      "path": "/command/audiofx/AudioEffect",
-      "description": "Show list of all available audio effects",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "audioeffect"
-      ]
-    },
-    {
       "name": "Bass",
       "aliases": [],
       "category": "audiofx",
       "path": "/command/audiofx/Bass",
-      "description": "Add bass boost effect to audio/video (optional: bass level 1-100, default 20)",
+      "description": "Add bass boost effect to audio (optional: bass level 1-100, default 20)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -896,6 +882,21 @@
       ]
     },
     {
+      "name": "Speed",
+      "aliases": [],
+      "category": "audiofx",
+      "path": "/command/audiofx/Speed",
+      "description": "Speed up or slow down video/audio/VN with pitch following the speed (0.25x-4x, max 2 minutes).",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "speed"
+      ]
+    },
+    {
       "name": "Tupai",
       "aliases": [],
       "category": "audiofx",
@@ -1027,11 +1028,12 @@
         "postchannel",
         "kirimsaluran",
         "upsaluran",
-        "chpost"
+        "chpost",
+        "upsl"
       ],
       "category": "bot",
       "path": "/command/bot/ChannelPost",
-      "description": "Upload content (text/media) to managed WhatsApp channels (supports --gif, --nowaveform, and --upsw flags)",
+      "description": "Upload content (text/media/album/audio sticker) to managed WhatsApp channels (flags: --sa, --gif, --nowaveform, --upsw, --chsw)",
       "permissions": {
         "hasbot": true
       },
@@ -1045,7 +1047,32 @@
         "postchannel",
         "kirimsaluran",
         "upsaluran",
-        "chpost"
+        "chpost",
+        "upsl"
+      ]
+    },
+    {
+      "name": "ChannelStatus",
+      "aliases": [
+        "upswch",
+        "swch",
+        "statuschannel"
+      ],
+      "category": "bot",
+      "path": "/command/bot/ChannelStatus",
+      "description": "Publish content as a 24-hour WhatsApp Channel Status without posting a message to the channel (text/photo/video/GIF)",
+      "permissions": {
+        "hasbot": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "channelstatus",
+        "upswch",
+        "swch",
+        "statuschannel"
       ]
     },
     {
@@ -1493,6 +1520,24 @@
       ]
     },
     {
+      "name": "AdzanTest",
+      "aliases": [],
+      "category": "developer",
+      "path": "/command/developer/AdzanTest",
+      "description": "Send the adzan voice note to this chat now to test delivery",
+      "permissions": {
+        "owner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "adzantest",
+        "testadzan"
+      ]
+    },
+    {
       "name": "BCGroup",
       "aliases": [],
       "category": "developer",
@@ -1741,9 +1786,9 @@
       "path": "/command/developer/HardBan",
       "description": "Ban user globally (permanent)",
       "permissions": {
+        "moderator": true,
         "subowner": true,
-        "owner": true,
-        "moderator": true
+        "owner": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -1761,9 +1806,9 @@
       "path": "/command/developer/HardBanGC",
       "description": "Ban group globally (all bots)",
       "permissions": {
+        "owner": true,
         "subowner": true,
-        "moderator": true,
-        "owner": true
+        "moderator": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -1892,6 +1937,24 @@
       ]
     },
     {
+      "name": "RPGStats",
+      "aliases": [],
+      "category": "developer",
+      "path": "/command/developer/RPGStats",
+      "description": "RPG economy dashboard: gold created and destroyed per source, gold supply, and active players",
+      "permissions": {
+        "owner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "rpgstats",
+        "rpgeconomy"
+      ]
+    },
+    {
       "name": "RemoveSubOwner",
       "aliases": [],
       "category": "developer",
@@ -1916,7 +1979,7 @@
       "aliases": [],
       "category": "developer",
       "path": "/command/developer/Restart",
-      "description": "Restart application via PM2",
+      "description": "Restart application via systemd",
       "permissions": {
         "owner": true
       },
@@ -1985,10 +2048,10 @@
       ]
     },
     {
-      "name": "Sticker React",
+      "name": "StickerReact",
       "aliases": [],
       "category": "developer",
-      "path": "/command/developer/Sticker React",
+      "path": "/command/developer/StickerReact",
       "description": "React to a WhatsApp message with a sticker from image (supports stacking multiple reacts)",
       "permissions": {
         "owner": true
@@ -1999,7 +2062,7 @@
       "nsfwOnly": false,
       "tags": [
         "sreact",
-        "sticker react"
+        "stickerreact"
       ]
     },
     {
@@ -2099,7 +2162,7 @@
       "aliases": [],
       "category": "developer",
       "path": "/command/developer/Update",
-      "description": "Update and restart application via PM2",
+      "description": "Update and restart application via systemd",
       "permissions": {
         "owner": true
       },
@@ -2109,6 +2172,42 @@
       "nsfwOnly": false,
       "tags": [
         "update"
+      ]
+    },
+    {
+      "name": "AlightMotion",
+      "aliases": [],
+      "category": "downloader",
+      "path": "/command/downloader/AlightMotion",
+      "description": "Download Alight Motion project package and all its assets",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "tags": [
+        "alightmotion",
+        "amdl",
+        "almdl",
+        "am"
+      ]
+    },
+    {
+      "name": "Bilibili",
+      "aliases": [],
+      "category": "downloader",
+      "path": "/command/downloader/Bilibili",
+      "description": "Download videos from Bilibili (supports bilibili.com, bilibili.tv, and b23.tv links)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "tags": [
+        "bilibili",
+        "bili",
+        "bilidl",
+        "bilibilidl"
       ]
     },
     {
@@ -2331,6 +2430,40 @@
       ]
     },
     {
+      "name": "Reddit",
+      "aliases": [],
+      "category": "downloader",
+      "path": "/command/downloader/Reddit",
+      "description": "Download photo/video/gallery from Reddit",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "tags": [
+        "reddit",
+        "redditdl",
+        "rdl"
+      ]
+    },
+    {
+      "name": "SoundCloud",
+      "aliases": [],
+      "category": "downloader",
+      "path": "/command/downloader/SoundCloud",
+      "description": "Download audio tracks from SoundCloud (supports soundcloud.com, on.soundcloud.com, and snd.sc links)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "tags": [
+        "soundcloud",
+        "scdl",
+        "soundclouddl"
+      ]
+    },
+    {
       "name": "Threads",
       "aliases": [],
       "category": "downloader",
@@ -2363,6 +2496,23 @@
         "ttdl",
         "tt",
         "douyin"
+      ]
+    },
+    {
+      "name": "Tumblr",
+      "aliases": [],
+      "category": "downloader",
+      "path": "/command/downloader/Tumblr",
+      "description": "Download photo/video from Tumblr",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "tags": [
+        "tumblr",
+        "tumblrdl",
+        "tbdl"
       ]
     },
     {
@@ -4586,8 +4736,8 @@
       "path": "/command/group_admin/Adzan",
       "description": "Automated adzan schedule and prayer notifications for the group",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -4624,8 +4774,8 @@
       "path": "/command/group_admin/AntiCall",
       "description": "Configure automatic rejection of WhatsApp group calls",
       "permissions": {
-        "subowner": true,
-        "admin": true
+        "admin": true,
+        "subowner": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -4636,14 +4786,50 @@
       ]
     },
     {
+      "name": "AntiDelete",
+      "aliases": [],
+      "category": "group_admin",
+      "path": "/command/group_admin/AntiDelete",
+      "description": "Re-send the original message when a group member deletes their message",
+      "permissions": {
+        "admin": true,
+        "subowner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "antidelete"
+      ]
+    },
+    {
+      "name": "AntiEdit",
+      "aliases": [],
+      "category": "group_admin",
+      "path": "/command/group_admin/AntiEdit",
+      "description": "Send the previous version when a group member edits their message",
+      "permissions": {
+        "admin": true,
+        "subowner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "antiedit"
+      ]
+    },
+    {
       "name": "AntiHideTag",
       "aliases": [],
       "category": "group_admin",
       "path": "/command/group_admin/AntiHideTag",
       "description": "Configure anti hidden mention (hidetag) protection in group",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -4753,8 +4939,8 @@
       "path": "/command/group_admin/AutoRespon",
       "description": "Manage group auto-response system",
       "permissions": {
-        "subowner": true,
-        "admin": true
+        "admin": true,
+        "subowner": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -4843,9 +5029,9 @@
       "path": "/command/group_admin/DebugPriority",
       "description": "Debug bot priority and cross-server routing status in group",
       "permissions": {
-        "admin": true,
         "owner": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -4962,6 +5148,28 @@
       ]
     },
     {
+      "name": "GroupKick",
+      "aliases": [],
+      "category": "group_admin",
+      "path": "/command/group_admin/GroupKick",
+      "description": "Remove a specific member from the group chat",
+      "permissions": {
+        "admin": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "remove",
+        "groupkick",
+        "gkick",
+        "dor",
+        "tendang",
+        "keluarkan"
+      ]
+    },
+    {
       "name": "GroupPrefix",
       "aliases": [],
       "category": "group_admin",
@@ -5028,8 +5236,8 @@
       "path": "/command/group_admin/HideTag",
       "description": "Tag all group members invisibly",
       "permissions": {
-        "admin": true,
-        "moderator": true
+        "moderator": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -5282,24 +5490,6 @@
       ]
     },
     {
-      "name": "Remove",
-      "aliases": [],
-      "category": "group_admin",
-      "path": "/command/group_admin/Remove",
-      "description": "Remove a specific member from the group chat",
-      "permissions": {
-        "admin": true
-      },
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "remove",
-        "dor"
-      ]
-    },
-    {
       "name": "Revoke",
       "aliases": [],
       "category": "group_admin",
@@ -5431,8 +5621,8 @@
       "path": "/command/group_admin/SetSubject",
       "description": "Change group chat name",
       "permissions": {
-        "subowner": true,
-        "admin": true
+        "admin": true,
+        "subowner": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -5440,6 +5630,27 @@
       "nsfwOnly": false,
       "tags": [
         "setsubject"
+      ]
+    },
+    {
+      "name": "SetTheme",
+      "aliases": [],
+      "category": "group_admin",
+      "path": "/command/group_admin/SetTheme",
+      "description": "Change shared group chat theme & wallpaper for all members",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "settheme",
+        "theme",
+        "temagrup",
+        "settema",
+        "grouptheme",
+        "gctheme",
+        "resettheme"
       ]
     },
     {
@@ -5467,8 +5678,8 @@
       "path": "/command/group_admin/SetWelcome",
       "description": "Set group welcome message or cover",
       "permissions": {
-        "admin": true,
-        "subowner": true
+        "subowner": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -5600,8 +5811,8 @@
       "path": "/command/group_admin/UnpinMsg",
       "description": "Unpin message in group",
       "permissions": {
-        "admin": true,
-        "moderator": true
+        "moderator": true,
+        "admin": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -5639,8 +5850,8 @@
       "path": "/command/group_security/AntiBot",
       "description": "Enable or disable anti-bot system for the group",
       "permissions": {
-        "subowner": true,
-        "admin": true
+        "admin": true,
+        "subowner": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -5940,8 +6151,8 @@
       "path": "/command/group_security/UnmuteMember",
       "description": "Unmute a specific member in the group",
       "permissions": {
-        "moderator": true,
-        "admin": true
+        "admin": true,
+        "moderator": true
       },
       "premiumOnly": "",
       "limitCost": 0,
@@ -5987,6 +6198,1098 @@
       ]
     },
     {
+      "name": "Berotot",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Berotot",
+      "description": "Transform body build to muscular (--gymbro/--gigachad), chubby (--gendut), or slim (--kurus) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "berotot",
+        "gendut",
+        "kurus",
+        "gigachad"
+      ]
+    },
+    {
+      "name": "Blur",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Blur",
+      "description": "Apply blur effect to an image (gaussian, box, motion, pixelate).",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "blur"
+      ]
+    },
+    {
+      "name": "Botak",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Botak",
+      "description": "Make the person or character completely bald with a shiny head using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "botak",
+        "gundul",
+        "plontos"
+      ]
+    },
+    {
+      "name": "CoAscii",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/CoAscii",
+      "description": "Convert an image to ASCII art text document (.txt).",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "coascii",
+        "ascii",
+        "toascii",
+        "asciiart"
+      ]
+    },
+    {
+      "name": "Color",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Color",
+      "description": "Adjust image colors using flags or presets. Use 'color list' to see presets.",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "color"
+      ]
+    },
+    {
+      "name": "Cosplay",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Cosplay",
+      "description": "Dress the subject in a cosplay theme (--maid, --samurai, --cyberpunk, --kimono, or any custom theme) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "cosplay"
+      ]
+    },
+    {
+      "name": "Crop",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Crop",
+      "description": "Crop image: ratio (4:3), center, free, or x/y coordinates",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "crop"
+      ]
+    },
+    {
+      "name": "Figure",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Figure",
+      "description": "Turn a photo/character into a collectible PVC figure, boxed action figure (--box), or --nendoroid using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "figure",
+        "actionfigure",
+        "jadifigure",
+        "nendoroid"
+      ]
+    },
+    {
+      "name": "Flip",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Flip",
+      "description": "Flip image/video horizontally (h) or vertically (v)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "flip"
+      ]
+    },
+    {
+      "name": "GameStyle",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/GameStyle",
+      "description": "Transform a photo into iconic game/cartoon styles (--ps2, --gta, --minecraft, --lego, --pixar) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "ps2",
+        "gta",
+        "tominecraft",
+        "lego",
+        "pixar",
+        "gamestyle"
+      ]
+    },
+    {
+      "name": "GantiBG",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/GantiBG",
+      "description": "Replace the photo background according to your prompt with natural lighting integration using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "gantibg",
+        "gantibackground",
+        "changebg"
+      ]
+    },
+    {
+      "name": "GantiBaju",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/GantiBaju",
+      "description": "Replace the subject's outfit according to your text prompt while preserving face and background using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "gantibaju",
+        "outfit",
+        "tukarbaju"
+      ]
+    },
+    {
+      "name": "Hitamkan",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Hitamkan",
+      "description": "Darken a character/person's skin tone to deep dark or pitch-black using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "hitamkan",
+        "hytamkan"
+      ]
+    },
+    {
+      "name": "JadiAnime",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/JadiAnime",
+      "description": "Convert photo to Japanese Anime, Studio Ghibli, etc. using AI (Free: 4 AI limits, Group Prem: 3, User Prem: 2)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "jadianime",
+        "toanime",
+        "toghibli",
+        "jadighibli"
+      ]
+    },
+    {
+      "name": "JadiBurik",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/JadiBurik",
+      "description": "Drastically lower the quality of media (image, audio, video).",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "jadiburik",
+        "burik",
+        "lowquality"
+      ]
+    },
+    {
+      "name": "JadiHantu",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/JadiHantu",
+      "description": "Transform a photo into horror themes (--pocong, --kuntilanak, --zombie, --vampir) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "jadihantu",
+        "hantu",
+        "pocong",
+        "kuntilanak"
+      ]
+    },
+    {
+      "name": "Kondangan",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Kondangan",
+      "description": "Transform the outfit into Indonesian batik, santri attire, or wedding attire (--batik, --santri, --jawa, --modern) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "kondangan",
+        "nikah",
+        "pengantin"
+      ]
+    },
+    {
+      "name": "Mugshot",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Mugshot",
+      "description": "Turn a photo into a realistic police mugshot with orange jumpsuit and height chart using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "mugshot",
+        "penjara",
+        "tahanan"
+      ]
+    },
+    {
+      "name": "PasFoto",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/PasFoto",
+      "description": "Turn a casual photo into a formal ID/passport photo (suit/shirt + --merah, --biru, or --putih background) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "pasfoto",
+        "fotoktp",
+        "fotoformal"
+      ]
+    },
+    {
+      "name": "Pixelate",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Pixelate",
+      "description": "Convert image to pixel art. Number represents pixel block size (2-100), larger means more blocky.",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "pixelate",
+        "pixel"
+      ]
+    },
+    {
+      "name": "Putihkan",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Putihkan",
+      "description": "Lighten a character/person's skin tone to fair, glowing, or porcelain pale using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "putihkan",
+        "bule",
+        "glowing"
+      ]
+    },
+    {
+      "name": "Realistis",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Realistis",
+      "description": "Turn a 2D anime/cartoon character into a realistic live-action photo/cosplay or 3D render (--3d) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "realistis",
+        "to3d",
+        "toreal",
+        "jadinyata"
+      ]
+    },
+    {
+      "name": "RemoveBG",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/RemoveBG",
+      "description": "Remove photo/sticker background using AI (models: pixelcut, removebg, rembg, local, bria, birefnet)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "tags": [
+        "removebg",
+        "rmbg",
+        "rbg"
+      ]
+    },
+    {
+      "name": "Resize",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Resize",
+      "description": "Resize image. Use absolute pixel value (e.g. 512 or 512x512) or percentage (e.g. 50%)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "resize"
+      ]
+    },
+    {
+      "name": "Rotate",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Rotate",
+      "description": "Rotate an image or video by any angle (e.g. 45, -30, 270)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "rotate"
+      ]
+    },
+    {
+      "name": "Seragam",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Seragam",
+      "description": "Change the subject's outfit into Indonesian/local job uniforms (--ojol, --indomaret, --alfamart, --pns, --sma, --satpam, --suster, --polisi, --tni, --dokter, --koki) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "seragam",
+        "kerja"
+      ]
+    },
+    {
+      "name": "Smooth",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Smooth",
+      "description": "Smooth video with smart 60-120fps frame interpolation (Premium, max. 1:30 min, max 90fps input)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "smooth"
+      ]
+    },
+    {
+      "name": "Stitch",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Stitch",
+      "description": "Stitch 2 up to 15 images or photo albums horizontally or vertically",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "stitch",
+        "collage",
+        "gabung",
+        "gabungfoto"
+      ]
+    },
+    {
+      "name": "Studio",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Studio",
+      "description": "Upgrade a casual selfie into a professional LinkedIn-grade studio portrait using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "studio",
+        "linkedin",
+        "fotostudio"
+      ]
+    },
+    {
+      "name": "Tua",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Tua",
+      "description": "Change the subject's age to elderly (--kakek/--nenek) or young child (--bocil/--bayi) using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "tua",
+        "bocil",
+        "kakek",
+        "nenek"
+      ]
+    },
+    {
+      "name": "Upscaler",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Upscaler",
+      "description": "Enhance image quality & resolution with AI up to 24 MP (SeedVR2, ESRGAN, Anime)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "tags": [
+        "upscaler",
+        "upscale",
+        "remini",
+        "hd"
+      ]
+    },
+    {
+      "name": "Warnai",
+      "aliases": [],
+      "category": "image_tools",
+      "path": "/command/image_tools/Warnai",
+      "description": "Colorize black-and-white photos and restore old damaged photos using AI (Premium Only, 2–3 AI Limits).",
+      "permissions": {},
+      "premiumOnly": "all",
+      "limitCost": 0,
+      "limitType": "ai",
+      "nsfwOnly": false,
+      "tags": [
+        "warnai",
+        "colorize",
+        "restorefoto"
+      ]
+    },
+    {
+      "name": "ATTP",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/ATTP",
+      "description": "Animated text sticker (attp colour blink, attp2 rainbow, attp3 wave)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "attp",
+        "attp2",
+        "attp3"
+      ]
+    },
+    {
+      "name": "Brat",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Brat",
+      "description": "Create BRAT style text stickers (green/black background, static or animated video, blur or HD)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "brat",
+        "bratvid",
+        "bratvideo",
+        "brathd",
+        "brathdvid",
+        "brathdvideo",
+        "bratvidhd",
+        "ibrat",
+        "ibratvid",
+        "ibratvideo",
+        "ibrathd",
+        "ibrathdvid",
+        "ibrathdvideo",
+        "ibratvidhd",
+        "jbrat",
+        "jbratvid",
+        "jbratvideo",
+        "jbrathd",
+        "jbrathdvid",
+        "jbrathdvideo",
+        "jbratvidhd",
+        "tbrat",
+        "tbratvid",
+        "tbratvideo",
+        "tbrathd",
+        "tbrathdvid",
+        "tbrathdvideo",
+        "tbratvidhd",
+        "brat2",
+        "brat2vid",
+        "brat2video",
+        "brat2hd",
+        "brat2hdvid",
+        "brat2hdvideo",
+        "brat2vidhd",
+        "brat3",
+        "brat3vid",
+        "brat3video",
+        "brat3hd",
+        "brat3hdvid",
+        "brat3hdvideo",
+        "brat3vidhd",
+        "brat4",
+        "brat4vid",
+        "brat4video",
+        "brat4hd",
+        "brat4hdvid",
+        "brat4hdvideo",
+        "brat4vidhd"
+      ]
+    },
+    {
+      "name": "BreakingNews",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/BreakingNews",
+      "description": "TV Breaking News broadcast, Cable Alert, Vintage Newspaper & Tabloid cover from photo/avatar",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "breaking",
+        "breakingnews",
+        "fakenews",
+        "koran",
+        "newspaper"
+      ]
+    },
+    {
+      "name": "Cover3D",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Cover3D",
+      "description": "3D depth magazine cover, movie poster, manga volume & iOS lockscreen wallpaper",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "cover",
+        "cover3d",
+        "magazine",
+        "majalah",
+        "poster",
+        "depthcover"
+      ]
+    },
+    {
+      "name": "Emojimix",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Emojimix",
+      "description": "Mix two emojis into one (Emoji Kitchen)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "daily",
+      "nsfwOnly": false,
+      "tags": [
+        "emojimix",
+        "mixemoji"
+      ]
+    },
+    {
+      "name": "FakeCall",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/FakeCall",
+      "description": "Create realistic multi-device fake WhatsApp call screenshots (Samsung One UI, iPhone Dynamic Island/Notch, Google Pixel, Xiaomi HyperOS). Supports photo/profile avatar, Calling/Ringing/Incoming states, and flexible timers (02:34 / 02.34 / 01:05:22).",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "fakecall",
+        "fc",
+        "fcall",
+        "fakecallwa"
+      ]
+    },
+    {
+      "name": "FakeChat",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/FakeChat",
+      "description": "Fake chat screenshot in WhatsApp (fakewa), IG DM (fakeig) or TikTok (fakett) style",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "fakechat",
+        "fakewa",
+        "fakeig",
+        "fakett",
+        "fakeigdm",
+        "faketiktok"
+      ]
+    },
+    {
+      "name": "FakeNotif",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/FakeNotif",
+      "description": "Phone lock screen with fake chat notifications and custom wallpaper",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "fakenotif",
+        "fakenotifwa",
+        "notifwa"
+      ]
+    },
+    {
+      "name": "IDCard",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/IDCard",
+      "description": "Physical studio lanyard PVC ID card (Corporate, Backstage VIP Pass, Student ID, Secret Agent & Cyber ID)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "idcard",
+        "vippass",
+        "agentid",
+        "badgecard"
+      ]
+    },
+    {
+      "name": "IGNote",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/IGNote",
+      "description": "Create an Instagram Note image (thought bubble + optional music)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "ignote",
+        "fakenote",
+        "notesig"
+      ]
+    },
+    {
+      "name": "IGPost",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/IGPost",
+      "description": "Instagram feed post screenshot from 1–4 photos (carousel, #tag caption, dark mode)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "igpost",
+        "fakepost",
+        "igfeed"
+      ]
+    },
+    {
+      "name": "IGStory",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/IGStory",
+      "description": "IG story screenshot from 1 photo, or a layout from 2–4 photos (album)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "igstory",
+        "fakestory",
+        "albumstory"
+      ]
+    },
+    {
+      "name": "IQC",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/IQC",
+      "description": "Create iPhone WhatsApp Chat screenshot (self-hosted)\nOptional args: --light --dark --time=HH:MM --battery=0-100 --carrier=NAME --color=HEX\nEmbed image: send/reply image + text",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "iqc"
+      ]
+    },
+    {
+      "name": "LyricCard",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/LyricCard",
+      "description": "Aesthetic lyric share card (Spotify, Apple Music Mesh, Vinyl Sleeve & Retro Cassette) with YTMusic cover",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "lyriccard",
+        "lirikcard",
+        "vinyl",
+        "cassette",
+        "songquote"
+      ]
+    },
+    {
+      "name": "Music3D",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Music3D",
+      "description": "Photo collage with 1–4 3D song cards (cover & info from YouTube Music)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "music3d"
+      ]
+    },
+    {
+      "name": "Photobooth",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Photobooth",
+      "description": "Korean 4-Cut photo strip, 35mm Kodak film roll, 2×2 photobooth grid & photo ticket (1–4 photos / mentions)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "photobooth",
+        "photostrip",
+        "strip",
+        "4cut",
+        "filmstrip"
+      ]
+    },
+    {
+      "name": "Polaroid",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Polaroid",
+      "description": "Photos as hanging polaroids (1–4 photos, handwritten captions)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "polaroid",
+        "photodump"
+      ]
+    },
+    {
+      "name": "ProfileCard",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/ProfileCard",
+      "description": "Profile card image: level, XP, balance, stats and badges",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "profilecard",
+        "pcard",
+        "mecard"
+      ]
+    },
+    {
+      "name": "QC",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/QC",
+      "description": "Create WhatsApp chat quote stickers from text/images (supports --light, --dark, --color=HEX, and *bold* _italic_ ~strike~ `code`)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "qc",
+        "sqc",
+        "isqc",
+        "jsqc",
+        "tsqc"
+      ]
+    },
+    {
+      "name": "Receiptify",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Receiptify",
+      "description": "Thermal music receipt (Receiptify-style) or custom fun receipt (item=price)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "receiptify",
+        "struklagu",
+        "strukfun",
+        "receiptcard",
+        "notalagu"
+      ]
+    },
+    {
+      "name": "SMeme",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/SMeme",
+      "description": "Create meme sticker with top and bottom text from sent or replied image",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "smeme",
+        "ismeme",
+        "jsmeme",
+        "tsmeme"
+      ]
+    },
+    {
+      "name": "ShipCard",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/ShipCard",
+      "description": "Ship card image: two photos, heart meter and percentage",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "shipcard",
+        "scard"
+      ]
+    },
+    {
+      "name": "TCGCard",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/TCGCard",
+      "description": "3D pop-out holographic Gacha/TCG collectible card (UR/SSR/SR/R, 6 elements & custom skills)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "tcg",
+        "tcgcard",
+        "gachacard",
+        "holocard"
+      ]
+    },
+    {
+      "name": "TTP",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/TTP",
+      "description": "Text sticker (ttp2 = rainbow, --color=#hex for other colours)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "ttp",
+        "ttp2"
+      ]
+    },
+    {
+      "name": "Tarot",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Tarot",
+      "description": "Tarot card (major arcana) with your photo or profile picture",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "tarot"
+      ]
+    },
+    {
+      "name": "WMP",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/WMP",
+      "description": "Windows Media Player lyrics (up to 4 lines, --light, --theme=, --viz=)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "wmp",
+        "mediaplayer"
+      ]
+    },
+    {
+      "name": "WQ",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/WQ",
+      "description": "Windows Media Player quote meme (multiple 3D poses, XP themes, or photo)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "wq",
+        "wq2",
+        "windowsquote",
+        "qwindows"
+      ]
+    },
+    {
+      "name": "Wanted",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/Wanted",
+      "description": "Old-west wanted poster from a photo or profile picture",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "wanted"
+      ]
+    },
+    {
+      "name": "XPost",
+      "aliases": [],
+      "category": "maker",
+      "path": "/command/maker/XPost",
+      "description": "X/Twitter & SnapX studio generator from live tweet URLs or custom text (card, glass, thread, poll, community note & multi-slide carousel)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "xpost",
+        "tweet",
+        "faketweet",
+        "twpost",
+        "snapx",
+        "xsnap",
+        "xcard",
+        "snaptweet",
+        "tweetcard",
+        "xcarousel",
+        "xthread"
+      ]
+    },
+    {
       "name": "2048",
       "aliases": [],
       "category": "minigame",
@@ -6014,6 +7317,21 @@
       "nsfwOnly": false,
       "tags": [
         "breakout"
+      ]
+    },
+    {
+      "name": "Chess",
+      "aliases": [],
+      "category": "minigame",
+      "path": "/command/minigame/Chess",
+      "description": "Play Chess",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 1,
+      "limitType": "game",
+      "nsfwOnly": false,
+      "tags": [
+        "chess"
       ]
     },
     {
@@ -6218,7 +7536,7 @@
       "aliases": [],
       "category": "music",
       "path": "/command/youtube/Play",
-      "description": "Search and play songs from YouTube Music",
+      "description": "Search and play songs from YouTube Music (supports YouTube, Spotify, Tidal, Amazon Music, and SoundCloud links)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,
@@ -6233,7 +7551,7 @@
       "aliases": [],
       "category": "music",
       "path": "/command/youtube/Play2",
-      "description": "Search and play videos from YouTube",
+      "description": "Search and play videos from YouTube (supports YouTube, Spotify, Tidal, Amazon Music, and SoundCloud links)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,
@@ -6280,7 +7598,7 @@
       "aliases": [],
       "category": "music",
       "path": "/command/music/Tidal",
-      "description": "Search or download track, album, or video from Tidal (HiFi quality)",
+      "description": "Search or download tracks (free), albums, playlists, or videos (Premium) from Tidal (HiFi quality)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,
@@ -6640,6 +7958,1095 @@
       ]
     },
     {
+      "name": "Action",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Action",
+      "description": "Submit your combat action for the current dungeon round",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "aksi",
+        "action"
+      ]
+    },
+    {
+      "name": "Arena",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Arena",
+      "description": "View RPG arena ELO ladder and your open duel challenges",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "arena"
+      ]
+    },
+    {
+      "name": "Bag",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Bag",
+      "description": "View your RPG inventory, materials, goods, and gear",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "tas",
+        "bag",
+        "inv",
+        "inventory",
+        "rpgbag"
+      ]
+    },
+    {
+      "name": "Blacksmith",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Blacksmith",
+      "description": "List player blacksmiths available in your current city",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "pandai",
+        "smiths",
+        "blacksmith"
+      ]
+    },
+    {
+      "name": "Board",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Board",
+      "description": "Browse open player buy orders in your current city",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "papan",
+        "board"
+      ]
+    },
+    {
+      "name": "Bounty",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Bounty",
+      "description": "View the bounty board or place a bounty on another player",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "bounty"
+      ]
+    },
+    {
+      "name": "BountyHunt",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/BountyHunt",
+      "description": "Hunt an Outlaw or bounty target located in your city",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "buru",
+        "bountyhunt",
+        "hunt-player"
+      ]
+    },
+    {
+      "name": "Calendar",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Calendar",
+      "description": "View World Boss schedule, daily WIB reset countdown, and city projects",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "kalender",
+        "calendar"
+      ]
+    },
+    {
+      "name": "Caravan",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Caravan",
+      "description": "Send trade cargo between cities or view active caravans",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "karavan",
+        "caravan"
+      ]
+    },
+    {
+      "name": "Class",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Class",
+      "description": "List RPG classes with their skills, combos, and dungeon & expedition roles",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "kelas",
+        "class",
+        "classes"
+      ]
+    },
+    {
+      "name": "Craft",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Craft",
+      "description": "View crafting recipes or craft RPG items and gear",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "craft",
+        "buat",
+        "rpgcraft"
+      ]
+    },
+    {
+      "name": "Duel",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Duel",
+      "description": "Challenge players to ranked ELO 1v1 or 2v2/3v3 team arena duels",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "duel",
+        "timduel",
+        "teamduel"
+      ]
+    },
+    {
+      "name": "Eat",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Eat",
+      "description": "Eat food or drink stamina tonics to restore RPG stamina",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "makan",
+        "eat",
+        "rpgeat",
+        "minum",
+        "drink"
+      ]
+    },
+    {
+      "name": "Enchant",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Enchant",
+      "description": "Apply or reroll an enchantment on gear or a gathering tool (optional Enchanter assist)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "enchant",
+        "sihir"
+      ]
+    },
+    {
+      "name": "Enchanters",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Enchanters",
+      "description": "List player Enchanters in your city (+3%–8% upgrade bonus & no-duplicate enchant rerolls)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "enchanter",
+        "enchanters"
+      ]
+    },
+    {
+      "name": "Equip",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Equip",
+      "description": "Equip a piece of gear from your bag by its slot number",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "pakai",
+        "equip"
+      ]
+    },
+    {
+      "name": "Escort",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Escort",
+      "description": "Find caravan escorts in this city or register for escort hire",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "pengawal",
+        "escort"
+      ]
+    },
+    {
+      "name": "Expedition",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Expedition",
+      "description": "Co-op group Expedition: find the saboteur porter by guarding, investigating, clues, and voting",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "ekspedisi",
+        "expedition"
+      ]
+    },
+    {
+      "name": "FillOrder",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/FillOrder",
+      "description": "Fill another player's city board order using items from your bag",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "setor",
+        "fill",
+        "fillorder"
+      ]
+    },
+    {
+      "name": "Fishing",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Fishing",
+      "description": "Go fishing in RPG directly (100% main profession yield, 30% Tier 1 off-profession)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "mancing",
+        "fish",
+        "fishing",
+        "memancing"
+      ]
+    },
+    {
+      "name": "Gather",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Gather",
+      "description": "Gather materials for your main gathering profession (or specify one)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "kumpul",
+        "gather"
+      ]
+    },
+    {
+      "name": "Guild",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Guild",
+      "description": "Manage guilds: info, create, join, donate, upgrade buildings, and board",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "guild",
+        "gilda"
+      ]
+    },
+    {
+      "name": "Herbalism",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Herbalism",
+      "description": "Gather RPG herbs directly (100% main profession yield, 30% Tier 1 off-profession)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "herbal",
+        "herbalism",
+        "herbs",
+        "meramu",
+        "ramuan"
+      ]
+    },
+    {
+      "name": "Hunt",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Hunt",
+      "description": "Hunt the city's zone monsters (elites, chests, ambushes) using stamina for gold, XP, and hides",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "berburu",
+        "hunt"
+      ]
+    },
+    {
+      "name": "Inbox",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Inbox",
+      "description": "Read your latest RPG news (orders, caravans, party invites, and more)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "inbox",
+        "rpginbox"
+      ]
+    },
+    {
+      "name": "LFG",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/LFG",
+      "description": "Browse forming dungeon parties looking for members",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "lfg"
+      ]
+    },
+    {
+      "name": "Logging",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Logging",
+      "description": "Chop RPG timber directly (100% main profession yield, 30% Tier 1 off-profession)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "tebang",
+        "nebang",
+        "logging",
+        "chop",
+        "menebang"
+      ]
+    },
+    {
+      "name": "Mail",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Mail",
+      "description": "Send a direct message to another player's RPG inbox across groups",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "surat",
+        "mail",
+        "rpgmail"
+      ]
+    },
+    {
+      "name": "Map",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Map",
+      "description": "World map image: your location, safe & dangerous routes, locked cities, and hunting zones",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "peta",
+        "map",
+        "rpgmap"
+      ]
+    },
+    {
+      "name": "Mining",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Mining",
+      "description": "Mine RPG ores directly (100% main profession yield, 30% Tier 1 off-profession)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "nambang",
+        "mining",
+        "mine",
+        "tambang"
+      ]
+    },
+    {
+      "name": "MyOrders",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/MyOrders",
+      "description": "View your active orders and gold held in escrow",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "pesananku",
+        "myorders"
+      ]
+    },
+    {
+      "name": "NPCShop",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/NPCShop",
+      "description": "Browse consumables and gear sold by the RPG NPC shop",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "toko",
+        "npcshop",
+        "rpgshop",
+        "shoprpg"
+      ]
+    },
+    {
+      "name": "Party",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Party",
+      "description": "Create, join, start, and view party dungeon boards",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "party",
+        "dungeon",
+        "rpgparty"
+      ]
+    },
+    {
+      "name": "Patrol",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Patrol",
+      "description": "Patrol a dangerous route to spot other players' caravans",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "patroli",
+        "patrol"
+      ]
+    },
+    {
+      "name": "Pet",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Pet",
+      "description": "Adopt, feed, and activate companion pets with utility buffs",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "pet",
+        "pets",
+        "hewan"
+      ]
+    },
+    {
+      "name": "Profession",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Profession",
+      "description": "Choose gathering and crafting professions for your RPG character",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "profesi",
+        "profession",
+        "prof"
+      ]
+    },
+    {
+      "name": "Project",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Project",
+      "description": "View and donate to server-wide city projects to unlock new cities",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "proyek",
+        "project",
+        "projects"
+      ]
+    },
+    {
+      "name": "Quest",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Quest",
+      "description": "View today's RPG quests and progress",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "quest",
+        "quests",
+        "dailyquests"
+      ]
+    },
+    {
+      "name": "RPG",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/RPG",
+      "description": "Shared fantasy RPG help hub & command router (you can also run .register, .hunt, .fish, .bag, etc. directly)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "rpg",
+        "shatteredrealm"
+      ]
+    },
+    {
+      "name": "RPGBuy",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/RPGBuy",
+      "description": "Buy consumables or gear from the RPG NPC shop",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "belirpg",
+        "rpgbuy",
+        "buyrpg",
+        "npcbeli"
+      ]
+    },
+    {
+      "name": "RPGCancel",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/RPGCancel",
+      "description": "Cancel your open city board order and refund escrow gold",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "batalpesan",
+        "rpgcancel",
+        "cancelrpg",
+        "cancelpesan"
+      ]
+    },
+    {
+      "name": "RPGDaily",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/RPGDaily",
+      "description": "Claim your daily RPG reward and check today's quests",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "harian",
+        "rpgdaily",
+        "dailyrpg",
+        "klaimrpg"
+      ]
+    },
+    {
+      "name": "RPGOrder",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/RPGOrder",
+      "description": "Post a buy order on the city order board (gold held in escrow)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "pesanitem",
+        "rpgorder",
+        "orderitem",
+        "pasangpesan"
+      ]
+    },
+    {
+      "name": "RPGProfile",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/RPGProfile",
+      "description": "View your RPG character profile, level, gold, stamina, city, and professions",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "profil",
+        "rpgprofil",
+        "rpgprofile"
+      ]
+    },
+    {
+      "name": "Raid",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Raid",
+      "description": "Raid a caravan on a dangerous route found via patrol",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "rampok",
+        "raid"
+      ]
+    },
+    {
+      "name": "Register",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Register",
+      "description": "Create a new RPG character with your chosen name and class",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "daftar",
+        "register",
+        "rpgregister"
+      ]
+    },
+    {
+      "name": "Rename",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Rename",
+      "description": "Rename your RPG character (keeps your #1234 tag, 7-day cooldown)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "gantinama",
+        "rename"
+      ]
+    },
+    {
+      "name": "Repair",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Repair",
+      "description": "Repair damaged gear at the NPC or a player blacksmith",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "repair",
+        "perbaiki"
+      ]
+    },
+    {
+      "name": "Respec",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Respec",
+      "description": "Change your RPG character class (gold cost, 14-day cooldown)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "ganticlass",
+        "gantikelas",
+        "respec"
+      ]
+    },
+    {
+      "name": "Ruins",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Ruins",
+      "description": "Solo 3-floor dungeon, no party needed: pick a depth, deeper pays and risks more",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "reruntuhan",
+        "ruins",
+        "ruin"
+      ]
+    },
+    {
+      "name": "Salvage",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Salvage",
+      "description": "Dismantle spare gear back into crafting materials",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "bongkar",
+        "salvage"
+      ]
+    },
+    {
+      "name": "Sell",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Sell",
+      "description": "Sell raw materials or spare gear from your bag to the RPG NPC",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "jual",
+        "sell",
+        "rpgsell"
+      ]
+    },
+    {
+      "name": "SellGear",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/SellGear",
+      "description": "Sell spare gear from your bag to the RPG NPC",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "jualgear",
+        "sellgear"
+      ]
+    },
+    {
+      "name": "Signal",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Signal",
+      "description": "Send a quick coordination signal to your dungeon party",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "sinyal",
+        "signal"
+      ]
+    },
+    {
+      "name": "Skinning",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Skinning",
+      "description": "Gather RPG hides via skinning directly (100% main profession yield, 30% Tier 1 off-profession)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "kuliti",
+        "kulit",
+        "skinning"
+      ]
+    },
+    {
+      "name": "Stamina",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Stamina",
+      "description": "Check your RPG stamina/energy, regen rate, full time, and action costs",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "stamina",
+        "energy",
+        "energi"
+      ]
+    },
+    {
+      "name": "Talent",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Talent",
+      "description": "View and choose passive character talents at Lv 15, 30, and 45",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "bakat",
+        "talent",
+        "talents",
+        "pasif"
+      ]
+    },
+    {
+      "name": "Tavern",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Tavern",
+      "description": "Cross-group RPG Global Tavern board (party, market, guild, chat)",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "tavern",
+        "global",
+        "globalchat",
+        "rpgchat"
+      ]
+    },
+    {
+      "name": "Tournament",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Tournament",
+      "description": "Join weekly Official PvP Tournaments or host your own prize tournament",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "turnamen",
+        "tournament",
+        "tourney"
+      ]
+    },
+    {
+      "name": "Travel",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Travel",
+      "description": "Travel to another city via a safe or dangerous route",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "jalan",
+        "travel",
+        "rpgtravel"
+      ]
+    },
+    {
+      "name": "Upgrade",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Upgrade",
+      "description": "Upgrade RPG gear enhancement (+1 to +10) using Scrolls",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "upgrade",
+        "tempa"
+      ]
+    },
+    {
+      "name": "War",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/War",
+      "description": "Join guild territory wars, fund war points, or set ruling city tax",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "perang",
+        "war"
+      ]
+    },
+    {
+      "name": "Wild",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/Wild",
+      "description": "Check or toggle wild PvP mode and view your Infamy",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "liar",
+        "wild"
+      ]
+    },
+    {
+      "name": "WorkOrder",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/WorkOrder",
+      "description": "Turn in materials to the NPC for crafting profession XP",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "workorder",
+        "wo"
+      ]
+    },
+    {
+      "name": "WorldBoss",
+      "aliases": [],
+      "category": "rpg",
+      "path": "/command/rpg/WorldBoss",
+      "description": "Check World Boss status, attack it, and claim reward chests",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "boss",
+        "worldboss"
+      ]
+    },
+    {
       "name": "Google",
       "aliases": [],
       "category": "search",
@@ -6769,69 +9176,6 @@
       ]
     },
     {
-      "name": "Brat",
-      "aliases": [],
-      "category": "sticker",
-      "path": "/command/sticker/Brat",
-      "description": "Create BRAT style text stickers (green/black background, static or animated video, blur or HD)",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "brat",
-        "bratvid",
-        "bratvideo",
-        "brathd",
-        "brathdvid",
-        "brathdvideo",
-        "bratvidhd",
-        "ibrat",
-        "ibratvid",
-        "ibratvideo",
-        "ibrathd",
-        "ibrathdvid",
-        "ibrathdvideo",
-        "ibratvidhd",
-        "jbrat",
-        "jbratvid",
-        "jbratvideo",
-        "jbrathd",
-        "jbrathdvid",
-        "jbrathdvideo",
-        "jbratvidhd",
-        "tbrat",
-        "tbratvid",
-        "tbratvideo",
-        "tbrathd",
-        "tbrathdvid",
-        "tbrathdvideo",
-        "tbratvidhd",
-        "brat2",
-        "brat2vid",
-        "brat2video",
-        "brat2hd",
-        "brat2hdvid",
-        "brat2hdvideo",
-        "brat2vidhd",
-        "brat3",
-        "brat3vid",
-        "brat3video",
-        "brat3hd",
-        "brat3hdvid",
-        "brat3hdvideo",
-        "brat3vidhd",
-        "brat4",
-        "brat4vid",
-        "brat4video",
-        "brat4hd",
-        "brat4hdvid",
-        "brat4hdvideo",
-        "brat4vidhd"
-      ]
-    },
-    {
       "name": "DownloadStickerPack",
       "aliases": [],
       "category": "sticker",
@@ -6844,22 +9188,6 @@
       "nsfwOnly": false,
       "tags": [
         "downloadstickerpack"
-      ]
-    },
-    {
-      "name": "Emojimix",
-      "aliases": [],
-      "category": "sticker",
-      "path": "/command/sticker/Emojimix",
-      "description": "Mix two emojis into one (Emoji Kitchen)",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 1,
-      "limitType": "daily",
-      "nsfwOnly": false,
-      "tags": [
-        "emojimix",
-        "mixemoji"
       ]
     },
     {
@@ -6914,43 +9242,6 @@
       ]
     },
     {
-      "name": "QC",
-      "aliases": [],
-      "category": "sticker",
-      "path": "/command/sticker/QC",
-      "description": "Create chat quotes from text/images",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "qc",
-        "sqc",
-        "isqc",
-        "jsqc",
-        "tsqc"
-      ]
-    },
-    {
-      "name": "SMeme",
-      "aliases": [],
-      "category": "sticker",
-      "path": "/command/sticker/SMeme",
-      "description": "Create meme sticker with top and bottom text from sent or replied image",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "smeme",
-        "ismeme",
-        "jsmeme",
-        "tsmeme"
-      ]
-    },
-    {
       "name": "SigStick",
       "aliases": [],
       "category": "sticker",
@@ -6972,7 +9263,7 @@
       "aliases": [],
       "category": "sticker",
       "path": "/command/sticker/Sticker",
-      "description": "Create a sticker from an image, video, sticker, or ZIP file sent or replied to. Supports shape modes (--circle, --round), crop modes (--crop, --full, --smart), framerate (-fps=1-60, -fps auto), direct 1:1 forced ratio (--direct), and custom metadata (--null, --avatar, --ai, --premium).",
+      "description": "Create WhatsApp stickers from an image, video, sticker, or ZIP archive (automatically adds audio when replying to or attaching audio/VN). Supports synced video audio up to 15s (`--audio` / `.sa`, up to 30s with `--dur`/`--longvideo`), audio default 15s, capped at 30s max (WhatsApp limit), video default 15s, up to 30s max with `--longvideo` (`--long` enables both), audio stripping (`--mute`), trimming (`--cut=0:05-0:20`, `--start=`, `--dur=`, `--end=`; supports `1m30s`, `2:00`, `45`), frame rate (`--fps=1-60`, `--fps=auto`), shape & crop (`--circle`, `--round`, `--full`, `--crop`, `--smart`, `--direct`), static background removal (`--nobg` / `.snobg`, or `--bria`/`--birefnet` for Premium), and custom metadata (`Pack|Author`, `--null`, `--avatar`, `--ai`, `--premium`).",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -6982,7 +9273,15 @@
         "sticker",
         "stiker",
         "swm",
-        "s"
+        "wm",
+        "s",
+        "stickeraudio",
+        "saudio",
+        "sa",
+        "snobg",
+        "stikernobg",
+        "stickernobg",
+        "srmbg"
       ]
     },
     {
@@ -7486,10 +9785,10 @@
       ]
     },
     {
-      "name": "ASCII85",
+      "name": "Ascii85",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/ASCII85",
+      "path": "/command/tools/Ascii85",
       "description": "Encode/decode text using ascii85",
       "permissions": {},
       "premiumOnly": "",
@@ -7501,10 +9800,10 @@
       ]
     },
     {
-      "name": "ATBASH",
+      "name": "Atbash",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/ATBASH",
+      "path": "/command/tools/Atbash",
       "description": "Encode/decode text using atbash",
       "permissions": {},
       "premiumOnly": "",
@@ -7546,81 +9845,6 @@
       ]
     },
     {
-      "name": "BASE32",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/BASE32",
-      "description": "Encode/decode text using base32",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "base32"
-      ]
-    },
-    {
-      "name": "BASE64",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/BASE64",
-      "description": "Encode/decode text using base64",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "base64"
-      ]
-    },
-    {
-      "name": "BASE85",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/BASE85",
-      "description": "Encode/decode text using base85",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "base85"
-      ]
-    },
-    {
-      "name": "BIN",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/BIN",
-      "description": "Encode/decode text using bin",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "bin"
-      ]
-    },
-    {
-      "name": "BINARY",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/BINARY",
-      "description": "Encode/decode text using binary",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "binary"
-      ]
-    },
-    {
       "name": "Barcode",
       "aliases": [],
       "category": "tools",
@@ -7633,6 +9857,51 @@
       "nsfwOnly": false,
       "tags": [
         "barcode"
+      ]
+    },
+    {
+      "name": "Base32",
+      "aliases": [],
+      "category": "tools",
+      "path": "/command/tools/Base32",
+      "description": "Encode/decode text using base32",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "base32"
+      ]
+    },
+    {
+      "name": "Base64",
+      "aliases": [],
+      "category": "tools",
+      "path": "/command/tools/Base64",
+      "description": "Encode/decode text using base64",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "base64"
+      ]
+    },
+    {
+      "name": "Base85",
+      "aliases": [],
+      "category": "tools",
+      "path": "/command/tools/Base85",
+      "description": "Encode/decode text using base85",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "base85"
       ]
     },
     {
@@ -7651,18 +9920,33 @@
       ]
     },
     {
-      "name": "Blur",
+      "name": "Bin",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/Blur",
-      "description": "Apply blur effect to an image (gaussian, box, motion, pixelate).",
+      "path": "/command/tools/Bin",
+      "description": "Encode/decode text using bin",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
       "tags": [
-        "blur"
+        "bin"
+      ]
+    },
+    {
+      "name": "Binary",
+      "aliases": [],
+      "category": "tools",
+      "path": "/command/tools/Binary",
+      "description": "Encode/decode text using binary",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "binary"
       ]
     },
     {
@@ -7680,6 +9964,38 @@
         "calculator",
         "calc",
         "kalkulator"
+      ]
+    },
+    {
+      "name": "CekWA",
+      "aliases": [
+        "cekakun",
+        "cekperangkat",
+        "perangkat",
+        "ceklinked",
+        "linkeddevices",
+        "deviceinfo"
+      ],
+      "category": "tools",
+      "path": "/command/tools/CekWA",
+      "description": "Check a WhatsApp account, linked device count, each device detail, and Shiroine bot session matches.",
+      "permissions": {
+        "subowner": true,
+        "moderator": true,
+        "owner": true
+      },
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "cekwa",
+        "cekakun",
+        "cekperangkat",
+        "perangkat",
+        "ceklinked",
+        "linkeddevices",
+        "deviceinfo"
       ]
     },
     {
@@ -7704,39 +10020,6 @@
       ]
     },
     {
-      "name": "CoAscii",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/CoAscii",
-      "description": "Convert an image to ASCII art text document (.txt).",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "coascii",
-        "ascii",
-        "toascii",
-        "asciiart"
-      ]
-    },
-    {
-      "name": "Color",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Color",
-      "description": "Adjust image colors using flags or presets. Use 'color list' to see presets.",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "color"
-      ]
-    },
-    {
       "name": "Compress",
       "aliases": [],
       "category": "tools",
@@ -7749,21 +10032,6 @@
       "nsfwOnly": false,
       "tags": [
         "compress"
-      ]
-    },
-    {
-      "name": "Crop",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Crop",
-      "description": "Crop image: ratio (4:3), center, free, or x/y coordinates",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "crop"
       ]
     },
     {
@@ -7827,21 +10095,6 @@
         "fakethumbnail",
         "fakethumb",
         "spoofmedia"
-      ]
-    },
-    {
-      "name": "Flip",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Flip",
-      "description": "Flip image/video horizontally (h) or vertically (v)",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "flip"
       ]
     },
     {
@@ -7923,21 +10176,6 @@
       ]
     },
     {
-      "name": "HEX",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/HEX",
-      "description": "Encode/decode text using hex",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "hex"
-      ]
-    },
-    {
       "name": "HTML",
       "aliases": [],
       "category": "tools",
@@ -7950,6 +10188,21 @@
       "nsfwOnly": false,
       "tags": [
         "html"
+      ]
+    },
+    {
+      "name": "Hex",
+      "aliases": [],
+      "category": "tools",
+      "path": "/command/tools/Hex",
+      "description": "Encode/decode text using hex",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "hex"
       ]
     },
     {
@@ -7968,21 +10221,6 @@
       ]
     },
     {
-      "name": "IQC",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/IQC",
-      "description": "Create iPhone WhatsApp Chat screenshot (self-hosted)\nOptional args: --time=HH:MM --battery=0-100 --carrier=NAME\nEmbed image: send/reply image + text",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "iqc"
-      ]
-    },
-    {
       "name": "JWT",
       "aliases": [],
       "category": "tools",
@@ -7995,23 +10233,6 @@
       "nsfwOnly": false,
       "tags": [
         "jwt"
-      ]
-    },
-    {
-      "name": "JadiBurik",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/JadiBurik",
-      "description": "Drastically lower the quality of media (image, audio, video).",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "jadiburik",
-        "burik",
-        "lowquality"
       ]
     },
     {
@@ -8077,26 +10298,11 @@
       ]
     },
     {
-      "name": "MORSE",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/MORSE",
-      "description": "Encode/decode text using morse",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "morse"
-      ]
-    },
-    {
       "name": "MediaQuality",
       "aliases": [],
       "category": "tools",
       "path": "/command/tools/MediaQuality",
-      "description": "Analyze specifications and quality of an image, video, or audio",
+      "description": "Expert forensic quality analysis for images, videos, audio, stickers, & documents (Spek spectrogram, EBU R128, BPP, blockiness, EXIF) — Free",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
@@ -8105,6 +10311,21 @@
       "tags": [
         "mediaquality",
         "mq"
+      ]
+    },
+    {
+      "name": "Morse",
+      "aliases": [],
+      "category": "tools",
+      "path": "/command/tools/Morse",
+      "description": "Encode/decode text using morse",
+      "permissions": {},
+      "premiumOnly": "",
+      "limitCost": 0,
+      "limitType": "none",
+      "nsfwOnly": false,
+      "tags": [
+        "morse"
       ]
     },
     {
@@ -8123,10 +10344,10 @@
       ]
     },
     {
-      "name": "OCT",
+      "name": "Oct",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/OCT",
+      "path": "/command/tools/Oct",
       "description": "Encode/decode text using oct",
       "permissions": {},
       "premiumOnly": "",
@@ -8138,10 +10359,10 @@
       ]
     },
     {
-      "name": "OCTAL",
+      "name": "Octal",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/OCTAL",
+      "path": "/command/tools/Octal",
       "description": "Encode/decode text using octal",
       "permissions": {},
       "premiumOnly": "",
@@ -8187,22 +10408,6 @@
       ]
     },
     {
-      "name": "Pixelate",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Pixelate",
-      "description": "Convert image to pixel art. Number represents pixel block size (2-100), larger means more blocky.",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "pixelate",
-        "pixel"
-      ]
-    },
-    {
       "name": "QR",
       "aliases": [],
       "category": "tools",
@@ -8215,21 +10420,6 @@
       "nsfwOnly": false,
       "tags": [
         "qr"
-      ]
-    },
-    {
-      "name": "ROT13",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/ROT13",
-      "description": "Encode/decode text using rot13",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "rot13"
       ]
     },
     {
@@ -8280,38 +10470,6 @@
       ]
     },
     {
-      "name": "RemoveBG",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/RemoveBG",
-      "description": "Remove photo/sticker background using AI (models: pixelcut, removebg, rembg, local)",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 1,
-      "limitType": "daily",
-      "nsfwOnly": false,
-      "tags": [
-        "removebg",
-        "rmbg",
-        "rbg"
-      ]
-    },
-    {
-      "name": "Resize",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Resize",
-      "description": "Resize image. Use absolute pixel value (e.g. 512 or 512x512) or percentage (e.g. 50%)",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "resize"
-      ]
-    },
-    {
       "name": "Reverse",
       "aliases": [],
       "category": "tools",
@@ -8344,18 +10502,18 @@
       ]
     },
     {
-      "name": "Rotate",
+      "name": "Rot13",
       "aliases": [],
       "category": "tools",
-      "path": "/command/tools/Rotate",
-      "description": "Rotate an image or video by any angle (e.g. 45, -30, 270)",
+      "path": "/command/tools/Rot13",
+      "description": "Encode/decode text using rot13",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
       "nsfwOnly": false,
       "tags": [
-        "rotate"
+        "rot13"
       ]
     },
     {
@@ -8380,7 +10538,7 @@
       "aliases": [],
       "category": "tools",
       "path": "/command/tools/Separate",
-      "description": "Separate vocals, instruments, drums, or bass from audio/song (👑 Premium).",
+      "description": "Separate vocals, instruments, drums, or bass from audio/song (Premium).",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,
@@ -8410,21 +10568,6 @@
       ]
     },
     {
-      "name": "Smooth",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Smooth",
-      "description": "Smooth video with 120fps frame interpolation (Premium, max. 1:30 min)",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "smooth"
-      ]
-    },
-    {
       "name": "Stabilize",
       "aliases": [],
       "category": "tools",
@@ -8437,24 +10580,6 @@
       "nsfwOnly": false,
       "tags": [
         "stabilize"
-      ]
-    },
-    {
-      "name": "Stitch",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Stitch",
-      "description": "Stitch 2 up to 15 images or photo albums horizontally or vertically",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 0,
-      "limitType": "none",
-      "nsfwOnly": false,
-      "tags": [
-        "stitch",
-        "collage",
-        "gabung",
-        "gabungfoto"
       ]
     },
     {
@@ -8671,24 +10796,6 @@
       ]
     },
     {
-      "name": "Upscaler",
-      "aliases": [],
-      "category": "tools",
-      "path": "/command/tools/Upscaler",
-      "description": "Enhance image quality using AI",
-      "permissions": {},
-      "premiumOnly": "",
-      "limitCost": 1,
-      "limitType": "daily",
-      "nsfwOnly": false,
-      "tags": [
-        "upscaler",
-        "upscale",
-        "remini",
-        "hd"
-      ]
-    },
-    {
       "name": "WhatMusic",
       "aliases": [],
       "category": "tools",
@@ -8710,12 +10817,16 @@
         "sw",
         "statuswa",
         "swlist",
-        "listsw"
+        "listsw",
+        "whatsappstatus"
       ],
       "category": "tools",
       "path": "/command/tools/WhatsAppStatus",
-      "description": "Fetch or view WhatsApp status updates collected by the bot",
-      "permissions": {},
+      "description": "Fetch, search, filter, and inspect WhatsApp status updates (bot owner only)",
+      "permissions": {
+        "bot": true,
+        "hasbot": true
+      },
       "premiumOnly": "",
       "limitCost": 0,
       "limitType": "none",
@@ -8927,7 +11038,7 @@
       "aliases": [],
       "category": "youtube",
       "path": "/command/youtube/Play",
-      "description": "Search and play songs from YouTube Music",
+      "description": "Search and play songs from YouTube Music (supports YouTube, Spotify, Tidal, Amazon Music, and SoundCloud links)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,
@@ -8942,7 +11053,7 @@
       "aliases": [],
       "category": "youtube",
       "path": "/command/youtube/Play2",
-      "description": "Search and play videos from YouTube",
+      "description": "Search and play videos from YouTube (supports YouTube, Spotify, Tidal, Amazon Music, and SoundCloud links)",
       "permissions": {},
       "premiumOnly": "",
       "limitCost": 1,

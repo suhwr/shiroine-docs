@@ -1,0 +1,72 @@
+{
+  "name": "FakeChat",
+  "commands": [
+    "fakechat",
+    "fakewa",
+    "fakeig",
+    "fakett",
+    "fakeigdm",
+    "faketiktok"
+  ],
+  "aliases": [],
+  "display": [
+    "FakeChat"
+  ],
+  "category": "maker",
+  "categories": [
+    "maker"
+  ],
+  "tags": [
+    "fakechat",
+    "fakewa",
+    "fakeig",
+    "fakett",
+    "fakeigdm",
+    "faketiktok"
+  ],
+  "description": {
+    "id": "Screenshot chat palsu gaya WhatsApp (fakewa), DM IG (fakeig), atau TikTok (fakett)",
+    "en": "Fake chat screenshot in WhatsApp (fakewa), IG DM (fakeig) or TikTok (fakett) style"
+  },
+  "usage": "FakeChat",
+  "examples": [
+    "fakewa Nayla | kamu dimana? | < otw beb",
+    "fakeig Budi | halo --dark",
+    "fakewa Nayla | where are you? | < omw",
+    "fakeig Budi | hi --dark"
+  ],
+  "minArgs": 0,
+  "args": {},
+  "requireMedia": [],
+  "chatPermissions": [],
+  "chatTypes": {},
+  "permissions": {},
+  "premiumOnly": "",
+  "nsfwOnly": false,
+  "level": 0,
+  "limitCost": 0,
+  "ignoreQueue": false,
+  "disableProcessLimit": false,
+  "sendsToPrivate": false,
+  "showPromotion": false,
+  "disabled": false,
+  "disabledReason": "",
+  "customArgsMessage": {
+    "_default": "MissingArguments"
+  },
+  "status": {
+    "enabled": true,
+    "beta": false,
+    "deprecated": false,
+    "hidden": false
+  },
+  "media": {
+    "image": "",
+    "video": ""
+  },
+  "source": {
+    "file": "internal/plugins/maker",
+    "line": 153
+  },
+  "lastUpdated": "2026-12-18T22:14:09Z"
+}
