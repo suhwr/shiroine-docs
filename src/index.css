@@ -155,14 +155,30 @@
 
   html,
   body {
-    @apply bg-background text-foreground font-sans antialiased;
+    @apply text-foreground font-sans antialiased;
     font-family: var(--font-sans);
     font-optical-sizing: auto;
     overflow-x: hidden;
     overflow-x: clip;
     width: 100%;
     max-width: 100vw;
+    background-color: hsl(var(--background));
     min-height: 100vh;
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    background-image:
+      radial-gradient(1150px 620px at 88% -18%, hsl(var(--primary) / 0.12), transparent 64%),
+      radial-gradient(860px 520px at -12% -6%, hsl(var(--secondary) / 0.08), transparent 62%),
+      linear-gradient(180deg, hsl(214 26% 97%) 0%, hsl(var(--background)) 48%, hsl(216 20% 93%) 100%);
+  }
+
+  .dark body {
+    background-image:
+      radial-gradient(1150px 660px at 88% -18%, hsl(var(--primary) / 0.20), transparent 64%),
+      radial-gradient(860px 520px at -12% -6%, hsl(var(--secondary) / 0.12), transparent 62%),
+      linear-gradient(180deg, hsl(220 18% 10%) 0%, hsl(var(--background)) 48%, hsl(220 16% 5%) 100%);
   }
 
   #root {
@@ -172,7 +188,7 @@
     overflow-x: hidden;
     overflow-x: clip;
     min-height: 100vh;
-    background-color: hsl(var(--background));
+    background-color: transparent;
   }
 
   h1,

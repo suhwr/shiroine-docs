@@ -37,7 +37,7 @@
   width: 100%;
   max-width: 100%;
   overflow-x: clip;
-  background-color: hsl(var(--background));
+  background-color: transparent;
 }
 .app-shell-content {
   flex: 1 0 auto;
