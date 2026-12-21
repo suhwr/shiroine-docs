@@ -1,4 +1,4 @@
-import { Play, CheckCheck, FileText, Zap, Sparkles } from 'lucide-react';
+import { Play, CheckCheck, FileText, Gauge, Cpu } from '../ui/icons';
 
 interface SimulatedChatProps {
   cmdName: string;
@@ -95,12 +95,12 @@ export function SimulatedChat({ cmdName, details }: SimulatedChatProps) {
           <div className="text-xs leading-relaxed text-slate-200 sm:text-sm">{desc}</div>
           {isAi ? (
             <div className="flex items-center gap-1.5 border-t border-white/10 pt-2 text-[11px] text-primary">
-              <Sparkles className="h-3 w-3 shrink-0" />
+              <Cpu className="h-3 w-3 shrink-0" />
               <span>Limit AI terpakai: {cost > 0 ? cost : 1} limit</span>
             </div>
           ) : cost > 0 ? (
             <div className="flex items-center gap-1.5 border-t border-white/10 pt-2 text-[11px] text-warning">
-              <Zap className="h-3 w-3 shrink-0" />
+              <Gauge className="h-3 w-3 shrink-0" />
               <span>Limit harian terpakai: {cost} poin</span>
             </div>
           ) : null}

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Check, Copy } from 'lucide-react';
+import { Check, Copy } from './icons';
 
 interface CopyButtonProps {
   text: string;

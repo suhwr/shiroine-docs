@@ -1,4 +1,4 @@
-import { CheckCircle2, XCircle, Terminal, Shield, MessageSquare, Sliders } from 'lucide-react';
+import { CheckCircle2, XCircle, Terminal, Shield, MessageSquare, Sliders } from '../ui/icons';
 import { LencanaBaris } from '../../design-system';
 
 interface ArgumentsBuilderProps {
@@ -29,7 +29,7 @@ export function ArgumentsBuilder({ details }: ArgumentsBuilderProps) {
             <Terminal className="h-3.5 w-3.5 text-primary" />
             <span>Format Parameter</span>
           </div>
-          <div className="space-y-2 rounded-[var(--ds-radius-control)] border border-border bg-muted/35 p-2.5">
+          <div className="space-y-2 rounded-[var(--ds-radius-control)] border border-border bg-muted p-2.5">
             <p className="text-[11px] text-muted-foreground">
               Gunakan parameter berikut setelah nama perintah (contoh:{' '}
               <code className="ds-code">.command --param</code>):

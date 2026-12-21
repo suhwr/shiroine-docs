@@ -2,13 +2,14 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Search,
-  Sparkles,
   ChevronRight,
   Heart,
   History,
   Layers,
   Film,
   Cpu,
+  Code,
+  Command,
   Terminal,
   Download,
   Smile,
@@ -23,8 +24,8 @@ import {
   Store,
   Briefcase,
   Wrench,
-  PlaySquare,
-} from 'lucide-react';
+  YoutubeLogo,
+} from '../components/ui/icons';
 import {
   BarisDaftar,
   KepalaAtas,
@@ -47,13 +48,13 @@ function getCategoryIcon(catId: string) {
   const cls = 'h-4 w-4 text-primary';
   switch (catId) {
     case 'ai':
-      return <Sparkles className={cls} />;
+      return <Cpu className={cls} />;
     case 'animanga':
       return <Film className={cls} />;
     case 'bot':
-      return <Cpu className={cls} />;
+      return <Command className={cls} />;
     case 'developer':
-      return <Terminal className={cls} />;
+      return <Code className={cls} />;
     case 'downloader':
       return <Download className={cls} />;
     case 'fun':
@@ -85,7 +86,7 @@ function getCategoryIcon(catId: string) {
     case 'tools':
       return <Wrench className={cls} />;
     case 'youtube':
-      return <PlaySquare className={cls} />;
+      return <YoutubeLogo className={cls} />;
     default:
       return <Terminal className={cls} />;
   }
@@ -129,19 +130,12 @@ export function Home({ favorites, recents }: HomeProps) {
               Ctrl + K
             </kbd>
           </button>
-          <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-[11px] font-medium text-muted-foreground sm:text-xs">
-            <span className="flex items-center gap-1.5">
-              <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-              Perintah siap pakai
-            </span>
-            <span className="flex items-center gap-1.5">
-              <span className="h-1.5 w-1.5 rounded-full bg-success" />
-              {categories.length || 20}+ kategori
-            </span>
-            <span className="flex items-center gap-1.5">
-              <span className="h-1.5 w-1.5 rounded-full bg-warning" />
-              Simulasi obrolan nyata
-            </span>
+          <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] font-medium text-muted-foreground sm:text-xs">
+            <span>Perintah siap pakai</span>
+            <span aria-hidden="true" className="text-border">·</span>
+            <span>{categories.length > 0 ? `${categories.length} kategori terdaftar` : 'Memuat kategori'}</span>
+            <span aria-hidden="true" className="text-border">·</span>
+            <span>Simulasi obrolan interaktif</span>
           </div>
         </div>
       </KepalaAtas>

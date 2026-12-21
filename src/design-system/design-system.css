@@ -37,7 +37,7 @@
   width: 100%;
   max-width: 100%;
   overflow-x: clip;
-  background-color: transparent !important;
+  background-color: hsl(var(--background));
 }
 .app-shell-content {
   flex: 1 0 auto;
@@ -46,25 +46,21 @@
   min-width: 0;
   width: 100%;
 }
-/* Footer berada di alur dokumen, bukan fixed overlay. `margin-top: auto`
-   menjaga footer tetap di dasar layar saat konten pendek. */
+/* Footer solid di alur dokumen, bukan fixed overlay. */
 .ds-slot-footer {
   flex-shrink: 0;
   width: 100%;
   margin: auto 0 0;
   border-top: 1px solid hsl(var(--border));
-  background-color: hsl(var(--background) / 0.72);
-  backdrop-filter: blur(8px);
+  background-color: hsl(var(--surface));
   padding-bottom: var(--ds-footer-safe);
 }
 html[data-keyboard-open="true"] .ds-slot-footer {
   display: none !important;
 }
-/* Header sticky aplikasi: latar transparan agar gradien biru tetap terlihat. */
+/* Header sticky aplikasi solid dengan border tegas. */
 .docs-header {
-  background-color: hsl(var(--background) / 0.84);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background-color: hsl(var(--surface));
 }
 /* ── Kerangka halaman ────────────────────────────────────────────────── */
 .ds-page {
@@ -323,7 +319,7 @@ html[data-keyboard-open="true"] .ds-slot-footer {
   transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 .ds-list-row--interactive:hover {
-  background-color: hsl(var(--muted) / 0.7);
+  background-color: hsl(var(--muted));
 }
 .ds-list-row--selected {
   background-color: hsl(var(--primary) / 0.08);
@@ -442,7 +438,7 @@ html[data-keyboard-open="true"] .ds-slot-footer {
 .ds-code {
   border: 1px solid hsl(var(--border));
   border-radius: var(--ds-radius-control);
-  background-color: hsl(var(--muted) / 0.55);
+  background-color: hsl(var(--muted));
   padding: 0.125rem 0.375rem;
   font-family: var(--font-mono, ui-monospace, monospace);
   font-size: 0.75rem;

@@ -8,15 +8,16 @@ import {
   Terminal,
   Info,
   Clock,
-  Zap,
-  Sparkles,
+  Gauge,
+  BadgeCheck,
+  Cpu,
   AlertTriangle,
   ArrowLeft,
   Shield,
   Crown,
   Bot,
   Gamepad2,
-} from 'lucide-react';
+} from '../components/ui/icons';
 import { CopyButton } from '../components/ui/CopyButton';
 import { ArgumentsBuilder } from '../components/command/ArgumentsBuilder';
 import { SimulatedChat } from '../components/command/SimulatedChat';
@@ -230,7 +231,7 @@ export function CommandDetail({ favorites, toggleFavorite, addRecent }: CommandD
         <div className="mt-3 flex flex-wrap items-center gap-1.5">
           {isPrem ? (
             <LencanaBaris tone="warning">
-              <Sparkles className="h-2.5 w-2.5" />
+              <BadgeCheck className="h-2.5 w-2.5" />
               {details.premiumOnly && details.premiumOnly !== true && details.premiumOnly !== 'all'
                 ? `Prem ${details.premiumOnly}`
                 : 'Premium'}
@@ -257,12 +258,12 @@ export function CommandDetail({ favorites, toggleFavorite, addRecent }: CommandD
           ) : null}
           {isAi ? (
             <LencanaBaris tone="primary">
-              <Sparkles className="h-2.5 w-2.5" />
+              <Cpu className="h-2.5 w-2.5" />
               {cost > 0 ? `${cost} Limit AI` : 'Limit AI'}
             </LencanaBaris>
           ) : cost > 0 ? (
             <LencanaBaris tone="warning">
-              <Zap className="h-2.5 w-2.5" />
+              <Gauge className="h-2.5 w-2.5" />
               {cost} Limit
             </LencanaBaris>
           ) : null}
@@ -314,7 +315,7 @@ export function CommandDetail({ favorites, toggleFavorite, addRecent }: CommandD
               <Terminal className="h-3.5 w-3.5 text-primary" />
               <span>Sintaks Penggunaan</span>
             </div>
-            <div className="flex items-center gap-2 rounded-[var(--ds-radius-control)] border border-border bg-muted/60 px-3 py-2 font-mono text-xs text-primary sm:text-sm">
+            <div className="flex items-center gap-2 rounded-[var(--ds-radius-control)] border border-border bg-muted px-3 py-2 font-mono text-xs text-primary sm:text-sm">
               <code className="min-w-0 flex-1 overflow-x-auto whitespace-nowrap">{usage}</code>
               <CopyButton
                 text={usage}
@@ -406,7 +407,7 @@ export function CommandDetail({ favorites, toggleFavorite, addRecent }: CommandD
               </div>
               <div className="flex items-center justify-between gap-3 py-2">
                 <span className="flex items-center gap-1.5 text-muted-foreground">
-                  <Zap className="h-3.5 w-3.5 text-warning" />
+                  <Gauge className="h-3.5 w-3.5 text-warning" />
                   Biaya / Kuota
                 </span>
                 {isAi ? (

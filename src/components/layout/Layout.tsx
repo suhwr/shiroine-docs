@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Search, Moon, Sun, LayoutDashboard, Terminal, ExternalLink } from 'lucide-react';
+import { Search, Moon, Sun, LayoutDashboard, Terminal, ExternalLink } from '../ui/icons';
 import { SearchModal } from '../search/SearchModal';
 import { KerangkaHalaman, SlotFooter, Tombol } from '../../design-system';
 import { useKeyboardFooterGuard } from '../../hooks/use-keyboard-footer-guard';
@@ -47,7 +47,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
 
   return (
     <div className="app-shell text-foreground selection:bg-primary/20 selection:text-primary">
-      <header className="docs-header sticky top-0 z-50 w-full border-b border-border/70">
+      <header className="docs-header sticky top-0 z-50 w-full border-b border-border">
         <div className="ds-container flex h-14 items-center justify-between gap-2 sm:gap-3">
           <Link
             to="/"

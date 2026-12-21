@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { useNavigate } from 'react-router-dom';
-import { Search, X, CornerDownLeft, Sparkles, Shield, Crown, Zap } from 'lucide-react';
+import { Search, X, CornerDownLeft, BadgeCheck, Cpu, Shield, Crown, Gauge } from '../ui/icons';
 import { LencanaBaris, WadahDaftar, BarisDaftar } from '../../design-system';
 
 interface CommandSearchItem {
@@ -84,11 +84,11 @@ export function SearchModal({ onClose }: { onClose: () => void }) {
       role="dialog"
       aria-modal="true"
       aria-label="Cari dokumentasi perintah"
-      className="fixed inset-0 z-[60] flex items-start justify-center bg-background/80 px-3 pt-16 backdrop-blur-sm sm:px-4 sm:pt-24"
+      className="fixed inset-0 z-[60] flex items-start justify-center bg-black/60 px-3 pt-16 sm:px-4 sm:pt-24"
       onClick={onClose}
     >
       <div
-        className="ds-card flex w-full max-w-2xl flex-col overflow-hidden shadow-layer-2"
+        className="flex w-full max-w-2xl flex-col overflow-hidden rounded-[var(--ds-radius-card)] border border-border bg-popover text-popover-foreground shadow-layer-2"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center gap-2.5 border-b border-border bg-surface px-3 py-2.5">
@@ -179,7 +179,7 @@ export function SearchModal({ onClose }: { onClose: () => void }) {
                       </span>
                       {isPrem ? (
                         <LencanaBaris tone="warning">
-                          <Sparkles className="h-2.5 w-2.5" /> Prem
+                          <BadgeCheck className="h-2.5 w-2.5" /> Prem
                         </LencanaBaris>
                       ) : null}
                       {isOwner ? (
@@ -194,11 +194,11 @@ export function SearchModal({ onClose }: { onClose: () => void }) {
                       ) : null}
                       {isAi ? (
                         <LencanaBaris tone="primary">
-                          <Sparkles className="h-2.5 w-2.5" /> {cost > 0 ? `${cost} AI` : 'AI'}
+                          <Cpu className="h-2.5 w-2.5" /> {cost > 0 ? `${cost} AI` : 'AI'}
                         </LencanaBaris>
                       ) : cost > 0 ? (
                         <LencanaBaris tone="warning">
-                          <Zap className="h-2.5 w-2.5" /> {cost} Limit
+                          <Gauge className="h-2.5 w-2.5" /> {cost} Limit
                         </LencanaBaris>
                       ) : null}
                     </div>
@@ -212,7 +212,7 @@ export function SearchModal({ onClose }: { onClose: () => void }) {
           )}
         </div>
 
-        <div className="flex items-center justify-between border-t border-border bg-surface/70 px-3 py-2 text-xs text-muted-foreground">
+        <div className="flex items-center justify-between border-t border-border bg-surface px-3 py-2 text-xs text-muted-foreground">
           <div className="flex items-center gap-3">
             <span className="flex items-center gap-1">
               <kbd className="rounded border border-border bg-muted px-1.5 py-0.5 font-mono text-[10px]">↑</kbd>

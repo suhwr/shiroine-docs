@@ -4,17 +4,18 @@ import {
   ArrowLeft,
   ChevronRight,
   Search,
-  Sparkles,
+  BadgeCheck,
+  Cpu,
   Shield,
   Crown,
   Layers,
   X,
-  Zap,
+  Gauge,
   Gamepad2,
   Bot,
   FileText,
   AlertTriangle,
-} from 'lucide-react';
+} from '../components/ui/icons';
 import { CopyButton } from '../components/ui/CopyButton';
 import {
   BarisDaftar,
@@ -128,9 +129,9 @@ export function CategoryDetail() {
 
   const filterButtons: Array<{ id: FilterId; label: string; count: number; icon?: React.ReactNode }> = [
     { id: 'all', label: 'Semua', count: counts.all },
-    { id: 'premium', label: 'Premium', count: counts.premium, icon: <Sparkles className="h-3 w-3" /> },
-    { id: 'ai', label: 'Limit AI', count: counts.ai, icon: <Sparkles className="h-3 w-3" /> },
-    { id: 'limit', label: 'Pakai Limit', count: counts.limit, icon: <Zap className="h-3 w-3" /> },
+    { id: 'premium', label: 'Premium', count: counts.premium, icon: <BadgeCheck className="h-3 w-3" /> },
+    { id: 'ai', label: 'Limit AI', count: counts.ai, icon: <Cpu className="h-3 w-3" /> },
+    { id: 'limit', label: 'Pakai Limit', count: counts.limit, icon: <Gauge className="h-3 w-3" /> },
     { id: 'admin', label: 'Admin', count: counts.admin, icon: <Shield className="h-3 w-3" /> },
     { id: 'owner', label: 'Owner', count: counts.owner, icon: <Crown className="h-3 w-3" /> },
   ];
@@ -286,7 +287,7 @@ export function CategoryDetail() {
                 <div className="mt-1 flex flex-wrap items-center gap-1">
                   {isPrem ? (
                     <LencanaBaris tone="warning">
-                      <Sparkles className="h-2.5 w-2.5" />
+                      <BadgeCheck className="h-2.5 w-2.5" />
                       {cmd.premiumOnly && cmd.premiumOnly !== 'all'
                         ? `Prem ${cmd.premiumOnly}`
                         : 'Premium'}
@@ -313,12 +314,12 @@ export function CategoryDetail() {
                   ) : null}
                   {isAi ? (
                     <LencanaBaris tone="primary">
-                      <Sparkles className="h-2.5 w-2.5" />
+                      <Cpu className="h-2.5 w-2.5" />
                       {cost > 0 ? `${cost} Limit AI` : 'Limit AI'}
                     </LencanaBaris>
                   ) : cost > 0 ? (
                     <LencanaBaris tone="warning">
-                      <Zap className="h-2.5 w-2.5" />
+                      <Gauge className="h-2.5 w-2.5" />
                       {cost} Limit
                     </LencanaBaris>
                   ) : null}
