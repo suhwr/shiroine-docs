@@ -1,6 +1,20 @@
 <!doctype html>
 <html lang="id">
   <head>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+            document.documentElement.setAttribute('data-theme', 'light');
+          } else {
+            document.documentElement.classList.add('dark');
+            document.documentElement.setAttribute('data-theme', 'dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/x-icon" href="./favicon.ico" />
     <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
@@ -9,8 +23,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Automated command registry and plugin documentation website for Shiroine Bot, featuring detailed guides, permissions specifications, limits, search, and real-time simulators." />
     <title>Shiroine Command Registry & Plugin Documentation</title>
-    <script type="module" crossorigin src="./assets/index-D45FXDa4.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Dg3WDAfc.css">
+    <script type="module" crossorigin src="./assets/index-CWId-VJQ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CCVvUbDW.css">
   </head>
   <body>
     <div id="root"></div>
